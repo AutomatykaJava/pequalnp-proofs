@@ -3659,98 +3659,135 @@ def word9 : Nat := (fromWords64 [0x8000080010,0x401000200040100,0x40100401080210
 def word10 : Nat := (fromWords64 [0x5ad6ad6b5a52b4a,0x5293ad694ad294a4,0xeb2a4a53a4a33a52,0x949ce94a4e739ca5,0x394a528c63294a31])
 def word11 : Nat := (projectedInput 4 1)
 def word12 : Nat := (projectedInput 4 6)
-def word13 : Nat := (2^44)
-def word14 : Nat := (projectedInput 4 0)
-def word15 : Nat := (projectedInput 4 3)
-def word16 : Nat := (projectedInput 4 5)
-def word17 : Nat := (projectedInput 4 7)
+def word13 : Nat := (projectedInput 4 0)
+def word14 : Nat := (projectedInput 4 3)
+def word15 : Nat := (projectedInput 4 5)
+def word16 : Nat := (projectedInput 4 7)
+def word17 : Nat := ((projectedInput 4 6) ||| (projectedInput 4 7))
 def word18 : Nat := (projectedInput 4 4)
-def word19 : Nat := (2^59)
-def word20 : Nat := (fromWords64 [70936231936,(2^25)])
-def word21 : Nat := (fromWords64 [68719478850,0x1000000000100000])
-def word22 : Nat := (fromWords64 [0x80000800,0x84200000008000])
-def word23 : Nat := (fromWords64 [67108928,0x80010800000400])
-def word24 : Nat := (fromWords64 [2097154,0x4010040000020])
-def word25 : Nat := (fromWords64 [65536,0x1000200840000001])
-def word26 : Nat := ((projectedInput 4 6) ||| (projectedInput 4 7))
-def word27 : Nat := (fromWords64 [0x56d6ada949d2b4a,0xd2b4a5274ad2b4ad,0x291a4653a4e54a4e,0x949d274a4e929465,0x394e539463194a32])
-def word28 : Nat := ((projectedInput 4 3) ||| (projectedInput 4 6))
-def word29 : Nat := (fromWords64 [0x56b4ad6b4a5295a,0x5295a4e949d2939d,0x293a4a54a4a749ce,0x93a4e7394e7394a5,0x29ca529c6118c631])
-def word30 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 5))
-def word31 : Nat := (2^50)
-def word32 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 1))
-def word33 : Nat := (fromWords64 [0x5294a5294a5294a,0x5294a5294a5294a5,0x2b3ace75ace7594e,0x739ce739ce739ce7,0x39ce739c21294a52])
-def word34 : Nat := (fromWords64 [8300517311,0xf7ffef5ffe9fffaf])
+def word19 : Nat := (2^44)
+def word20 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 5))
+def word21 : Nat := ((projectedInput 4 3) ||| (projectedInput 4 6))
+def word22 : Nat := (fromWords64 [70936231936,(2^25)])
+def word23 : Nat := (fromWords64 [68719478850,0x1000000000100000])
+def word24 : Nat := (fromWords64 [0x80000800,0x84200000008000])
+def word25 : Nat := (fromWords64 [67108928,0x80010800000400])
+def word26 : Nat := (fromWords64 [2097154,0x4010040000020])
+def word27 : Nat := (fromWords64 [65536,0x1000200840000001])
+def word28 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 1))
+def word29 : Nat := (fromWords64 [0x56d6ada949d2b4a,0xd2b4a5274ad2b4ad,0x291a4653a4e54a4e,0x949d274a4e929465,0x394e539463194a32])
+def word30 : Nat := (2^59)
+def word31 : Nat := (fromWords64 [0x56b4ad6b4a5295a,0x5295a4e949d2939d,0x293a4a54a4a749ce,0x93a4e7394e7394a5,0x29ca529c6118c631])
+def word32 : Nat := (2^50)
+def word33 : Nat := (2^48)
+def word34 : Nat := (fromWords64 [0x5294a5294a5294a,0x5294a5294a5294a5,0x2b3ace75ace7594e,0x739ce739ce739ce7,0x39ce739c21294a52])
 def word35 : Nat := (fromWords64 [0x10842108421,0x842108421084210])
-def word36 : Nat := (2^48)
-def word37 : Nat := ((projectedInput 4 3) ||| (projectedInput 4 7))
-def word38 : Nat := ((projectedInput 4 4) ||| (projectedInput 4 6))
-def word39 : Nat := ((projectedInput 4 4) ||| (projectedInput 4 7))
-def word40 : Nat := ((projectedInput 4 5) ||| (projectedInput 4 6))
-def word41 : Nat := ((projectedInput 4 5) ||| (projectedInput 4 7))
-def word42 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 6))
-def word43 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 7))
-def word44 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 6))
-def word45 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 7))
-def word46 : Nat := 0x2800000000000000
-def word47 : Nat := (fromWords64 [2112,0])
-def word48 : Nat := (fromWords64 [20971520,0])
-def word49 : Nat := ((projectedInput 4 0) ^^^ mz 4)
-def word50 : Nat := (fromWords64 [0x6739ce718c6318c,0x6318c6318c6318c6,0x316c5ad8c5ad8b5a,0xd6b5ad6b5ad5ad6b,0x5ad6b5aca539ce73])
-def word51 : Nat := ((projectedInput 4 1) &&& (projectedInput 4 5))
-def word52 : Nat := (2^63)
-def word53 : Nat := (fromWords64 [0x6339c66f7bdf17c,0x5f17bdef7c5f17c5,0xef5bd6b7bdab7b56,0xd6adab6b56d4a529,0x5a5695a4a529ce53])
-def word54 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 3))
-def word55 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 4))
-def word56 : Nat := ((projectedInput 4 3) ||| (projectedInput 4 5))
-def word57 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 4))
-def word58 : Nat := (fromWords64 [(2^48),0x4000000100021000,0,(2^35)])
-def word59 : Nat := (fromWords64 [524288,(2^33),0x10040100000000,64,0])
-def word60 : Nat := (fromWords64 [(2^44),0x4000800108,0,(2^31),0])
-def word61 : Nat := (fromWords64 [0x42108400000000,0,128,0,0])
-def word62 : Nat := (fromWords64 [40960,0])
-def word63 : Nat := (fromWords64 [0x50000000,0])
-def word64 : Nat := (fromWords64 [7226742719,0xd7ffaf57fe9fffaf])
-def word65 : Nat := ((projectedInput 5 3) ||| (projectedInput 5 6))
-def word66 : Nat := ((projectedInput 6 3) ||| (projectedInput 6 6))
-def word67 : Nat := ((projectedInput 20 3) ||| (projectedInput 20 6))
-def word68 : Nat := ((projectedInput 36 3) ||| (projectedInput 36 6))
-def word69 : Nat := ((projectedInput 21 3) ||| (projectedInput 21 6))
-def word70 : Nat := ((projectedInput 37 3) ||| (projectedInput 37 6))
-def word71 : Nat := ((projectedInput 38 3) ||| (projectedInput 38 6))
-def word72 : Nat := ((projectedInput 133 3) ||| (projectedInput 133 6))
-def word73 : Nat := ((projectedInput 164 3) ||| (projectedInput 164 6))
-def word74 : Nat := ((projectedInput 39 3) ||| (projectedInput 39 6))
-def word75 : Nat := ((projectedInput 53 3) ||| (projectedInput 53 6))
-def word76 : Nat := ((projectedInput 149 3) ||| (projectedInput 149 6))
-def word77 : Nat := ((projectedInput 165 3) ||| (projectedInput 165 6))
-def word78 : Nat := ((projectedInput 166 3) ||| (projectedInput 166 6))
-def word79 : Nat := (fromWords64 [0x56b4ad6b4ad695a,0xd295a4e949d2939d,0x293aca55a4a749d2,0x93a527394e7394e7,0x29ce529c61294652])
-def word80 : Nat := (fromWords64 [5301598111,0x7ffbe7dfdfb7dfff])
-def word81 : Nat := (((projectedInput 182 0) &&& (projectedInput 182 3)) &&& (projectedInput 182 6))
-def word82 : Nat := (fromWords64 [0xfff7bdde,0xfff7f7bbddfef7fb])
-def word83 : Nat := ((projectedInput 4 0) &&& (projectedInput 4 1))
-def word84 : Nat := (fromWords64 [0x8400084010,0x8421000210042108,0x4010842108421000,0x8400004200042,0x84210800000021])
-def word85 : Nat := (fromWords64 [0x40008021084010,0x401084210040100,0x4210842108021004,0x8020004010842,0x80200800100020])
-def word86 : Nat := ((projectedInput 4 3) &&& (projectedInput 4 6))
-def word87 : Nat := (fromWords64 [0x42108401000200,0x420084210842108,0x4200042008401080,0x100021084200800,0x1000210002000400])
-def word88 : Nat := ((projectedInput 4 6) &&& (projectedInput 4 7))
-def word89 : Nat := (fromWords64 [0x42108421084210,0x8421084210842108,0x4000000000000084,0x2108421084200000,0x42000000])
-def word90 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 5))
-def word91 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 3))
-def word92 : Nat := ((projectedInput 4 3) ||| (projectedInput 4 4))
-def word93 : Nat := ((projectedInput 4 4) ||| (projectedInput 4 5))
-def word94 : Nat := (fromWords64 [7226771391,0xd7fbef5ffe9fefaf])
-def word95 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 5))
-def word96 : Nat := (fromWords64 [8300517309,0xf7faef5efe9dffaf])
-def word97 : Nat := (fromWords64 [8300517311,0x77feaf5fbe9f7faf])
-def word98 : Nat := (fromWords64 [0x15ad695a529,0x4acab29d27294a32])
-def word99 : Nat := (fromWords64 [0x15ad695a529,0x49cab49d27294a32])
-def word100 : Nat := (fromWords64 [0x15ad2b5a529,0x4a4eb494e7294652])
-def word101 : Nat := (fromWords64 [0x15ad2b5a529,0x4a4eb29567294652])
-def word102 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 6)) ||| (projectedInput 4 7))
-def word103 : Nat := (fromWords64 [8233408447,0xf7efef57fe97ffaf])
-def word104 : Nat := (fromWords64 [8299468695,0xf7f7ef4ffc9fffaf])
+def word36 : Nat := 0x2800000000000000
+def word37 : Nat := (fromWords64 [2112,0])
+def word38 : Nat := (fromWords64 [20971520,0])
+def word39 : Nat := ((projectedInput 4 0) ^^^ mz 4)
+def word40 : Nat := (fromWords64 [0x6739ce718c6318c,0x6318c6318c6318c6,0x316c5ad8c5ad8b5a,0xd6b5ad6b5ad5ad6b,0x5ad6b5aca539ce73])
+def word41 : Nat := (2^63)
+def word42 : Nat := (2^51)
+def word43 : Nat := ((projectedInput 4 1) &&& (projectedInput 4 5))
+def word44 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 3))
+def word45 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 4))
+def word46 : Nat := ((projectedInput 4 3) ||| (projectedInput 4 5))
+def word47 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 4))
+def word48 : Nat := (fromWords64 [0x6339c66f7bdf17c,0x5f17bdef7c5f17c5,0xef5bd6b7bdab7b56,0xd6adab6b56d4a529,0x5a5695a4a529ce53])
+def word49 : Nat := ((projectedInput 4 3) ||| (projectedInput 4 7))
+def word50 : Nat := ((projectedInput 4 4) ||| (projectedInput 4 6))
+def word51 : Nat := ((projectedInput 4 4) ||| (projectedInput 4 7))
+def word52 : Nat := ((projectedInput 4 5) ||| (projectedInput 4 6))
+def word53 : Nat := ((projectedInput 4 5) ||| (projectedInput 4 7))
+def word54 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 6))
+def word55 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 7))
+def word56 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 6))
+def word57 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 7))
+def word58 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 6)) ||| (projectedInput 4 7))
+def word59 : Nat := (fromWords64 [(2^44),0x4000800108,0,(2^31),0])
+def word60 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 5))
+def word61 : Nat := (fromWords64 [(2^48),0x4000000100021000,0,(2^35)])
+def word62 : Nat := (fromWords64 [524288,(2^33),0x10040100000000,64,0])
+def word63 : Nat := (fromWords64 [0x42108400000000,0,128,0,0])
+def word64 : Nat := (fromWords64 [40960,0])
+def word65 : Nat := (fromWords64 [0x50000000,0])
+def word66 : Nat := (fromWords64 [7226742719,0xd7ffaf57fe9fffaf])
+def word67 : Nat := ((projectedInput 5 3) ||| (projectedInput 5 6))
+def word68 : Nat := ((projectedInput 6 3) ||| (projectedInput 6 6))
+def word69 : Nat := ((projectedInput 20 3) ||| (projectedInput 20 6))
+def word70 : Nat := ((projectedInput 36 3) ||| (projectedInput 36 6))
+def word71 : Nat := ((projectedInput 21 3) ||| (projectedInput 21 6))
+def word72 : Nat := ((projectedInput 37 3) ||| (projectedInput 37 6))
+def word73 : Nat := ((projectedInput 38 3) ||| (projectedInput 38 6))
+def word74 : Nat := ((projectedInput 133 3) ||| (projectedInput 133 6))
+def word75 : Nat := ((projectedInput 164 3) ||| (projectedInput 164 6))
+def word76 : Nat := ((projectedInput 39 3) ||| (projectedInput 39 6))
+def word77 : Nat := ((projectedInput 53 3) ||| (projectedInput 53 6))
+def word78 : Nat := ((projectedInput 149 3) ||| (projectedInput 149 6))
+def word79 : Nat := ((projectedInput 165 3) ||| (projectedInput 165 6))
+def word80 : Nat := ((projectedInput 166 3) ||| (projectedInput 166 6))
+def word81 : Nat := ((projectedInput 4 0) ||| (projectedInput 4 5))
+def word82 : Nat := ((projectedInput 4 1) ||| (projectedInput 4 3))
+def word83 : Nat := ((projectedInput 4 3) ||| (projectedInput 4 4))
+def word84 : Nat := ((projectedInput 4 4) ||| (projectedInput 4 5))
+def word85 : Nat := (fromWords64 [0x56b4ad6b4ad695a,0xd295a4e949d2939d,0x293aca55a4a749d2,0x93a527394e7394e7,0x29ce529c61294652])
+def word86 : Nat := (fromWords64 [8233408447,0xf7efef57fe97ffaf])
+def word87 : Nat := (fromWords64 [8300517309,0xf7faef5efe9dffaf])
+def word88 : Nat := (fromWords64 [8300517311,0x77feaf5fbe9f7faf])
+def word89 : Nat := (fromWords64 [8299468695,0xf7f7ef4ffc9fffaf])
+def word90 : Nat := (fromWords64 [8300517311,0xf7ffef5ffe9fffaf])
+def word91 : Nat := (fromWords64 [5301598111,0x7ffbe7dfdfb7dfff])
+def word92 : Nat := (((projectedInput 182 0) &&& (projectedInput 182 3)) &&& (projectedInput 182 6))
+def word93 : Nat := (fromWords64 [0xfff7bdde,0xfff7f7bbddfef7fb])
+def word94 : Nat := ((projectedInput 4 0) &&& (projectedInput 4 1))
+def word95 : Nat := (fromWords64 [0x8400084010,0x8421000210042108,0x4010842108421000,0x8400004200042,0x84210800000021])
+def word96 : Nat := (fromWords64 [0x40008021084010,0x401084210040100,0x4210842108021004,0x8020004010842,0x80200800100020])
+def word97 : Nat := ((projectedInput 4 3) &&& (projectedInput 4 6))
+def word98 : Nat := (fromWords64 [0x42108401000200,0x420084210842108,0x4200042008401080,0x100021084200800,0x1000210002000400])
+def word99 : Nat := ((projectedInput 4 6) &&& (projectedInput 4 7))
+def word100 : Nat := (fromWords64 [0x42108421084210,0x8421084210842108,0x4000000000000084,0x2108421084200000,0x42000000])
+def word101 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 0))
+def word102 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 3)) ||| (projectedInput 4 6))
+def word103 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 1))
+def word104 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 3)) ||| (projectedInput 4 6))
+def word105 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 4))
+def word106 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 4)) ||| (projectedInput 4 6))
+def word107 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 5))
+def word108 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 5)) ||| (projectedInput 4 6))
+def word109 : Nat := (((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 7))
+def word110 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 3))
+def word111 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 3))
+def word112 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 4))
+def word113 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 4))
+def word114 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 5))
+def word115 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 6))
+def word116 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 6))
+def word117 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 7))
+def word118 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 7))
+def word119 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 0))
+def word120 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 3))
+def word121 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 3)) ||| (projectedInput 4 5))
+def word122 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 4))
+def word123 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 4)) ||| (projectedInput 4 5))
+def word124 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 6))
+def word125 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 5)) ||| (projectedInput 4 6))
+def word126 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 7))
+def word127 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 5)) ||| (projectedInput 4 7))
+def word128 : Nat := (((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 0))
+def word129 : Nat := (((projectedInput 4 0) ||| (projectedInput 4 6)) ||| (projectedInput 4 7))
+def word130 : Nat := (((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 1))
+def word131 : Nat := (((projectedInput 4 1) ||| (projectedInput 4 6)) ||| (projectedInput 4 7))
+def word132 : Nat := (((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 3))
+def word133 : Nat := (((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 4))
+def word134 : Nat := (((projectedInput 4 4) ||| (projectedInput 4 6)) ||| (projectedInput 4 7))
+def word135 : Nat := (((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 5))
+def word136 : Nat := (((projectedInput 4 5) ||| (projectedInput 4 6)) ||| (projectedInput 4 7))
+def word137 : Nat := (fromWords64 [7226771391,0xd7fbef5ffe9fefaf])
+def word138 : Nat := (fromWords64 [0x15ad695a529,0x4acab29d27294a32])
+def word139 : Nat := (fromWords64 [0x15ad695a529,0x49cab49d27294a32])
+def word140 : Nat := (fromWords64 [0x15ad2b5a529,0x4a4eb494e7294652])
+def word141 : Nat := (fromWords64 [0x15ad2b5a529,0x4a4eb29567294652])
 
 lemma gradeStepAny {z g t : ℕ} {Q : List (ℕ × ℕ)} 
     (hp : pOk z Q = true) (hlim : g ≤ 16) (hg1 : 1 ≤ g)
@@ -4009,11 +4046,11 @@ lemma NewZ4K13T1B6 : BinarySearch.chk [] (pr grades2 4) 4 13 1 (2^39) 0 = false 
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma NewZ4K13T1B7 : BinarySearch.chk [] (pr grades2 4) 4 13 1 word13 0 = false := by decide +kernel
+lemma NewZ4K13T1B7 : BinarySearch.chk [] (pr grades2 4) 4 13 1 word19 0 = false := by decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma NewZ4K13T1B8 : BinarySearch.chk [] (pr grades2 4) 4 13 1 word19 0 = false := by decide +kernel
+lemma NewZ4K13T1B8 : BinarySearch.chk [] (pr grades2 4) 4 13 1 word30 0 = false := by decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -4041,9 +4078,9 @@ lemma NewZ4K13T1B14 : BinarySearch.chk [] (pr grades2 4) 4 13 1 (2^92) 0 = false
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma NewZ4K13T1B15 : BinarySearch.chk [] (pr grades2 4) 4 13 1 word34 1 = false := by decide +kernel
+lemma NewZ4K13T1B15 : BinarySearch.chk [] (pr grades2 4) 4 13 1 word90 1 = false := by decide +kernel
 
-def NewZ4K13T1Cases : List (ℕ × ℕ) := [(16, 0), (64, 0), (2097152, 0), (4194304, 0), (16777216, 0), (137438953472, 0), (549755813888, 0), (word13, 0), (word19, 0), ((2^70), 0), ((2^75), 0), ((2^77), 0), ((2^86), 0), ((2^88), 0), ((2^92), 0), (word34, 1)]
+def NewZ4K13T1Cases : List (ℕ × ℕ) := [(16, 0), (64, 0), (2097152, 0), (4194304, 0), (16777216, 0), (137438953472, 0), (549755813888, 0), (word19, 0), (word30, 0), ((2^70), 0), ((2^75), 0), ((2^77), 0), ((2^86), 0), ((2^88), 0), ((2^92), 0), (word90, 1)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma NewZ4K13T1Cover : mFull NewZ4K13T1Cases = true := by decide +kernel
@@ -4094,15 +4131,15 @@ lemma NewZ68K11T1B5 : BinarySearch.chk [] (pr grades3 68) 68 11 1 (2^43) 0 = fal
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma NewZ68K11T1B6 : BinarySearch.chk [] (pr grades3 68) 68 11 1 word13 0 = false := by decide +kernel
+lemma NewZ68K11T1B6 : BinarySearch.chk [] (pr grades3 68) 68 11 1 word19 0 = false := by decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma NewZ68K11T1B7 : BinarySearch.chk [] (pr grades3 68) 68 11 1 word31 0 = false := by decide +kernel
+lemma NewZ68K11T1B7 : BinarySearch.chk [] (pr grades3 68) 68 11 1 word32 0 = false := by decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma NewZ68K11T1B8 : BinarySearch.chk [] (pr grades3 68) 68 11 1 word52 0 = false := by decide +kernel
+lemma NewZ68K11T1B8 : BinarySearch.chk [] (pr grades3 68) 68 11 1 word41 0 = false := by decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -4130,9 +4167,9 @@ lemma NewZ68K11T1B14 : BinarySearch.chk [] (pr grades3 68) 68 11 1 (2^95) 0 = fa
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma NewZ68K11T1B15 : BinarySearch.chk [] (pr grades3 68) 68 11 1 word80 1 = false := by decide +kernel
+lemma NewZ68K11T1B15 : BinarySearch.chk [] (pr grades3 68) 68 11 1 word91 1 = false := by decide +kernel
 
-def NewZ68K11T1Cases : List (ℕ × ℕ) := [(8192, 0), (524288, 0), (4194304, 0), (536870912, 0), (137438953472, 0), (8796093022208, 0), (word13, 0), (word31, 0), (word52, 0), ((2^69), 0), ((2^70), 0), ((2^75), 0), ((2^90), 0), ((2^94), 0), ((2^95), 0), (word80, 1)]
+def NewZ68K11T1Cases : List (ℕ × ℕ) := [(8192, 0), (524288, 0), (4194304, 0), (536870912, 0), (137438953472, 0), (8796093022208, 0), (word19, 0), (word32, 0), (word41, 0), ((2^69), 0), ((2^70), 0), ((2^75), 0), ((2^90), 0), ((2^94), 0), ((2^95), 0), (word91, 1)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma NewZ68K11T1Cover : mFull NewZ68K11T1Cases = true := by decide +kernel
@@ -4515,7 +4552,7 @@ def oldMask : Nat := word2
 lemma oldMaskEq : mz 4 = oldMask := by decide +kernel
 def oldTarget : Nat := (fromWords64 [0x1eff78000001ef,0xf7beffbbdf7ff3ef,0x7fbc000001f7fefc,0x1eff7800000,0x7dffbf7bfd,0xe000000000000000,0x3dffbfbdf,0xef7bfdef7fbc5ea6,0x1eabd4c3c45ea61e,0xaf530f00000002b,0xd4c3d7a987a2bd4c,0x3c42f530f02bd4c3,0xc015ea61ebd4c3c6,0x160abd4c3c000000,0x6bd4c3c0d0057a9,0x87af530f01af530f,0xf0f0f0f0f0f0f0f,0xf0f0f0f0f0f0f0e,0xf0f0f0f0f0f0f0e,0xf0e0f0c0e0e0a00])
 lemma oldTargetEq : tz 4 = oldTarget := by decide +kernel
-def oldInput : V → Nat := ![word14, word11, word15, word18, word16, word12, word17]
+def oldInput : V → Nat := ![word13, word11, word14, word18, word15, word12, word16]
 lemma oldInputEq : ∀ v : V, inputWord v = oldInput v := by decide +kernel
 lemma rowMask : ∀ i : Fin 20, rho (rows i) (mz 4) = mask := by rw [oldMaskEq]; decide +kernel
 lemma rowTarget : ∀ i : Fin 20, rho (rows i) (tz 4) = target := by rw [oldTargetEq]; decide +kernel
@@ -4647,7 +4684,7 @@ def allBits : Nat := 2^97 - 1
 lemma allCovered : mFull [(allBits,1)] = true := by decide +kernel
 
 def seedAnd0 : Seed := .binary false 0 1
-def wiresAnd0 : List W := [⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩,⟨word83,word84,0,word84,3⟩]
+def wiresAnd0 : List W := [⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩,⟨word94,word95,0,word95,3⟩]
 
 def expandChunks : List (Nat × List Nat) := [(0,[0,1,2,3]),(4,[4,5,6,7]),(4,[8,9,10,11]),(4,[12,13,14,15]),(4,[16,17,18,19]),(4,[20,21,22,23]),(4,[24,25,26,27]),(4,[28,29,30,31]),(4,[32,33,34,35]),(4,[36,37,38,39]),(4,[40,41,42,43]),(4,[44,45,46,47]),(4,[48,49,50,51]),(4,[52,53,54,55]),(4,[56,57,58,59]),(4,[60,61,62,63]),(4,[64,65,66,67]),(4,[68,69,70,71]),(4,[72,73,74,75]),(4,[76,77,78,79]),(4,[80,81,82,83]),(4,[84,85,86,87]),(4,[88,89,90,91]),(4,[92,93,94,95]),(4,[96,97,98,99]),(4,[100,101,102,103]),(4,[104,105,106,107]),(4,[108,109,110,111]),(4,[112,113,114,115]),(4,[116,117,118,119]),(4,[120,121,122,123]),(4,[124,125,126,127]),(4,[5,5,5,5]),(4,[5,5]),(2,[5]),(1,[5]),(1,[5,5,5,5]),(1,[5]),(1,[7,7]),(7,[9,9,9,9]),(4,[9,9]),(2,[9]),(1,[9]),(1,[9,9,9,9]),(1,[9]),(1,[10,10,10,10]),(4,[10,10]),(2,[10]),(1,[10]),(1,[10,10,10,10]),(1,[10]),(1,[11]),(9,[13]),(1,[14,14]),(6,[18,18,18,18]),(4,[18,18]),(2,[18]),(1,[18]),(1,[18,18,18,18]),(1,[18]),(1,[19,19]),(31,[20,20,20,20]),(4,[20,20]),(2,[20]),(1,[20]),(1,[20,20,20,20]),(1,[20]),(1,[21]),(1,[22]),(5,[25,25]),(1,[26]),(4,[28,28]),(3,[33,33,33,33]),(4,[33,33]),(2,[33]),(1,[33]),(1,[33,33,33,33]),(1,[33]),(1,[34,34,34,34]),(4,[34,34]),(2,[34]),(1,[34]),(1,[34,34,34,34]),(1,[34]),(1,[35]),(9,[36,36,36,36]),(4,[36,36]),(2,[36]),(1,[36]),(1,[36,36,36,36]),(1,[36]),(1,[38]),(6,[40,40,40,40]),(4,[40,40]),(2,[40]),(1,[40]),(1,[40,40,40,40]),(1,[40]),(4,[44]),(3,[48,48,48,48]),(4,[48,48]),(2,[48]),(1,[48]),(1,[48,48,48,48]),(1,[48]),(1,[49]),(3,[56]),(1,[65,65,65,65]),(4,[65,65]),(2,[65]),(1,[65]),(1,[65,65,65,65]),(1,[65]),(1,[66,66,66,66]),(4,[66,66]),(2,[66]),(1,[66]),(1,[66,66,66,66]),(1,[66]),(1,[67]),(30,[68,68,68,68]),(4,[68,68]),(2,[68]),(1,[68]),(1,[68,68,68,68]),(1,[68]),(1,[70]),(5,[72,72,72,72]),(4,[72,72]),(2,[72]),(1,[72]),(1,[72,72,72,72]),(1,[72]),(3,[76]),(3,[80,80,80,80]),(4,[80,80]),(2,[80]),(1,[80]),(1,[80,80,80,80]),(1,[80]),(1,[81]),(1,[88]),(1,[96,96,96,96]),(4,[96,96]),(2,[96]),(1,[96]),(1,[96,96,96,96]),(1,[96]),(3,[5,9,10,18]),(1,[20,33,34,36,40,48,65,66]),(1,[68,72,80,96]),(1,[5,9,10,18]),(1,[20,33,34,36,40,48,65,66]),(1,[68,72,80,96]),(1,[5,9,10,18]),(1,[20,33,34,36,40,48,65,66]),(1,[68,72,80,96]),(1,[5,7,9,10,11,18,19]),(1,[20,33,34,35,36,40,48,65,66,67]),(1,[68,72,80,96]),(91,[5,9,10,18]),(1,[20,33,34,36,40,48,65,66]),(1,[68,72,80,96]),(1,[5,7,9,10,14,18]),(1,[20,22,33,34,36,38,40,48,65,66]),(1,[68,70,72,80,96]),(48,[5,9,10,18]),(1,[20,33,34,36,40,48,65,66]),(1,[68,72,80,96]),(25,[5,9,10,13,14,18]),(1,[20,28,33,34,36,40,44,48,65,66]),(1,[68,72,76,80,96]),(25,[5,9,10,18]),(1,[20,33,34,36,40,48,65,66]),(1,[68,72,80,96]),(1,[5,9,10,18,19]),(2,[20,21,25,33,34,36,40,48,49,65,66]),(1,[68,72,80,81,96]),(1,[5,9,10,18]),(1,[20,25,26]),(1,[28,33,34,36,40,48,56,65,66]),(1,[68,72,80,88,96]),(1,[5,9,10,18]),(1,[20,33,34,36,40,48,65,66]),(1,[68,72,80,96]),(26,[5,9,10,18]),(1,[20,33,34,36,40,48,65,66]),(1,[68,72,80,96]),(257,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[3,6]),(7,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[3]),(9,[12]),(1,[6,12]),(6,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[3,17]),(31,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[17]),(1,[6]),(5,[17,24]),(1,[24]),(4,[12,24]),(3,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[3]),(9,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[6]),(6,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(4,[12]),(3,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[17]),(3,[24]),(1,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[3]),(30,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[6]),(5,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(3,[12]),(3,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(1,[17]),(1,[24]),(1,[0,1,2,3]),(4,[4,6]),(2,[8]),(1,[12]),(1,[16,17,24,32]),(1,[64]),(3,[0,0,0,0]),(1,[0,0,0,0,0,0,0,0]),(1,[0,0,0,0]),(1,[1,1,1,1]),(1,[1,1,1,1,1,1,1,1]),(1,[1,1,1,1]),(1,[2,2,2,2]),(1,[2,2,2,2,2,2,2,2]),(1,[2,2,2,2]),(1,[3,3,3,3,3,3,3]),(1,[3,3,3,3,3,3,3,3,3,3]),(1,[3,3,3,3]),(91,[4,4,4,4]),(1,[4,4,4,4,4,4,4,4]),(1,[4,4,4,4]),(1,[6,6,6,6,6,6]),(1,[6,6,6,6,6,6,6,6,6,6]),(1,[6,6,6,6,6]),(48,[8,8,8,8]),(1,[8,8,8,8,8,8,8,8]),(1,[8,8,8,8]),(25,[12,12,12,12,12,12]),(1,[12,12,12,12,12,12,12,12,12,12]),(1,[12,12,12,12,12]),(25,[16,16,16,16]),(1,[16,16,16,16,16,16,16,16]),(1,[16,16,16,16]),(1,[17,17,17,17,17]),(2,[17,17,17,17,17,17,17,17,17,17,17]),(1,[17,17,17,17,17]),(1,[24,24,24,24]),(1,[24,24,24]),(1,[24,24,24,24,24,24,24,24,24]),(1,[24,24,24,24,24]),(1,[32,32,32,32]),(1,[32,32,32,32,32,32,32,32]),(1,[32,32,32,32]),(26,[64,64,64,64]),(1,[64,64,64,64,64,64,64,64]),(1,[64,64,64,64])]
 def expandRows : List Nat :=
@@ -4848,7 +4885,7 @@ theorem monoFirstGatesBound
     · subst w; exact clash (by rw [op_self]; exact ha)
     exact binaryRepresentatives d (checked d) v w same tail
 
-noncomputable def monoSearchAnd0 (h ph : Nat) := anySub false word1 wiresAnd0 0 (fun r => BinarySearch.startv word1 word2 word0 (fromWords64 [0x6739c6318bdf17b,0xdef7c62f7c5ef7bd,0xf15bd6b7bd6b7b5a,0xd6ad6d6b56b5ad29,0x5a5294a4a539ce52]) 12 0 word83 h ph r)
+noncomputable def monoSearchAnd0 (h ph : Nat) := anySub false word1 wiresAnd0 0 (fun r => BinarySearch.startv word1 word2 word0 (fromWords64 [0x6739c6318bdf17b,0xdef7c62f7c5ef7bd,0xf15bd6b7bd6b7b5a,0xd6ad6d6b56b5ad29,0x5a5294a4a539ce52]) 12 0 word94 h ph r)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma sameMonoAnd0 (h ph : Nat) : monoSeedTest seedAnd0 h ph = monoSearchAnd0 h ph := rfl
@@ -4860,9 +4897,9 @@ lemma okMonoAllAnd0 : monoSeedTest seedAnd0 allBits 1 = false := by
   decide +kernel
 
 def seedAnd1 : Seed := .binary false 1 4
-def wiresAnd1 : List W := [⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩,⟨word51,word85,0,word85,3⟩]
+def wiresAnd1 : List W := [⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩,⟨word43,word96,0,word96,3⟩]
 
-noncomputable def monoSearchAnd1 (h ph : Nat) := anySub false word1 wiresAnd1 0 (fun r => BinarySearch.startv word1 word2 word0 word53 12 0 word51 h ph r)
+noncomputable def monoSearchAnd1 (h ph : Nat) := anySub false word1 wiresAnd1 0 (fun r => BinarySearch.startv word1 word2 word0 word48 12 0 word43 h ph r)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma sameMonoAnd1 (h ph : Nat) : monoSeedTest seedAnd1 h ph = monoSearchAnd1 h ph := rfl
@@ -4874,9 +4911,9 @@ lemma okMonoAllAnd1 : monoSeedTest seedAnd1 allBits 1 = false := by
   decide +kernel
 
 def seedAnd2 : Seed := .binary false 2 5
-def wiresAnd2 : List W := [⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩,⟨word86,word87,0,word87,3⟩]
+def wiresAnd2 : List W := [⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩,⟨word97,word98,0,word98,3⟩]
 
-noncomputable def monoSearchAnd2 (h ph : Nat) := anySub false word1 wiresAnd2 0 (fun r => BinarySearch.startv word1 word2 word0 (fromWords64 [0x6318c6317c62f8c,0x5ef8bdef7bdef7bd,0xef6c56b8bd6d7ada,0xd5b5ab5ad6b5a56b,0x4ad694aca339ca73]) 12 0 word86 h ph r)
+noncomputable def monoSearchAnd2 (h ph : Nat) := anySub false word1 wiresAnd2 0 (fun r => BinarySearch.startv word1 word2 word0 (fromWords64 [0x6318c6317c62f8c,0x5ef8bdef7bdef7bd,0xef6c56b8bd6d7ada,0xd5b5ab5ad6b5a56b,0x4ad694aca339ca73]) 12 0 word97 h ph r)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma sameMonoAnd2 (h ph : Nat) : monoSeedTest seedAnd2 h ph = monoSearchAnd2 h ph := rfl
@@ -4888,9 +4925,9 @@ lemma okMonoAllAnd2 : monoSeedTest seedAnd2 allBits 1 = false := by
   decide +kernel
 
 def seedAnd3 : Seed := .binary false 5 6
-def wiresAnd3 : List W := [⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩,⟨word88,word89,0,word89,3⟩]
+def wiresAnd3 : List W := [⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩,⟨word99,word100,0,word100,3⟩]
 
-noncomputable def monoSearchAnd3 (h ph : Nat) := anySub false word1 wiresAnd3 0 (fun r => BinarySearch.startv word1 word2 word0 (fromWords64 [0x6318c62f7bdef7b,0xdef7bdef7bdef7bd,0xf16c5ad8c5ad8ad6,0xb5ad6b5ad6b5ad6b,0x5ad6b5ac6339ce73]) 12 0 word88 h ph r)
+noncomputable def monoSearchAnd3 (h ph : Nat) := anySub false word1 wiresAnd3 0 (fun r => BinarySearch.startv word1 word2 word0 (fromWords64 [0x6318c62f7bdef7b,0xdef7bdef7bdef7bd,0xf16c5ad8c5ad8ad6,0xb5ad6b5ad6b5ad6b,0x5ad6b5ac6339ce73]) 12 0 word99 h ph r)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma sameMonoAnd3 (h ph : Nat) : monoSeedTest seedAnd3 h ph = monoSearchAnd3 h ph := rfl
@@ -4915,153 +4952,6 @@ theorem monoAndCases : ∀ j : Fin 4, ¬ Steps mask target 12 0
 
 end PEqualNP.Outside.L_meta_52180.PinnedFirstGateOrbits.Small
 
-namespace PEqualNP.Outside.L_meta_52180.BinarySearch
-noncomputable def orderedLook (allowed : List Nat) (l m g K : Nat) (fuel : Nat) : Nat → Nat → Nat → Nat → List W → Bool :=
-  Nat.rec (motive := fun _ => Nat → Nat → Nat → Nat → List W → Bool) (fun _ _ _ _ _ => true)
-    (fun _ ih k t κ z v => Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y =>
-      Bool.rec (motive := fun _ => Bool) (mv (look l m g K) l m g k t z v y) true
-        (nodeO (fun s z r => allowed.contains s && ih (Nat.sub k 1) t s z r) κ (pos t) l m g (Nat.sub (Nat.sub k t) y) v.length z v pairsS))) true (Nat.ble v.length 1)) fuel
-def FrontExclusions (allowed : List Nat) (R : Nat → Nat) (m T k t : Nat) (S : Finset Nat) : Prop :=
-  ∀ d a b, R a ≠ 0 → R b ≠ 0 → ¬ allowed.contains (op d a b) = true →
-    ∀ n, k = n+1 → ¬ Steps m T n t (insert (op d a b) (S : Set Nat))
-section
-variable {R : Nat → Nat} {P : List Nat} {l m g T : Nat} (X : Ctx P l m g T)
-include X
-lemma orderedOneSound (allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K : ℕ} {f : ℕ → ℕ → ℕ → ℕ → List W → Bool}
-    (hF : ∀ (k t κ z : ℕ) (v : List W) (S : Finset ℕ), f k t κ z v = false → StOk P T l k t z v S → (∀ w ∈ v, w.r = R w.s) →
-      ∀ k' ≤ k, LiveG R m T κ k' t S → NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))) → FrontExclusions allowed R m T k' t S → False)
-    {k t κ z y : ℕ} {v : List W} {S : Finset ℕ} (hs : StOk P T l k t z v S) (hcod : ∀ w ∈ v, w.r = R w.s) (hlen : 2 ≤ v.length)
-    {k' : ℕ} (hk : k' ≤ k) (hl : LiveG R m T κ k' t S) (hmW : NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))))
-    (excluded : FrontExclusions allowed R m T k' t S)
-    (hy : y = 0 ∨ (y = 1 ∧ v.length + t = k ∧ NK Z0 m T k' t S))
-    (h2 : mv (look l m g K) l m g k t z v y = false)
-    (h1 : ∀ a ∈ v, ∀ c ∈ v, a.s ≠ c.s → a.r ≠ 0 → c.r ≠ 0 → ∃ go : (L_meta_52180.X → L_meta_52180.X → Bool) → List L_meta_52180.X → Bool,
-      nodeO (fun s z r => allowed.contains s && f (k - 1) t s z r) κ (pos' t) l m g (k - t - y) v.length z v go = false ∧
-      ∀ h, go h (v.map (mkx (pos' t) l (wst (pos' t) l v))) = false →
-        h (mkx (pos' t) l (wst (pos' t) l v) a) (mkx (pos' t) l (wst (pos' t) l v) c) = false ∨
-        h (mkx (pos' t) l (wst (pos' t) l v) c) (mkx (pos' t) l (wst (pos' t) l v) a) = false) : False := by
-  have hmin : Min Z0 m T k' t S := ⟨hl.live, hmW.mono (C_mono Set.subset_union_right)⟩
-  have hcard := hs.rep.card
-  rcases front_min hR2 hR hl hmW with hlR | ⟨k0, d, a, b, S1, rfl, ha, hb', hκ, hb, hl1⟩
-  · exact mv_sound X hR (look_sound X hR K) hs (fun w hw => Or.inr (hcod w hw)) hlen h2 k' hk ⟨hlR, hmin.2⟩ (hy.imp id fun ⟨q1, q2, q3⟩ => ⟨q1, q2, q3.toR⟩)
-  · obtain ⟨k, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
-    obtain ⟨wa, hwa, rfl⟩ := hs.rep.mem.1 hb.sub.1
-    obtain ⟨wb, hwb, rfl⟩ := hs.rep.mem.1 hb.sub.2.1
-    obtain ⟨go, hg1, hg2⟩ := h1 wa hwa wb hwb hb.1 (by rw [hcod wa hwa]; exact ha) (by rw [hcod wb hwb]; exact hb')
-    obtain ⟨z', r, hf, hst, hmem⟩ := node_biO X hs hmin (by omega) rfl rfl (NK.sizeB hcard hmin hk hb hl1.live hy) hb hl1.live hκ (fun h xs hp a c ha hc hax hcy hxs => by
-      subst hxs
-      rw [hs.rep.inj ha hwa hax, hs.rep.inj hc hwb hcy]
-      exact hg2 h hp) hg1
-    have hfr : R (op d wa.s wb.s) = 0 := by
-      by_contra hne
-      refine hmW k0 t le_rfl (by simp) (hl1.live.steps.widen fun x hx => ?_)
-      have hx' := hb.sub.2.2 hx
-      simp only [Finset.mem_insert] at hx'
-      rcases hx' with rfl | hx'
-      · exact Or.inl (Or.inl hne)
-      · exact Or.inl (Or.inr hx')
-    have permit : allowed.contains (op d wa.s wb.s) = true := by
-      by_contra bad
-      apply excluded d wa.s wb.s ha hb' bad k0 rfl
-      exact hl1.live.steps.widen fun x hx => by simpa using hb.sub.2.2 hx
-    change (allowed.contains (op d wa.s wb.s) && f _ _ _ _ _) = false at hf
-    rw [permit, Bool.true_and] at hf
-    refine hF _ _ _ _ _ _ hf hst ?_ k0 (by simpa using hk) hl1 ?_ ?_
-    · intro w hw
-      rcases hmem w hw with ⟨e1, e2⟩ | h
-      · rw [e1, e2, hfr]
-      · exact hcod w h
-    · intro q u hu hq hs'
-      refine hmW (q + 1) u hu (by split_ifs at hq ⊢ <;> omega) (.bi (d := d) (a := wa.s) (b := wb.s) (Or.inl (Or.inr hb.sub.1)) (Or.inl (Or.inr hb.sub.2.1)) (hs'.widen ?_))
-      rintro x ((hx | hx) | hx)
-      · exact Or.inr (Or.inl (Or.inl hx))
-      · have hx' := hb.sub.2.2 hx
-        simp only [Finset.mem_insert] at hx'
-        rcases hx' with rfl | hx'
-        · exact Or.inl rfl
-        · exact Or.inr (Or.inl (Or.inr hx'))
-      · exact Or.inr (Or.inr hx)
-    · intro d' x y hx hy bad n hn tail
-      apply excluded d' x y hx hy bad (n+1) (by omega)
-      refine Steps.bi (d := d) (a := wa.s) (b := wb.s) (Or.inr hb.sub.1) (Or.inr hb.sub.2.1) (tail.widen ?_)
-      rintro v (h | h)
-      · exact Or.inr (Or.inl h)
-      · rcases Finset.mem_insert.mp (hb.sub.2.2 h) with he | he
-        · exact Or.inl he
-        · exact Or.inr (Or.inr he)
-theorem orderedLookSound (allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K : ℕ} : ∀ (fuel k t κ z : ℕ) (v : List W) (S : Finset ℕ),
-    orderedLook allowed l m g K fuel k t κ z v = false → StOk P T l k t z v S → (∀ w ∈ v, w.r = R w.s) →
-      ∀ k' ≤ k, LiveG R m T κ k' t S → NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))) → FrontExclusions allowed R m T k' t S → False := by
-  intro fuel
-  induction fuel with
-  | zero => intro k t κ z v S h; simp [orderedLook] at h
-  | succ fuel ih =>
-    intro k t κ z v S h hs hcod k' hk hl hmW excluded
-    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y => Bool.rec (motive := fun _ => Bool) (mv (look l m g K) l m g k t z v y) true
-        (nodeO (fun s z r => allowed.contains s && orderedLook allowed l m g K fuel (k - 1) t s z r) κ (pos t) l m g (k - t - y) v.length z v pairsS))) true (Nat.ble v.length 1) : Bool) = false at h
-    rw [bR, pos_eq] at h
-    cases h0 : Nat.ble v.length 1 with
-    | true => rw [h0] at h; simp at h
-    | false =>
-      rw [h0, cond_false] at h
-      have hlen : 2 ≤ v.length := by
-        by_contra hc
-        rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
-      have hmin : Min Z0 m T k' t S := ⟨hl.live, hmW.mono (C_mono Set.subset_union_right)⟩
-      obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hmin hk
-      have hy := (hFy _).symm.trans h
-      beta_reduce at hy
-      obtain ⟨hy1, hy2⟩ := or_false' X hy
-      refine orderedOneSound X allowed hR hR2 ih hs hcod hlen hk hl hmW excluded hyk hy2 fun a ha c hc hne har hcr => ⟨pairsS, hy1, fun h hp => ?_⟩
-      exact pairs_any hp (fs_mem (List.mem_map_of_mem ha) har) (fs_mem (List.mem_map_of_mem hc) hcr) (fun e => hne (congrArg L_meta_52180.X.s e))
-end
-
-noncomputable def orderedTop (allowed : List Nat) (l m g K H ph k t z : ℕ) (v : List W) : Bool :=
-  Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y =>
-    Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (mv (look l m g K) l m g k t z v y) (Nat.beq ph 1)) true
-      (nodeO (fun s z r => allowed.contains s && orderedLook allowed l m g K K (Nat.sub k 1) t s z r) 0 (pos t) l m g (Nat.sub (Nat.sub k t) y) v.length z v (fun h xs => pairsC H h (fs xs))))) true (Nat.ble v.length 1)
-section
-variable {R : Nat → Nat} {P : List Nat} {l m g T : Nat} (X : Ctx P l m g T)
-include X
-lemma orderedTopSound (allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K k t z : ℕ} {v : List W} {S : Finset ℕ} {M : List (ℕ × ℕ)}
-    (hM : mFull M = true) (h : ∀ p ∈ M, orderedTop allowed l m g K p.1 p.2 k t z v = false) (hs : StOk P T l k t z v S) (hcod : ∀ w ∈ v, w.r = R w.s)
-    {k' : ℕ} (hk : k' ≤ k) (hl : Live Z0 m T k' t S) (hmW : NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ)))) (excluded : FrontExclusions allowed R m T k' t S) : False := by
-  simp only [mFull, Bool.and_eq_true, List.all_eq_true, List.mem_range, List.any_eq_true] at hM
-  obtain ⟨hM1, p0, hp0, hp1⟩ := hM
-  have un : ∀ p ∈ M, 2 ≤ v.length ∧ tst (pos' t) l (k + 1 - t) v (fun y =>
-      Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (mv (look l m g K) l m g k t z v y) (Nat.beq p.2 1)) true
-      (nodeO (fun s z r => allowed.contains s && orderedLook allowed l m g K K (k - 1) t s z r) 0 (pos' t) l m g (k - t - y) v.length z v (fun h xs => pairsC p.1 h (fs xs)))) = false := by
-    intro p hp
-    have h := h p hp
-    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y =>
-      Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (mv (look l m g K) l m g k t z v y) (Nat.beq p.2 1)) true
-      (nodeO (fun s z r => allowed.contains s && orderedLook allowed l m g K K (k - 1) t s z r) 0 (pos t) l m g (k - t - y) v.length z v (fun h xs => pairsC p.1 h (fs xs))))) true (Nat.ble v.length 1) : Bool) = false at h
-    rw [bR, pos_eq] at h
-    cases h0 : Nat.ble v.length 1 with
-    | true => rw [h0] at h; simp at h
-    | false =>
-      rw [h0, cond_false] at h
-      refine ⟨?_, h⟩
-      by_contra hc
-      rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
-  have hmin : Min Z0 m T k' t S := ⟨hl, hmW.mono (C_mono Set.subset_union_right)⟩
-  obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hmin hk
-  have un2 := fun p hp => (hFy _).symm.trans (un p hp).2
-  refine orderedOneSound X allowed hR hR2 (K := K) (f := orderedLook allowed l m g K K) (orderedLookSound X allowed hR hR2 (K := K) K) hs hcod (un p0 hp0).1 hk hl.toG0 hmW excluded hyk ?_ ?_
-  · have := (or_false' X (un2 p0 hp0)).2
-    rw [bR, hp1, cond_true] at this; exact this
-  · intro a ha c hc hne har hcr
-    obtain ⟨p, hpM, hpb⟩ := hM1 ((a.s + c.s) % MM) (Nat.mod_lt _ (by decide))
-    rw [← hb_mod] at hpb
-    refine ⟨_, (or_false' X (un2 p hpM)).1, fun h hp => ?_⟩
-    have hpw := pairsC_false hp
-    have : Std.Symm (fun a b : L_meta_52180.X => hb p.1 (a.s + b.s) = true → (h a b = false ∨ h b a = false)) :=
-      ⟨fun a b h e => (h (by rw [Nat.add_comm]; exact e)).symm⟩
-    exact (hpw.imp (S := fun a b => hb p.1 (a.s + b.s) = true → (h a b = false ∨ h b a = false)) fun h e => Or.inl (h e)).forall
-      (fs_mem (List.mem_map_of_mem ha) har) (fs_mem (List.mem_map_of_mem hc) hcr) (fun e => hne (congrArg L_meta_52180.X.s e)) hpb
-end
-end PEqualNP.Outside.L_meta_52180.BinarySearch
-
 namespace PEqualNP.Outside.L_meta_52180.BinarySearch.Seeded
 def mark (ys : List Nat) (m : Nat) (w : W) : W :=
   { w with r := if ys.any (fun y => (y &&& m) == w.s) then 3 else 0 }
@@ -5084,16 +4974,335 @@ lemma mark_valid {P T l k t z v S} (ys : List Nat) (m : Nat) (s : StOk P T l k t
     exact s.good x h
   · simpa [cnt,List.map_map,Function.comp_def,fl,mark] using s.bud
 
+end PEqualNP.Outside.L_meta_52180.BinarySearch.Seeded
+
+namespace PEqualNP.Outside.L_meta_52180.BinarySearch
+def FrontExclusions (allowed : List Nat) (R : Nat → Nat) (m T k t : Nat) (S : Finset Nat) : Prop :=
+  ∀ d a b, R a ≠ 0 → R b ≠ 0 → ¬ allowed.contains (op d a b) = true →
+    ∀ n, k = n+1 → ¬ Steps m T n t (insert (op d a b) (S : Set Nat))
+section
+variable {R : Nat → Nat} {P : List Nat} {l m g T : Nat} (X : Ctx P l m g T)
+include X
+end
+end PEqualNP.Outside.L_meta_52180.BinarySearch
+
+namespace PEqualNP.Outside.L_meta_52180.BinarySearch.Seeded
 noncomputable def orderedInitials (xs : List Nat) (must : Nat) (Q : List (Nat × Nat)) (Z K t : Nat) :=
   (avl (PZ Q) (mz Z) xs).sublists.filter fun r =>
     hasP must r && Nat.ble r.length (K+1-t) && ((cov (pos t) (lz Z) r &&& lz Z) == lz Z)
 
-noncomputable def orderedBucket (allowed ys : List Nat) (must : Nat) (Q : List (Nat × Nat)) (Z K t h ph : Nat) (v : List W) :=
+end PEqualNP.Outside.L_meta_52180.BinarySearch.Seeded
+
+namespace PEqualNP.Outside.L_meta_52180.PinnedFirstGateOrbits.Small
+open BinarySearch BinarySearch.Seeded
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 16000 in
+lemma seedRankSplit (s : Seed) {a : Nat} (ha : rank s.sources 4 a ≠ 0) :
+    a = (s.word &&& mz 4) ∨ rank rawP 4 a ≠ 0 := by
+  have h : a ∈ {x | rank s.sources 4 x ≠ 0} := ha
+  rw [rank_set] at h
+  obtain ⟨w,hw,rfl⟩ := h
+  rcases List.mem_cons.mp hw with rfl | hraw
+  · exact Or.inl rfl
+  · right
+    change w &&& mz 4 ∈ {x | rank rawP 4 x ≠ 0}
+    rw [rank_set]
+    exact ⟨w,hraw,rfl⟩
+
+end PEqualNP.Outside.L_meta_52180.PinnedFirstGateOrbits.Small
+
+namespace PEqualNP.Outside.L_meta_52180.BinarySearch
+def UnaryCut (ban : List Nat) (m T k t : Nat) (S : Finset Nat) : Prop :=
+  t ≤ 1 ∧ ∀ a ∈ ban, ∀ n, k = n+1 → t = 1 → ¬ Steps m T n 0 (insert (a ^^^ m) (S : Set Nat))
+
+lemma UnaryCut.zero (ban : List Nat) (m T k : Nat) (S : Finset Nat) : UnaryCut ban m T k 0 S :=
+  ⟨by decide, by intro a ha n hn impossible; cases impossible⟩
+
+lemma UnaryCut.afterBi {ban m T k t S S' R d a b} (cut : UnaryCut ban m T (k+1) t S)
+    (hb : Bi R d a b S S') : UnaryCut ban m T k t S' := by
+  refine ⟨cut.1,?_⟩
+  rintro w hw n rfl ht tail
+  apply cut.2 w hw (n+1) rfl ht
+  refine Steps.bi (d := d) (a := a) (b := b) (Or.inr hb.sub.1) (Or.inr hb.sub.2.1) (tail.widen ?_)
+  rintro x (hx | hx)
+  · exact Or.inr (Or.inl hx)
+  · rcases Finset.mem_insert.mp (hb.sub.2.2 hx) with e | h
+    · exact Or.inl e
+    · exact Or.inr (Or.inr h)
+noncomputable def filteredMove (ban : List Nat) (F : Nat → Nat → Nat → List W → Bool) (l m g k t z : Nat) (v : List W) (y : Nat) : Bool :=
+  (fun n => Bool.rec (motive := fun _ => Bool) (prd t (fun s => nots (fun q z v => cv (pos s) l v (tst (pos s) l (Nat.sub k s) v (fun y =>
+      Bool.rec (motive := fun _ => Bool) (prd s (fun s => nots (fun q' z v => cv (pos s) l v (tst (pos s) l (Nat.sub (Nat.sub k 1) s) v (fun y =>
+          node (F (Nat.sub k 3) s) (pos s) l m g (Nat.sub (Nat.sub (Nat.sub k 2) s) y) v.length z v (pairsQ q q'))))
+          m g (Nat.sub (Nat.sub (Nat.sub k 1) s) y) v.length z (Nat.succ q) v v)) true
+        (node (F (Nat.sub k 2) s) (pos s) l m g (Nat.sub (Nat.sub (Nat.sub k 1) s) y) v.length z v (pairsP q)))))
+      m g (Nat.sub (Nat.sub k s) y) n z 0 v (v.filter fun w => !ban.contains w.s))) true
+    (node (F (Nat.sub k 1) t) (pos t) l m g (Nat.sub (Nat.sub k t) y) n z v pairsN)) v.length
+noncomputable def filteredLook (ban : List Nat) (l m g : Nat) (fuel : Nat) : Nat → Nat → Nat → List W → Bool :=
+  Nat.rec (motive := fun _ => Nat → Nat → Nat → List W → Bool) (fun _ _ _ _ => true)
+    (fun _ ih k t z v => Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y => filteredMove ban ih l m g k t z v y)) true (Nat.ble v.length 1)) fuel
+lemma filteredMoveFalse (ban : List Nat) (F : ℕ → ℕ → ℕ → List W → Bool) (l m g k t z : ℕ) (v : List W) (y : ℕ) (h : filteredMove ban F l m g k t z v y = false) :
+    node (F (k - 1) t) (pos' t) l m g (k - t - y) v.length z v pairsN = false ∧
+    ∀ s, t = s + 1 → nots (fun q z v => cv (pos' s) l v (tst (pos' s) l (k - s) v (fun y =>
+      bif node (F (k - 2) s) (pos' s) l m g (k - 1 - s - y) v.length z v (pairsP q) then true
+      else prd s (fun s => nots (fun q' z v => cv (pos' s) l v (tst (pos' s) l (k - 1 - s) v (fun y =>
+        node (F (k - 3) s) (pos' s) l m g (k - 2 - s - y) v.length z v (pairsQ q q'))))
+        m g (k - 1 - s - y) v.length z (q + 1) v v)))) m g (k - s - y) v.length z 0 v (v.filter fun w => !ban.contains w.s) = false := by
+  change (Bool.rec (motive := fun _ => Bool) (prd t (fun s => nots (fun q z v => cv (pos s) l v (tst (pos s) l (k - s) v (fun y =>
+      (Bool.rec (motive := fun _ => Bool) (prd s (fun s => nots (fun q' z v => cv (pos s) l v (tst (pos s) l (k - 1 - s) v (fun y =>
+        node (F (k - 3) s) (pos s) l m g (k - 2 - s - y) v.length z v (pairsQ q q'))))
+        m g (k - 1 - s - y) v.length z (q + 1) v v)) true
+        (node (F (k - 2) s) (pos s) l m g (k - 1 - s - y) v.length z v (pairsP q)) : Bool)))) m g (k - s - y) v.length z 0 v (v.filter fun w => !ban.contains w.s))) true
+      (node (F (k - 1) t) (pos t) l m g (k - t - y) v.length z v pairsN) : Bool) = false at h
+  simp only [bR, pos_eq] at h
+  cases h1 : node (F (k - 1) t) (pos' t) l m g (k - t - y) v.length z v pairsN with
+  | true => rw [h1] at h; simp at h
+  | false =>
+    rw [h1, Bool.cond_false] at h
+    refine ⟨rfl, ?_⟩
+    rintro s rfl
+    exact h
+section
+variable {P : List ℕ} {l m g T : ℕ} (X : Ctx P l m g T)
+include X
+lemma filteredMoveSound (ban : List Nat) (hR : RR R) {F : ℕ → ℕ → ℕ → List W → Bool}
+    (hF : ∀ (k t z : ℕ) (v : List W) (S : Finset ℕ), F k t z v = false → StOk P T l k t z v S → Cod R v → ∀ k' ≤ k, UnaryCut ban m T k' t S → ¬ Min R m T k' t S)
+    {k t z y : ℕ} {v : List W} {S : Finset ℕ} (hs : StOk P T l k t z v S) (hcod : Cod R v) (hlen : 2 ≤ v.length)
+    (h : filteredMove ban F l m g k t z v y = false) : ∀ k' ≤ k, Min R m T k' t S → UnaryCut ban m T k' t S → (y = 0 ∨ (y = 1 ∧ v.length + t = k ∧ NK R m T k' t S)) → False := by
+  intro k' hk hm cut hy
+  obtain ⟨hA, hN⟩ := filteredMoveFalse ban F l m g k t z v y h
+  have hcard := hs.rep.card
+  have codB : ∀ {v r : List W} {o : ℕ}, Cod R v → (∀ w ∈ r, (w.s = o ∧ w.r = 0) ∨ w ∈ v) → Cod R r := by
+    intro v r o hv hr w hw
+    rcases hr w hw with ⟨_, h⟩ | h
+    · exact Or.inl h
+    · exact hv w h
+  have codU : ∀ {v r : List W} {a : W}, Cod R v → (∀ w ∈ r, w = notW m a ∨ w ∈ v) → Cod R r := by
+    intro v r o hv hr w hw
+    rcases hr w hw with h | h
+    · exact Or.inl (by rw [h]; rfl)
+    · exact hv w h
+  rcases first_move k' t S hm (by omega) with
+    ⟨k0, d, a, b, S1, rfl, hb, hl⟩ | ⟨k0, t0, a, d, c, S1, S2, rfl, rfl, hu, hb, hl⟩ |
+    ⟨k0, t0, a, a', d, S1, S2, S3, rfl, rfl, hu, hne, hu', hb, hl⟩
+  · obtain ⟨k, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
+    obtain ⟨z', r, hf, hst, hmem⟩ := node_bi X hs hm (by omega) rfl rfl (NK.sizeB hcard hm hk hb hl hy) hb hl (fun h xs hp a c ha hc hax hcy hxs => by
+      subst hxs
+      refine pairsN_false hp (List.mem_map_of_mem ha) (List.mem_map_of_mem hc) ?_ ?_
+      · intro e
+        have : a.s = c.s := congrArg L_meta_52180.X.s e
+        exact hb.1 (by rw [← hax, ← hcy, this])
+      · by_contra hc'
+        push Not at hc'
+        obtain ⟨_, U, _, _, hal⟩ := hb
+        have h1 : a.r = R a.s := (hcod a ha).resolve_left hc'.1
+        have h2 : c.r = R c.s := (hcod c hc).resolve_left hc'.2
+        have g1 : a.r ≠ 0 := hc'.1
+        have g2 : c.r ≠ 0 := hc'.2
+        rw [← hax, ← hcy] at hal
+        exact hR _ _ _ (by rw [← h1]; exact g1) (by rw [← h2]; exact g2) hal) hA
+    exact hF _ _ _ _ _ hf hst (codB hcod hmem) k0 (by simpa using hk) (cut.afterBi hb) (hb.min hl hm.2)
+  · obtain ⟨k, rfl⟩ : ∃ j, k = j + 2 := ⟨k - 2, by omega⟩
+    have hl1 := hb.live hl
+    obtain ⟨wa, hwa, rfl⟩ := hs.rep.mem.1 hu.sub.1
+    obtain rfl : t0 = 0 := by have := cut.1; omega
+    have admissible : wa ∈ v.filter (fun w => !ban.contains w.s) := by
+      apply List.mem_filter.mpr
+      refine ⟨hwa,?_⟩
+      have deny : ¬ ban.contains wa.s = true := by
+        intro found
+        apply cut.2 wa.s (List.contains_iff_mem.mp found) (k0+1) rfl rfl
+        exact hl1.steps.widen fun x hx => by simpa using hu.sub.2 hx
+      rw [Bool.eq_false_iff.mpr deny]
+      rfl
+    have h2 := hN 0 rfl
+    obtain ⟨z1, r1, hf1, hst1, hmem1⟩ := nots_sound X (k := k + 1) hs hm (by omega) rfl (NK.sizeU hcard hm hk hu hl1 hy) hu hl1 hwa (by omega) admissible h2
+    have hm1 := hu.min hl1 hm.2
+    have hf1 := cv_ok X hst1 hl1 hf1
+    obtain ⟨y1, hF1, hy1⟩ := tst_sound X hst1 hm1 (by omega)
+    have hf1 := (hF1 _).symm.trans hf1
+    beta_reduce at hf1
+    rw [Bool.cond_eq_ite] at hf1
+    split_ifs at hf1 with hf2
+    rw [Bool.not_eq_true] at hf2
+    obtain ⟨z', r, hf, hst, hmem⟩ := node_bi X hst1 hm1 (by omega) rfl rfl (NK.sizeB hst1.rep.card hm1 (by omega) hb hl hy1) hb hl (fun h xs hp a c ha hc hax hcy hxs => by
+      subst hxs
+      exact Or.inl (pairsP_false hp (List.mem_map_of_mem ha) hax (List.mem_map_of_mem hc) (fun e => hb.1 (by rw [← hcy, ← e]; rfl)))) hf2
+    exact hF _ _ _ _ _ hf hst (codB (codU hcod hmem1) hmem) k0 (by simpa using hk) (UnaryCut.zero _ _ _ _ _) (hb.min hl hm1.2)
+  · have := cut.1
+    omega
+theorem filteredLookSound (ban : List Nat) (hR : RR R) : ∀ (fuel k t z : ℕ) (v : List W) (S : Finset ℕ), filteredLook ban l m g fuel k t z v = false → StOk P T l k t z v S → Cod R v →
+    ∀ k' ≤ k, UnaryCut ban m T k' t S → ¬ Min R m T k' t S := by
+  intro fuel
+  induction fuel with
+  | zero => intro k t z v S h; simp [filteredLook] at h
+  | succ fuel ih =>
+    intro k t z v S h hs hcod k' hk cut hm
+    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y => filteredMove ban (filteredLook ban l m g fuel) l m g k t z v y)) true (Nat.ble v.length 1) : Bool) = false at h
+    rw [bR, pos_eq] at h
+    cases h0 : Nat.ble v.length 1 with
+    | true => rw [h0] at h; simp at h
+    | false =>
+      rw [h0, cond_false] at h
+      have hlen : 2 ≤ v.length := by
+        by_contra hc
+        rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
+      obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hm hk
+      have hy := (hFy _).symm.trans h
+      beta_reduce at hy
+      exact filteredMoveSound X ban hR ih hs hcod hlen hy k' hk hm cut hyk
+end
+
+noncomputable def filteredOrderedLook (ban allowed : List Nat) (l m g K : Nat) (fuel : Nat) : Nat → Nat → Nat → Nat → List W → Bool :=
+  Nat.rec (motive := fun _ => Nat → Nat → Nat → Nat → List W → Bool) (fun _ _ _ _ _ => true)
+    (fun _ ih k t κ z v => Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y =>
+      Bool.rec (motive := fun _ => Bool) (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) true
+        (nodeO (fun s z r => allowed.contains s && ih (Nat.sub k 1) t s z r) κ (pos t) l m g (Nat.sub (Nat.sub k t) y) v.length z v pairsS))) true (Nat.ble v.length 1)) fuel
+section
+variable {R : Nat → Nat} {P : List Nat} {l m g T : Nat} (X : Ctx P l m g T)
+include X
+lemma filteredOneSound (ban allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K : ℕ} {f : ℕ → ℕ → ℕ → ℕ → List W → Bool}
+    (hF : ∀ (k t κ z : ℕ) (v : List W) (S : Finset ℕ), f k t κ z v = false → StOk P T l k t z v S → (∀ w ∈ v, w.r = R w.s) →
+      ∀ k' ≤ k, LiveG R m T κ k' t S → NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))) → FrontExclusions allowed R m T k' t S → UnaryCut ban m T k' t S → False)
+    {k t κ z y : ℕ} {v : List W} {S : Finset ℕ} (hs : StOk P T l k t z v S) (hcod : ∀ w ∈ v, w.r = R w.s) (hlen : 2 ≤ v.length)
+    {k' : ℕ} (hk : k' ≤ k) (hl : LiveG R m T κ k' t S) (hmW : NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))))
+    (excluded : FrontExclusions allowed R m T k' t S)
+    (cut : UnaryCut ban m T k' t S)
+    (hy : y = 0 ∨ (y = 1 ∧ v.length + t = k ∧ NK Z0 m T k' t S))
+    (h2 : filteredMove ban (filteredLook ban l m g K) l m g k t z v y = false)
+    (h1 : ∀ a ∈ v, ∀ c ∈ v, a.s ≠ c.s → a.r ≠ 0 → c.r ≠ 0 → ∃ go : (L_meta_52180.X → L_meta_52180.X → Bool) → List L_meta_52180.X → Bool,
+      nodeO (fun s z r => allowed.contains s && f (k - 1) t s z r) κ (pos' t) l m g (k - t - y) v.length z v go = false ∧
+      ∀ h, go h (v.map (mkx (pos' t) l (wst (pos' t) l v))) = false →
+        h (mkx (pos' t) l (wst (pos' t) l v) a) (mkx (pos' t) l (wst (pos' t) l v) c) = false ∨
+        h (mkx (pos' t) l (wst (pos' t) l v) c) (mkx (pos' t) l (wst (pos' t) l v) a) = false) : False := by
+  have hmin : Min Z0 m T k' t S := ⟨hl.live, hmW.mono (C_mono Set.subset_union_right)⟩
+  have hcard := hs.rep.card
+  rcases front_min hR2 hR hl hmW with hlR | ⟨k0, d, a, b, S1, rfl, ha, hb', hκ, hb, hl1⟩
+  · exact filteredMoveSound X ban hR (filteredLookSound X ban hR K) hs (fun w hw => Or.inr (hcod w hw)) hlen h2 k' hk ⟨hlR, hmin.2⟩ cut (hy.imp id fun ⟨q1, q2, q3⟩ => ⟨q1, q2, q3.toR⟩)
+  · obtain ⟨k, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
+    obtain ⟨wa, hwa, rfl⟩ := hs.rep.mem.1 hb.sub.1
+    obtain ⟨wb, hwb, rfl⟩ := hs.rep.mem.1 hb.sub.2.1
+    obtain ⟨go, hg1, hg2⟩ := h1 wa hwa wb hwb hb.1 (by rw [hcod wa hwa]; exact ha) (by rw [hcod wb hwb]; exact hb')
+    obtain ⟨z', r, hf, hst, hmem⟩ := node_biO X hs hmin (by omega) rfl rfl (NK.sizeB hcard hmin hk hb hl1.live hy) hb hl1.live hκ (fun h xs hp a c ha hc hax hcy hxs => by
+      subst hxs
+      rw [hs.rep.inj ha hwa hax, hs.rep.inj hc hwb hcy]
+      exact hg2 h hp) hg1
+    have hfr : R (op d wa.s wb.s) = 0 := by
+      by_contra hne
+      refine hmW k0 t le_rfl (by simp) (hl1.live.steps.widen fun x hx => ?_)
+      have hx' := hb.sub.2.2 hx
+      simp only [Finset.mem_insert] at hx'
+      rcases hx' with rfl | hx'
+      · exact Or.inl (Or.inl hne)
+      · exact Or.inl (Or.inr hx')
+    have permit : allowed.contains (op d wa.s wb.s) = true := by
+      by_contra bad
+      apply excluded d wa.s wb.s ha hb' bad k0 rfl
+      exact hl1.live.steps.widen fun x hx => by simpa using hb.sub.2.2 hx
+    change (allowed.contains (op d wa.s wb.s) && f _ _ _ _ _) = false at hf
+    rw [permit, Bool.true_and] at hf
+    refine hF _ _ _ _ _ _ hf hst ?_ k0 (by simpa using hk) hl1 ?_ ?_ (cut.afterBi hb)
+    · intro w hw
+      rcases hmem w hw with ⟨e1, e2⟩ | h
+      · rw [e1, e2, hfr]
+      · exact hcod w h
+    · intro q u hu hq hs'
+      refine hmW (q + 1) u hu (by split_ifs at hq ⊢ <;> omega) (.bi (d := d) (a := wa.s) (b := wb.s) (Or.inl (Or.inr hb.sub.1)) (Or.inl (Or.inr hb.sub.2.1)) (hs'.widen ?_))
+      rintro x ((hx | hx) | hx)
+      · exact Or.inr (Or.inl (Or.inl hx))
+      · have hx' := hb.sub.2.2 hx
+        simp only [Finset.mem_insert] at hx'
+        rcases hx' with rfl | hx'
+        · exact Or.inl rfl
+        · exact Or.inr (Or.inl (Or.inr hx'))
+      · exact Or.inr (Or.inr hx)
+    · intro d' x y hx hy bad n hn tail
+      apply excluded d' x y hx hy bad (n+1) (by omega)
+      refine Steps.bi (d := d) (a := wa.s) (b := wb.s) (Or.inr hb.sub.1) (Or.inr hb.sub.2.1) (tail.widen ?_)
+      rintro v (h | h)
+      · exact Or.inr (Or.inl h)
+      · rcases Finset.mem_insert.mp (hb.sub.2.2 h) with he | he
+        · exact Or.inl he
+        · exact Or.inr (Or.inr he)
+theorem filteredOrderedSound (ban allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K : ℕ} : ∀ (fuel k t κ z : ℕ) (v : List W) (S : Finset ℕ),
+    filteredOrderedLook ban allowed l m g K fuel k t κ z v = false → StOk P T l k t z v S → (∀ w ∈ v, w.r = R w.s) →
+      ∀ k' ≤ k, LiveG R m T κ k' t S → NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))) → FrontExclusions allowed R m T k' t S → UnaryCut ban m T k' t S → False := by
+  intro fuel
+  induction fuel with
+  | zero => intro k t κ z v S h; simp [filteredOrderedLook] at h
+  | succ fuel ih =>
+    intro k t κ z v S h hs hcod k' hk hl hmW excluded cut
+    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y => Bool.rec (motive := fun _ => Bool) (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) true
+        (nodeO (fun s z r => allowed.contains s && filteredOrderedLook ban allowed l m g K fuel (k - 1) t s z r) κ (pos t) l m g (k - t - y) v.length z v pairsS))) true (Nat.ble v.length 1) : Bool) = false at h
+    rw [bR, pos_eq] at h
+    cases h0 : Nat.ble v.length 1 with
+    | true => rw [h0] at h; simp at h
+    | false =>
+      rw [h0, cond_false] at h
+      have hlen : 2 ≤ v.length := by
+        by_contra hc
+        rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
+      have hmin : Min Z0 m T k' t S := ⟨hl.live, hmW.mono (C_mono Set.subset_union_right)⟩
+      obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hmin hk
+      have hy := (hFy _).symm.trans h
+      beta_reduce at hy
+      obtain ⟨hy1, hy2⟩ := or_false' X hy
+      refine filteredOneSound X ban allowed hR hR2 ih hs hcod hlen hk hl hmW excluded cut hyk hy2 fun a ha c hc hne har hcr => ⟨pairsS, hy1, fun h hp => ?_⟩
+      exact pairs_any hp (fs_mem (List.mem_map_of_mem ha) har) (fs_mem (List.mem_map_of_mem hc) hcr) (fun e => hne (congrArg L_meta_52180.X.s e))
+end
+
+noncomputable def filteredTop (ban allowed : List Nat) (l m g K H ph k t z : ℕ) (v : List W) : Bool :=
+  Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y =>
+    Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) (Nat.beq ph 1)) true
+      (nodeO (fun s z r => allowed.contains s && filteredOrderedLook ban allowed l m g K K (Nat.sub k 1) t s z r) 0 (pos t) l m g (Nat.sub (Nat.sub k t) y) v.length z v (fun h xs => pairsC H h (fs xs))))) true (Nat.ble v.length 1)
+section
+variable {R : Nat → Nat} {P : List Nat} {l m g T : Nat} (X : Ctx P l m g T)
+include X
+lemma filteredTopSound (ban allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K k t z : ℕ} {v : List W} {S : Finset ℕ} {M : List (ℕ × ℕ)}
+    (hM : mFull M = true) (h : ∀ p ∈ M, filteredTop ban allowed l m g K p.1 p.2 k t z v = false) (hs : StOk P T l k t z v S) (hcod : ∀ w ∈ v, w.r = R w.s)
+    {k' : ℕ} (hk : k' ≤ k) (hl : Live Z0 m T k' t S) (hmW : NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ)))) (excluded : FrontExclusions allowed R m T k' t S) (cut : UnaryCut ban m T k' t S) : False := by
+  simp only [mFull, Bool.and_eq_true, List.all_eq_true, List.mem_range, List.any_eq_true] at hM
+  obtain ⟨hM1, p0, hp0, hp1⟩ := hM
+  have un : ∀ p ∈ M, 2 ≤ v.length ∧ tst (pos' t) l (k + 1 - t) v (fun y =>
+      Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) (Nat.beq p.2 1)) true
+      (nodeO (fun s z r => allowed.contains s && filteredOrderedLook ban allowed l m g K K (k - 1) t s z r) 0 (pos' t) l m g (k - t - y) v.length z v (fun h xs => pairsC p.1 h (fs xs)))) = false := by
+    intro p hp
+    have h := h p hp
+    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y =>
+      Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) (Nat.beq p.2 1)) true
+      (nodeO (fun s z r => allowed.contains s && filteredOrderedLook ban allowed l m g K K (k - 1) t s z r) 0 (pos t) l m g (k - t - y) v.length z v (fun h xs => pairsC p.1 h (fs xs))))) true (Nat.ble v.length 1) : Bool) = false at h
+    rw [bR, pos_eq] at h
+    cases h0 : Nat.ble v.length 1 with
+    | true => rw [h0] at h; simp at h
+    | false =>
+      rw [h0, cond_false] at h
+      refine ⟨?_, h⟩
+      by_contra hc
+      rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
+  have hmin : Min Z0 m T k' t S := ⟨hl, hmW.mono (C_mono Set.subset_union_right)⟩
+  obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hmin hk
+  have un2 := fun p hp => (hFy _).symm.trans (un p hp).2
+  refine filteredOneSound X ban allowed hR hR2 (K := K) (f := filteredOrderedLook ban allowed l m g K K) (filteredOrderedSound X ban allowed hR hR2 (K := K) K) hs hcod (un p0 hp0).1 hk hl.toG0 hmW excluded cut hyk ?_ ?_
+  · have := (or_false' X (un2 p0 hp0)).2
+    rw [bR, hp1, cond_true] at this; exact this
+  · intro a ha c hc hne har hcr
+    obtain ⟨p, hpM, hpb⟩ := hM1 ((a.s + c.s) % MM) (Nat.mod_lt _ (by decide))
+    rw [← hb_mod] at hpb
+    refine ⟨_, (or_false' X (un2 p hpM)).1, fun h hp => ?_⟩
+    have hpw := pairsC_false hp
+    have : Std.Symm (fun a b : L_meta_52180.X => hb p.1 (a.s + b.s) = true → (h a b = false ∨ h b a = false)) :=
+      ⟨fun a b h e => (h (by rw [Nat.add_comm]; exact e)).symm⟩
+    exact (hpw.imp (S := fun a b => hb p.1 (a.s + b.s) = true → (h a b = false ∨ h b a = false)) fun h e => Or.inl (h e)).forall
+      (fs_mem (List.mem_map_of_mem ha) har) (fs_mem (List.mem_map_of_mem hc) hcr) (fun e => hne (congrArg L_meta_52180.X.s e)) hpb
+end
+end PEqualNP.Outside.L_meta_52180.BinarySearch
+
+namespace PEqualNP.Outside.L_meta_52180.BinarySearch.Seeded
+noncomputable def filteredBucket (ban allowed ys : List Nat) (must : Nat) (Q : List (Nat × Nat)) (Z K t h ph : Nat) (v : List W) :=
   let g := pL (Q.map fun _ => 16)
   let B := pL (Q.map fun e => 16+(K-t-e.2))
   hasP must v && Nat.ble v.length (K+1-t) &&
-    child (fun z r => orderedTop allowed (lz Z) (mz Z) g K h ph K t z (r.map (mark ys (mz Z)))) g (fun f => f v) (B-sumc v)
-lemma rejectOrderedBuckets (allowed ys : List Nat) {xs : List Nat} {must : Nat} {Q : List (ℕ × ℕ)} {Z L k t : ℕ} {S : Finset ℕ}
+    child (fun z r => filteredTop ban allowed (lz Z) (mz Z) g K h ph K t z (r.map (mark ys (mz Z)))) g (fun f => f v) (B-sumc v)
+lemma rejectFilteredBuckets (ban allowed ys : List Nat) {xs : List Nat} {must : Nat} {Q : List (ℕ × ℕ)} {Z L k t : ℕ} {S : Finset ℕ}
     (initialGood : ∀ w ∈ xs, Good (lz Z) (w &&& mz Z))
     (initialMust : must = 0 ∨ must ∈ S) (hp : pOk Z Q = true) (hL : L ≤ 16 + t) (hk : k < L)
     (hI : ∀ e ∈ Q, ∀ q u, u ≤ t → q < e.2 + u → ¬ Steps (mz e.1) (tz e.1) q u (C (mz e.1) (wires xs e.1))) (hSW : (S : Set ℕ) ⊆ wires xs Z)
@@ -5101,8 +5310,9 @@ lemma rejectOrderedBuckets (allowed ys : List Nat) {xs : List Nat} {must : Nat} 
     (lower : NoShort (mz Z) (tz Z) k t (C (mz Z) (wires xs Z)))
     (subset : wires ys Z ⊆ wires xs Z)
     (excluded : FrontExclusions allowed (rank ys Z) (mz Z) (tz Z) k t S)
+    (cut : UnaryCut ban (mz Z) (tz Z) k t S)
     (M : List (Nat × Nat)) (cover : mFull M = true)
-    (hchk : ∀ p ∈ M, ∀ v ∈ orderedInitials xs must Q Z (L-1) t, orderedBucket allowed ys must Q Z (L-1) t p.1 p.2 v = false) : False := by
+    (hchk : ∀ p ∈ M, ∀ v ∈ orderedInitials xs must Q Z (L-1) t, filteredBucket ban allowed ys must Q Z (L-1) t p.1 p.2 v = false) : False := by
   classical
   simp only [pOk, Bool.and_eq_true, Bool.not_eq_true', List.all_eq_true] at hp
   obtain ⟨⟨hp0,hp1⟩, hp2⟩ := hp
@@ -5201,32 +5411,32 @@ lemma rejectOrderedBuckets (allowed ys : List Nat) {xs : List Nat} {must : Nat} 
     simp only [orderedInitials,List.mem_filter,List.mem_sublists,Bool.and_eq_true,beq_iff_eq]
     exact ⟨hsub,⟨hhas,hble⟩,maskEq⟩
   change Nat.ble v.length (L-1+1-t) = true at hble
-  have computed : ∀ p ∈ M, orderedTop allowed (lz Z) (mz Z) (pL (Q.map fun _ => 16)) (L-1) p.1 p.2
+  have computed : ∀ p ∈ M, filteredTop ban allowed (lz Z) (mz Z) (pL (Q.map fun _ => 16)) (L-1) p.1 p.2
       (L-1) t (pL (Q.map fun e => 16+(L-1-t-e.2))-sumc v) (v.map (mark ys (mz Z))) = false := by
     intro p hp
     have h3 := hchk p hp v inside
-    simp only [orderedBucket,hhas,hble,Bool.true_and] at h3
-    exact child_sound X (f := fun z r => orderedTop allowed (lz Z) (mz Z) _ (L-1) p.1 p.2 (L-1) t z (r.map (mark ys (mz Z))))
+    simp only [filteredBucket,hhas,hble,Bool.true_and] at h3
+    exact child_sound X (f := fun z r => filteredTop ban allowed (lz Z) (mz Z) _ (L-1) p.1 p.2 (L-1) t z (r.map (mark ys (mz Z))))
       (fun h => rfl) hst hm (by omega) h3
   have mc : ∀ w ∈ v.map (mark ys (mz Z)), w.r = rank ys Z w.s := by
     intro w hw
     obtain ⟨a,_,rfl⟩ := List.mem_map.mp hw
     exact mark_rank ys Z a
-  refine orderedTopSound X allowed (rank_R ys Z) (rank_R2 ys Z) cover computed
-    (mark_valid ys _ hst) mc (by omega) hl ?_ excluded
+  refine filteredTopSound X ban allowed (rank_R ys Z) (rank_R2 ys Z) cover computed
+    (mark_valid ys _ hst) mc (by omega) hl ?_ excluded cut
   apply lower.mono
   apply C_mono
   rw [rank_set]
   exact Set.union_subset subset hSW
-lemma frozenBucket {allowed ys : List Nat} {must : Nat} {Q : List (Nat × Nat)}
+lemma frozenFilteredBucket {ban allowed ys : List Nat} {must : Nat} {Q : List (Nat × Nat)}
     {Z K t l m g z H ph : Nat} {r ws : List W} {aa : List Nat}
     (qa : allowed = aa) (ql : lz Z = l) (qm : mz Z = m)
     (qg : pL (Q.map fun _ => 16) = g)
     (qz : pL (Q.map fun e => 16 + (K-t-e.2)) - sumc r = z)
     (qw : r.map (mark ys (mz Z)) = ws)
-    (test : ((z &&& g) == g && orderedTop aa l m g K H ph K t z ws) = false) :
-    orderedBucket allowed ys must Q Z K t H ph r = false := by
-  unfold orderedBucket child
+    (test : ((z &&& g) == g && filteredTop ban aa l m g K H ph K t z ws) = false) :
+    filteredBucket ban allowed ys must Q Z K t H ph r = false := by
+  unfold filteredBucket child
   simp only [st_eq,bR]
   rw [qz,qg,qw,ql,qm,qa]
   by_cases h : (z &&& g) == g
@@ -5239,55 +5449,58 @@ lemma frozenBucket {allowed ys : List Nat} {must : Nat} {Q : List (Nat × Nat)}
 end PEqualNP.Outside.L_meta_52180.BinarySearch.Seeded
 
 namespace PEqualNP.Outside.L_meta_52180.PinnedFirstGateOrbits.Small
-open BinarySearch.Seeded
-def allowedOrWords (cut : Nat) : List Nat :=
-  (((List.finRange 4).filter fun j => cut ≤ j.val).flatMap fun j =>
+open BinarySearch BinarySearch.Seeded
+def originalInputs := (List.finRange 7).map inputWord
+
+open BinarySearch BinarySearch.Seeded
+def priorityWords (priority : Fin 4 → Nat) (cut : Nat) : List Nat :=
+  (((List.finRange 4).filter fun j => cut ≤ priority j).flatMap fun j =>
     (List.finRange 20).map fun i =>
       op true (inputWord (perm i (rep j).1)) (inputWord (perm i (rep j).2))).eraseDups
 
-lemma allowedOrWord (cut : Nat) (j : Fin 4) (i : Fin 20) (hj : cut ≤ j.val) :
-    (allowedOrWords cut).contains (op true (inputWord (perm i (rep j).1)) (inputWord (perm i (rep j).2))) = true := by
+lemma priorityWordMem (priority : Fin 4 → Nat) (cut : Nat) (j : Fin 4) (i : Fin 20) (hj : cut ≤ priority j) :
+    (priorityWords priority cut).contains (op true (inputWord (perm i (rep j).1)) (inputWord (perm i (rep j).2))) = true := by
   rw [List.contains_iff_mem]
-  simp only [allowedOrWords,List.mem_eraseDups,List.mem_flatMap,List.mem_filter,List.mem_finRange,
+  simp only [priorityWords,List.mem_eraseDups,List.mem_flatMap,List.mem_filter,List.mem_finRange,
     true_and,decide_eq_true_eq,List.mem_map]
   exact ⟨j,hj,i,rfl⟩
 
-def EarlierBinary (cut k t : Nat) : Prop :=
-  ∀ d (j : Fin 4), (d = false ∨ j.val < cut) →
+def PriorBinary (priority : Fin 4 → Nat) (cut k t : Nat) : Prop :=
+  ∀ d (j : Fin 4), (d = false ∨ priority j < cut) →
     ¬ Steps mask target k t (insert (op d (input (rep j).1) (input (rep j).2)) base)
 
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 16000 in
-lemma earlierDistinct {cut k t} (earlier : EarlierBinary cut k t) (d : Bool) (a b : V)
-    (hne : a ≠ b) (bad : ¬ (allowedOrWords cut).contains (op d (inputWord a) (inputWord b)) = true) :
+lemma priorDistinct (priority : Fin 4 → Nat) {cut k t} (earlier : PriorBinary priority cut k t) (d : Bool) (a b : V)
+    (hne : a ≠ b) (bad : ¬ (priorityWords priority cut).contains (op d (inputWord a) (inputWord b)) = true) :
     ¬ Steps (mz 4) (tz 4) k t (insert (op d (inputWord a) (inputWord b)) oldBase) := by
   intro tail
   obtain ⟨i,j,h | h⟩ := coversDistinctPairs a b hne
   · rcases h with ⟨rfl,rfl⟩
-    have eligible : d = false ∨ j.val < cut := by
+    have eligible : d = false ∨ priority j < cut := by
       cases d
       · exact Or.inl rfl
-      · exact Or.inr (Nat.lt_of_not_ge fun h => bad (allowedOrWord cut j i h))
+      · exact Or.inr (Nat.lt_of_not_ge fun h => bad (priorityWordMem priority cut j i h))
     have mapped := mapTail i tail
     rw [rho_op,rowInput,rowInput] at mapped
     exact earlier d j eligible mapped
   · rcases h with ⟨rfl,rfl⟩
     rw [op_comm] at bad
-    have eligible : d = false ∨ j.val < cut := by
+    have eligible : d = false ∨ priority j < cut := by
       cases d
       · exact Or.inl rfl
-      · exact Or.inr (Nat.lt_of_not_ge fun h => bad (allowedOrWord cut j i h))
+      · exact Or.inr (Nat.lt_of_not_ge fun h => bad (priorityWordMem priority cut j i h))
     have mapped := mapTail i tail
     rw [rho_op,rowInput,rowInput,op_comm] at mapped
     exact earlier d j eligible mapped
 
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 16000 in
-lemma excludedAtSeed {cut k t : Nat} {S : Finset Nat} (f : Bool) (v w : V)
+lemma priorExcluded (priority : Fin 4 → Nat) {cut k t : Nat} {S : Finset Nat} (f : Bool) (v w : V)
     (subset : (S : Set Nat) ⊆ wires (Seed.binary f v w).sources 4)
     (low : NoShort (mz 4) (tz 4) k t (C (mz 4) (wires (Seed.binary f v w).sources 4)))
-    (earlier : EarlierBinary cut k t) :
-    BinarySearch.FrontExclusions (allowedOrWords cut) (rank rawP 4) (mz 4) (tz 4) k t S := by
+    (earlier : PriorBinary priority cut k t) :
+    BinarySearch.FrontExclusions (priorityWords priority cut) (rank rawP 4) (mz 4) (tz 4) k t S := by
   intro d a b ha hb bad n hn tail
   obtain rfl := hn
   let s := Seed.binary f v w
@@ -5321,21 +5534,45 @@ lemma excludedAtSeed {cut k t : Nat} {S : Finset Nat} (f : Bool) (v w : V)
   by_cases same : a = b
   · subst b
     exact known (by rw [op_self]; exact aa)
-  exact earlierDistinct earlier d a b same bad moved
+  exact priorDistinct priority earlier d a b same bad moved
 
-lemma rawSubsetSeed (s : Seed) : wires rawP 4 ⊆ wires s.sources 4 := by
-  rintro _ ⟨v,hp,rfl⟩
-  exact ⟨v,List.mem_cons_of_mem _ hp,rfl⟩
+def priorityPairs (priority : Fin 4 → Nat) (s : Seed) (cut : Nat) : List Nat :=
+  priorityWords priority cut ++ s.sources.flatMap fun w =>
+    [op false (s.word &&& mz 4) (w &&& mz 4), op true (s.word &&& mz 4) (w &&& mz 4)]
 
-open BinarySearch.Seeded
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
+lemma priorityPairMem (priority : Fin 4 → Nat) (s : Seed) (cut : Nat) (d : Bool) {b : Nat} (hb : b ∈ wires s.sources 4) :
+    op d (s.word &&& mz 4) b ∈ priorityPairs priority s cut := by
+  obtain ⟨w,hw,rfl⟩ := hb
+  apply List.mem_append_right _ (List.mem_flatMap.mpr ⟨w,hw,?_⟩)
+  cases d <;> simp
+
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 16000 in
-theorem boundOrderedMonoBuckets (cut : Nat) (d : Bool) (a b : V) (earlier : EarlierBinary cut 12 0)
+lemma priorAllExcluded (priority : Fin 4 → Nat) {cut k t : Nat} {S : Finset Nat} (f : Bool) (v w : V)
+    (subset : (S : Set Nat) ⊆ wires (Seed.binary f v w).sources 4)
+    (low : NoShort (mz 4) (tz 4) k t (C (mz 4) (wires (Seed.binary f v w).sources 4)))
+    (earlier : PriorBinary priority cut k t) :
+    FrontExclusions (priorityPairs priority (.binary f v w) cut) (rank (Seed.binary f v w).sources 4) (mz 4) (tz 4) k t S := by
+  let s := Seed.binary f v w
+  intro d a b ha hb bad n hn tail
+  have mem {x : Nat} (h : rank s.sources 4 x ≠ 0) : x ∈ wires s.sources 4 := by
+    rw [← rank_set]; exact h
+  rcases seedRankSplit s ha with e | ar
+  · exact bad (List.contains_iff_mem.mpr (e ▸ priorityPairMem priority s cut d (mem hb)))
+  rcases seedRankSplit s hb with e | br
+  · apply bad
+    rw [List.contains_iff_mem,op_comm,e]
+    exact priorityPairMem priority s cut d (mem ha)
+  apply priorExcluded priority f v w subset low earlier d a b ar br _ n hn tail
+  intro h
+  exact bad (List.contains_iff_mem.mpr (List.mem_append_left _ (List.contains_iff_mem.mp h)))
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 16000 in
+theorem priorityMonotone (priority : Fin 4 → Nat) (cut : Nat) (d : Bool) (a b : V) (earlier : PriorBinary priority cut 12 0)
     (M : List (Nat × Nat)) (cover : mFull M = true)
     (tested : ∀ p ∈ M, ∀ v ∈ orderedInitials (Seed.binary d a b).sources ((Seed.binary d a b).word &&& mz 4) (Seed.binary d a b).table 4 12 0,
-      orderedBucket (allowedOrWords cut) rawP ((Seed.binary d a b).word &&& mz 4) (Seed.binary d a b).table 4 12 0 p.1 p.2 v = false) :
+      filteredBucket originalInputs (priorityPairs priority (.binary d a b) cut) (Seed.binary d a b).sources ((Seed.binary d a b).word &&& mz 4) (Seed.binary d a b).table 4 12 0 p.1 p.2 v = false) :
     ¬ Steps mask target 12 0 (insert (Seed.binary d a b).smallWord base) := by
   let s := Seed.binary d a b
   intro h
@@ -5376,222 +5613,188 @@ theorem boundOrderedMonoBuckets (cut : Nat) (d : Bool) (a b : V) (earlier : Earl
     have hm := hS hx
     rw [sourcesBase] at hm
     exact hm.resolve_left (fun eq => absent (eq ▸ hx))
-  exact rejectOrderedBuckets (allowedOrWords cut) rawP (L := 13) (goodSources s) (Or.inr used) (tableOk s) (by decide) (by decide)
-    (fun e he q u hu => tableSound s e he q u (by change u ≤ 1; omega)) subset hl low (rawSubsetSeed s) (excludedAtSeed d a b subset low earlier) M cover tested
+  exact rejectFilteredBuckets originalInputs (priorityPairs priority s cut) s.sources (L := 13) (goodSources s) (Or.inr used) (tableOk s) (by decide) (by decide)
+    (fun e he q u hu => tableSound s e he q u (by change u ≤ 1; omega)) subset hl low (fun _ h => h) (priorAllExcluded priority d a b subset low earlier) (UnaryCut.zero _ _ _ _ _) M cover tested
+
+def priorityOrder : Fin 4 → Nat := ![1,2,0,3]
 
 open BinarySearch BinarySearch.Seeded
-def frozenMonoOr0Allowed : List Nat := [word32,word90,word91,word92,word93,word30,word54,word55,word56,word57,word28,word37,word38,word39,word40,word41,word42,word43,word44,word45,word26]
-def frozenMonoOr0Wires : List W := [⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word32,word58,0,word58,0⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
-abbrev frozenMonoOr0Seed := (Seed.binary true 0 1)
-abbrev frozenMonoOr0Init := avl (PZ frozenMonoOr0Seed.table) (mz 4) frozenMonoOr0Seed.sources
+def PriorityMonoOr2Allowed : List Nat := [word28,word81,word82,word83,word84,word20,word44,word45,word46,word47,word21,word49,word50,word51,word52,word53,word54,word55,word56,word57,word17,word21,word21,word101,word102,word103,word104,0,word21,word14,word21,word105,word106,word107,word108,word12,word21,word109,word58]
+def PriorityMonoOr2Wires : List W := [⟨word16,word5,0,word5,3⟩,⟨word21,word59,0,word59,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+abbrev PriorityMonoOr2Init := avl (PZ projectionSeed.table) (mz 4) projectionSeed.sources
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma frozenMonoOr0Only : orderedInitials frozenMonoOr0Seed.sources (frozenMonoOr0Seed.word &&& mz 4) frozenMonoOr0Seed.table 4 12 0 = [frozenMonoOr0Init] := by rfl
-
-open BinarySearch BinarySearch.Seeded
-def frozenMonoOr0Bucket (h ph : Nat) := ((word10 &&& word0) == word0 && orderedTop frozenMonoOr0Allowed word1 word2 word0 12 h ph 12 0 word10 frozenMonoOr0Wires) = false
+lemma PriorityMonoOr2Only : orderedInitials projectionSeed.sources (projectionSeed.word &&& mz 4) projectionSeed.table 4 12 0 = [PriorityMonoOr2Init] := rfl
+def PriorityMonoOr2Test (h ph : Nat) : Prop := ((word85 &&& word0) == word0 && filteredTop originalInputs PriorityMonoOr2Allowed word1 word2 word0 12 h ph 12 0 word85 PriorityMonoOr2Wires) = false
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma frozenMonoOr0BucketBridge (h ph : Nat) (hh : frozenMonoOr0Bucket h ph) : ∀ v ∈ orderedInitials frozenMonoOr0Seed.sources (frozenMonoOr0Seed.word &&& mz 4) frozenMonoOr0Seed.table 4 12 0, orderedBucket (allowedOrWords 0) rawP (frozenMonoOr0Seed.word &&& mz 4) frozenMonoOr0Seed.table 4 12 0 h ph v = false := by
-  rw [frozenMonoOr0Only]
+lemma PriorityMonoOr2Bridge (h ph : Nat) (p : PriorityMonoOr2Test h ph) : ∀ v ∈ orderedInitials projectionSeed.sources (projectionSeed.word &&& mz 4) projectionSeed.table 4 12 0, filteredBucket originalInputs (priorityPairs priorityOrder projectionSeed 0) projectionSeed.sources (projectionSeed.word &&& mz 4) projectionSeed.table 4 12 0 h ph v = false := by
+  rw [PriorityMonoOr2Only]
   intro v hv
   obtain rfl := List.mem_singleton.mp hv
-  exact frozenBucket (aa := frozenMonoOr0Allowed) (ws := frozenMonoOr0Wires) (l := word1) (m := word2) (g := word0) (z := word10) rfl rfl rfl rfl rfl rfl hh
+  exact frozenFilteredBucket (aa := PriorityMonoOr2Allowed) (ws := PriorityMonoOr2Wires) (l := word1) (m := word2) (g := word0) (z := word85) rfl rfl rfl rfl rfl rfl p
 
-open BinarySearch BinarySearch.Seeded
-def bandsFrozenOrderedMonoOr0Buckets : List (Nat × Nat) := [(word34,1),(16,0),(64,0),((2^21),0),((2^22),0),((2^24),0),((2^37),0),((2^39),0),(word13,0),(word19,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
+def PriorityMonoOr2Bands : List (Nat × Nat) := [(word86,1),(16,0),(64,0),(524288,0),((2^21),0),((2^22),0),((2^24),0),((2^35),0),((2^37),0),((2^39),0),(word19,0),((2^52),0),(word30,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^90),0),((2^92),0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma allFrozenOrderedMonoOr0Buckets : ∀ p ∈ bandsFrozenOrderedMonoOr0Buckets, frozenMonoOr0Bucket p.1 p.2 := by
+lemma allPriorityMonoOr2 : ∀ p ∈ PriorityMonoOr2Bands, PriorityMonoOr2Test p.1 p.2 := by
   intro p hp
-  simp only [bandsFrozenOrderedMonoOr0Buckets,List.mem_cons,List.not_mem_nil,or_false] at hp
-  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> as_aux_lemma =>
-    unfold frozenMonoOr0Bucket
-    decide +kernel
+  simp only [PriorityMonoOr2Bands,List.mem_cons,List.not_mem_nil,or_false] at hp
+  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> as_aux_lemma => unfold PriorityMonoOr2Test; decide +kernel
 
-open BinarySearch.Seeded
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 16000 in
-lemma lowerCertifiedOrderedOr0 : ¬ Steps mask target 12 0 (insert (op true (input 0) (input 1)) base) := by
-  refine boundOrderedMonoBuckets 0 true 0 1 ?_ bandsFrozenOrderedMonoOr0Buckets (by decide +kernel) ?_
-  swap
+lemma lowerPriorityMonoOr2 : ¬ Steps mask target 12 0 (insert (op true (input 2) (input 5)) base) := by
+  refine priorityMonotone priorityOrder 0 true 2 5 ?_ PriorityMonoOr2Bands (by decide +kernel) ?_
+  · intro d i h
+    cases d with
+    | false => exact monoAndCases i
+    | true =>
+      have prev : priorityOrder i < 0 := h.resolve_left (by decide)
+      fin_cases i
+      · norm_num [priorityOrder] at prev
+      · norm_num [priorityOrder] at prev
+      · norm_num [priorityOrder] at prev
+      · norm_num [priorityOrder] at prev
   · intro p hp
-    exact frozenMonoOr0BucketBridge p.1 p.2 (allFrozenOrderedMonoOr0Buckets p hp)
-  intro d i h
-  cases d with
-  | false => exact monoAndCases i
-  | true =>
-    have small : i.val < 0 := h.resolve_left (by decide)
-    omega
+    exact PriorityMonoOr2Bridge p.1 p.2 (allPriorityMonoOr2 p hp)
 
 open BinarySearch BinarySearch.Seeded
-def frozenMonoOr1Allowed : List Nat := [word30,word54,word55,word56,word57,word28,word37,word38,word39,word40,word41,word42,word43,word44,word45,word26]
-def frozenMonoOr1Wires : List W := [⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word30,word59,0,word59,0⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
-abbrev frozenMonoOr1Seed := (Seed.binary true 1 4)
-abbrev frozenMonoOr1Init := avl (PZ frozenMonoOr1Seed.table) (mz 4) frozenMonoOr1Seed.sources
+def PriorityMonoOr0Allowed : List Nat := [word28,word81,word82,word83,word84,word20,word44,word45,word46,word47,word17,word28,word28,word13,word28,word11,word28,0,word28,word110,word111,word112,word113,word114,word60,word115,word116,word117,word118]
+def PriorityMonoOr0Wires : List W := [⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word28,word61,0,word61,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+abbrev PriorityMonoOr0Init := avl (PZ (Seed.binary true 0 1).table) (mz 4) (Seed.binary true 0 1).sources
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma frozenMonoOr1Only : orderedInitials frozenMonoOr1Seed.sources (frozenMonoOr1Seed.word &&& mz 4) frozenMonoOr1Seed.table 4 12 0 = [frozenMonoOr1Init] := by rfl
-
-open BinarySearch BinarySearch.Seeded
-def frozenMonoOr1Bucket (h ph : Nat) := ((word27 &&& word0) == word0 && orderedTop frozenMonoOr1Allowed word1 word2 word0 12 h ph 12 0 word27 frozenMonoOr1Wires) = false
+lemma PriorityMonoOr0Only : orderedInitials (Seed.binary true 0 1).sources ((Seed.binary true 0 1).word &&& mz 4) (Seed.binary true 0 1).table 4 12 0 = [PriorityMonoOr0Init] := rfl
+def PriorityMonoOr0Test (h ph : Nat) : Prop := ((word10 &&& word0) == word0 && filteredTop originalInputs PriorityMonoOr0Allowed word1 word2 word0 12 h ph 12 0 word10 PriorityMonoOr0Wires) = false
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma frozenMonoOr1BucketBridge (h ph : Nat) (hh : frozenMonoOr1Bucket h ph) : ∀ v ∈ orderedInitials frozenMonoOr1Seed.sources (frozenMonoOr1Seed.word &&& mz 4) frozenMonoOr1Seed.table 4 12 0, orderedBucket (allowedOrWords 1) rawP (frozenMonoOr1Seed.word &&& mz 4) frozenMonoOr1Seed.table 4 12 0 h ph v = false := by
-  rw [frozenMonoOr1Only]
+lemma PriorityMonoOr0Bridge (h ph : Nat) (p : PriorityMonoOr0Test h ph) : ∀ v ∈ orderedInitials (Seed.binary true 0 1).sources ((Seed.binary true 0 1).word &&& mz 4) (Seed.binary true 0 1).table 4 12 0, filteredBucket originalInputs (priorityPairs priorityOrder (Seed.binary true 0 1) 1) (Seed.binary true 0 1).sources ((Seed.binary true 0 1).word &&& mz 4) (Seed.binary true 0 1).table 4 12 0 h ph v = false := by
+  rw [PriorityMonoOr0Only]
   intro v hv
   obtain rfl := List.mem_singleton.mp hv
-  exact frozenBucket (aa := frozenMonoOr1Allowed) (ws := frozenMonoOr1Wires) (l := word1) (m := word2) (g := word0) (z := word27) rfl rfl rfl rfl rfl rfl hh
+  exact frozenFilteredBucket (aa := PriorityMonoOr0Allowed) (ws := PriorityMonoOr0Wires) (l := word1) (m := word2) (g := word0) (z := word10) rfl rfl rfl rfl rfl rfl p
 
-open BinarySearch BinarySearch.Seeded
-def bandsFrozenOrderedMonoOr1Buckets : List (Nat × Nat) := [(word34,1),(16,0),(64,0),((2^21),0),((2^22),0),((2^24),0),((2^37),0),((2^39),0),(word13,0),(word19,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
+def PriorityMonoOr0Bands : List (Nat × Nat) := [(word87,1),(16,0),(64,0),(131072,0),((2^21),0),((2^22),0),((2^24),0),((2^32),0),((2^37),0),((2^39),0),(word19,0),(word33,0),(word32,0),(word30,0),((2^65),0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma allFrozenOrderedMonoOr1Buckets : ∀ p ∈ bandsFrozenOrderedMonoOr1Buckets, frozenMonoOr1Bucket p.1 p.2 := by
+lemma allPriorityMonoOr0 : ∀ p ∈ PriorityMonoOr0Bands, PriorityMonoOr0Test p.1 p.2 := by
   intro p hp
-  simp only [bandsFrozenOrderedMonoOr1Buckets,List.mem_cons,List.not_mem_nil,or_false] at hp
-  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> as_aux_lemma =>
-    unfold frozenMonoOr1Bucket
-    decide +kernel
+  simp only [PriorityMonoOr0Bands,List.mem_cons,List.not_mem_nil,or_false] at hp
+  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> as_aux_lemma => unfold PriorityMonoOr0Test; decide +kernel
 
-open BinarySearch.Seeded
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 16000 in
-lemma lowerCertifiedOrderedOr1 : ¬ Steps mask target 12 0 (insert (op true (input 1) (input 4)) base) := by
-  refine boundOrderedMonoBuckets 1 true 1 4 ?_ bandsFrozenOrderedMonoOr1Buckets (by decide +kernel) ?_
-  swap
+lemma lowerPriorityMonoOr0 : ¬ Steps mask target 12 0 (insert (op true (input 0) (input 1)) base) := by
+  refine priorityMonotone priorityOrder 1 true 0 1 ?_ PriorityMonoOr0Bands (by decide +kernel) ?_
+  · intro d i h
+    cases d with
+    | false => exact monoAndCases i
+    | true =>
+      have prev : priorityOrder i < 1 := h.resolve_left (by decide)
+      fin_cases i
+      · norm_num [priorityOrder] at prev
+      · norm_num [priorityOrder] at prev
+      · exact lowerPriorityMonoOr2
+      · norm_num [priorityOrder] at prev
   · intro p hp
-    exact frozenMonoOr1BucketBridge p.1 p.2 (allFrozenOrderedMonoOr1Buckets p hp)
-  intro d i h
-  cases d with
-  | false => exact monoAndCases i
-  | true =>
-    have small : i.val < 1 := h.resolve_left (by decide)
-    fin_cases i
-    · exact lowerCertifiedOrderedOr0
-    · norm_num at small
-    · norm_num at small
-    · norm_num at small
+    exact PriorityMonoOr0Bridge p.1 p.2 (allPriorityMonoOr0 p hp)
 
 open BinarySearch BinarySearch.Seeded
-def frozenMonoOr2Allowed : List Nat := [word28,word37,word38,word39,word40,word41,word42,word43,word44,word45,word26]
-def frozenMonoOr2Wires : List W := [⟨word17,word5,0,word5,3⟩,⟨word28,word60,0,word60,0⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
-abbrev frozenMonoOr2Seed := projectionSeed
-abbrev frozenMonoOr2Init := avl (PZ frozenMonoOr2Seed.table) (mz 4) frozenMonoOr2Seed.sources
+def PriorityMonoOr1Allowed : List Nat := [word20,word44,word45,word46,word47,word17,word20,word20,word119,word60,word11,word20,0,word20,word120,word121,word122,word123,word15,word20,word124,word125,word126,word127]
+def PriorityMonoOr1Wires : List W := [⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word20,word62,0,word62,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+abbrev PriorityMonoOr1Init := avl (PZ (Seed.binary true 1 4).table) (mz 4) (Seed.binary true 1 4).sources
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma frozenMonoOr2Only : orderedInitials frozenMonoOr2Seed.sources (frozenMonoOr2Seed.word &&& mz 4) frozenMonoOr2Seed.table 4 12 0 = [frozenMonoOr2Init] := by rfl
-
-open BinarySearch BinarySearch.Seeded
-def frozenMonoOr2Bucket (h ph : Nat) := ((word79 &&& word0) == word0 && orderedTop frozenMonoOr2Allowed word1 word2 word0 12 h ph 12 0 word79 frozenMonoOr2Wires) = false
+lemma PriorityMonoOr1Only : orderedInitials (Seed.binary true 1 4).sources ((Seed.binary true 1 4).word &&& mz 4) (Seed.binary true 1 4).table 4 12 0 = [PriorityMonoOr1Init] := rfl
+def PriorityMonoOr1Test (h ph : Nat) : Prop := ((word29 &&& word0) == word0 && filteredTop originalInputs PriorityMonoOr1Allowed word1 word2 word0 12 h ph 12 0 word29 PriorityMonoOr1Wires) = false
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma frozenMonoOr2BucketBridge (h ph : Nat) (hh : frozenMonoOr2Bucket h ph) : ∀ v ∈ orderedInitials frozenMonoOr2Seed.sources (frozenMonoOr2Seed.word &&& mz 4) frozenMonoOr2Seed.table 4 12 0, orderedBucket (allowedOrWords 2) rawP (frozenMonoOr2Seed.word &&& mz 4) frozenMonoOr2Seed.table 4 12 0 h ph v = false := by
-  rw [frozenMonoOr2Only]
+lemma PriorityMonoOr1Bridge (h ph : Nat) (p : PriorityMonoOr1Test h ph) : ∀ v ∈ orderedInitials (Seed.binary true 1 4).sources ((Seed.binary true 1 4).word &&& mz 4) (Seed.binary true 1 4).table 4 12 0, filteredBucket originalInputs (priorityPairs priorityOrder (Seed.binary true 1 4) 2) (Seed.binary true 1 4).sources ((Seed.binary true 1 4).word &&& mz 4) (Seed.binary true 1 4).table 4 12 0 h ph v = false := by
+  rw [PriorityMonoOr1Only]
   intro v hv
   obtain rfl := List.mem_singleton.mp hv
-  exact frozenBucket (aa := frozenMonoOr2Allowed) (ws := frozenMonoOr2Wires) (l := word1) (m := word2) (g := word0) (z := word79) rfl rfl rfl rfl rfl rfl hh
+  exact frozenFilteredBucket (aa := PriorityMonoOr1Allowed) (ws := PriorityMonoOr1Wires) (l := word1) (m := word2) (g := word0) (z := word29) rfl rfl rfl rfl rfl rfl p
 
-open BinarySearch BinarySearch.Seeded
-def bandsFrozenOrderedMonoOr2Buckets : List (Nat × Nat) := [(word34,1),(16,0),(64,0),((2^21),0),((2^22),0),((2^24),0),((2^37),0),((2^39),0),(word13,0),(word19,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
+def PriorityMonoOr1Bands : List (Nat × Nat) := [(word88,1),(16,0),(64,0),(32768,0),((2^21),0),((2^22),0),((2^24),0),((2^30),0),((2^37),0),((2^39),0),(word19,0),((2^46),0),(word33,0),(word30,0),(word41,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma allFrozenOrderedMonoOr2Buckets : ∀ p ∈ bandsFrozenOrderedMonoOr2Buckets, frozenMonoOr2Bucket p.1 p.2 := by
+lemma allPriorityMonoOr1 : ∀ p ∈ PriorityMonoOr1Bands, PriorityMonoOr1Test p.1 p.2 := by
   intro p hp
-  simp only [bandsFrozenOrderedMonoOr2Buckets,List.mem_cons,List.not_mem_nil,or_false] at hp
-  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> as_aux_lemma =>
-    unfold frozenMonoOr2Bucket
-    decide +kernel
+  simp only [PriorityMonoOr1Bands,List.mem_cons,List.not_mem_nil,or_false] at hp
+  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> as_aux_lemma => unfold PriorityMonoOr1Test; decide +kernel
 
-open BinarySearch.Seeded
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 16000 in
-lemma lowerCertifiedOrderedOr2 : ¬ Steps mask target 12 0 (insert (op true (input 2) (input 5)) base) := by
-  refine boundOrderedMonoBuckets 2 true 2 5 ?_ bandsFrozenOrderedMonoOr2Buckets (by decide +kernel) ?_
-  swap
+lemma lowerPriorityMonoOr1 : ¬ Steps mask target 12 0 (insert (op true (input 1) (input 4)) base) := by
+  refine priorityMonotone priorityOrder 2 true 1 4 ?_ PriorityMonoOr1Bands (by decide +kernel) ?_
+  · intro d i h
+    cases d with
+    | false => exact monoAndCases i
+    | true =>
+      have prev : priorityOrder i < 2 := h.resolve_left (by decide)
+      fin_cases i
+      · exact lowerPriorityMonoOr0
+      · norm_num [priorityOrder] at prev
+      · exact lowerPriorityMonoOr2
+      · norm_num [priorityOrder] at prev
   · intro p hp
-    exact frozenMonoOr2BucketBridge p.1 p.2 (allFrozenOrderedMonoOr2Buckets p hp)
-  intro d i h
-  cases d with
-  | false => exact monoAndCases i
-  | true =>
-    have small : i.val < 2 := h.resolve_left (by decide)
-    fin_cases i
-    · exact lowerCertifiedOrderedOr0
-    · exact lowerCertifiedOrderedOr1
-    · norm_num at small
-    · norm_num at small
+    exact PriorityMonoOr1Bridge p.1 p.2 (allPriorityMonoOr1 p hp)
 
 open BinarySearch BinarySearch.Seeded
-def frozenMonoOr3Allowed : List Nat := [word26]
-def frozenMonoOr3Wires : List W := [⟨word26,word61,0,word61,0⟩,⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
-abbrev frozenMonoOr3Seed := (Seed.binary true 5 6)
-abbrev frozenMonoOr3Init := avl (PZ frozenMonoOr3Seed.table) (mz 4) frozenMonoOr3Seed.sources
+def PriorityMonoOr3Allowed : List Nat := [word17,word17,word17,word128,word129,word130,word131,0,word17,word132,word58,word133,word134,word135,word136,word12,word17,word16,word17]
+def PriorityMonoOr3Wires : List W := [⟨word17,word63,0,word63,3⟩,⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+abbrev PriorityMonoOr3Init := avl (PZ (Seed.binary true 5 6).table) (mz 4) (Seed.binary true 5 6).sources
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma frozenMonoOr3Only : orderedInitials frozenMonoOr3Seed.sources (frozenMonoOr3Seed.word &&& mz 4) frozenMonoOr3Seed.table 4 12 0 = [frozenMonoOr3Init] := by rfl
-
-open BinarySearch BinarySearch.Seeded
-def frozenMonoOr3Bucket (h ph : Nat) := ((word33 &&& word0) == word0 && orderedTop frozenMonoOr3Allowed word1 word2 word0 12 h ph 12 0 word33 frozenMonoOr3Wires) = false
+lemma PriorityMonoOr3Only : orderedInitials (Seed.binary true 5 6).sources ((Seed.binary true 5 6).word &&& mz 4) (Seed.binary true 5 6).table 4 12 0 = [PriorityMonoOr3Init] := rfl
+def PriorityMonoOr3Test (h ph : Nat) : Prop := ((word34 &&& word0) == word0 && filteredTop originalInputs PriorityMonoOr3Allowed word1 word2 word0 12 h ph 12 0 word34 PriorityMonoOr3Wires) = false
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma frozenMonoOr3BucketBridge (h ph : Nat) (hh : frozenMonoOr3Bucket h ph) : ∀ v ∈ orderedInitials frozenMonoOr3Seed.sources (frozenMonoOr3Seed.word &&& mz 4) frozenMonoOr3Seed.table 4 12 0, orderedBucket (allowedOrWords 3) rawP (frozenMonoOr3Seed.word &&& mz 4) frozenMonoOr3Seed.table 4 12 0 h ph v = false := by
-  rw [frozenMonoOr3Only]
+lemma PriorityMonoOr3Bridge (h ph : Nat) (p : PriorityMonoOr3Test h ph) : ∀ v ∈ orderedInitials (Seed.binary true 5 6).sources ((Seed.binary true 5 6).word &&& mz 4) (Seed.binary true 5 6).table 4 12 0, filteredBucket originalInputs (priorityPairs priorityOrder (Seed.binary true 5 6) 3) (Seed.binary true 5 6).sources ((Seed.binary true 5 6).word &&& mz 4) (Seed.binary true 5 6).table 4 12 0 h ph v = false := by
+  rw [PriorityMonoOr3Only]
   intro v hv
   obtain rfl := List.mem_singleton.mp hv
-  exact frozenBucket (aa := frozenMonoOr3Allowed) (ws := frozenMonoOr3Wires) (l := word1) (m := word2) (g := word0) (z := word33) rfl rfl rfl rfl rfl rfl hh
+  exact frozenFilteredBucket (aa := PriorityMonoOr3Allowed) (ws := PriorityMonoOr3Wires) (l := word1) (m := word2) (g := word0) (z := word34) rfl rfl rfl rfl rfl rfl p
 
-open BinarySearch BinarySearch.Seeded
-def bandsFrozenOrderedMonoOr3Buckets : List (Nat × Nat) := [((2^97-1),1)]
+def PriorityMonoOr3Bands : List (Nat × Nat) := [(word89,1),(16,0),(64,0),((2^21),0),((2^22),0),((2^24),0),((2^25),0),((2^36),0),((2^37),0),((2^39),0),(word19,0),(word42,0),(word30,0),((2^67),0),(0x200000000000000000,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^84),0),((2^86),0),((2^88),0),((2^92),0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma allFrozenOrderedMonoOr3Buckets : ∀ p ∈ bandsFrozenOrderedMonoOr3Buckets, frozenMonoOr3Bucket p.1 p.2 := by
+lemma allPriorityMonoOr3 : ∀ p ∈ PriorityMonoOr3Bands, PriorityMonoOr3Test p.1 p.2 := by
   intro p hp
-  simp only [bandsFrozenOrderedMonoOr3Buckets,List.mem_cons,List.not_mem_nil,or_false] at hp
-  rcases hp with rfl <;> as_aux_lemma =>
-    unfold frozenMonoOr3Bucket
-    decide +kernel
+  simp only [PriorityMonoOr3Bands,List.mem_cons,List.not_mem_nil,or_false] at hp
+  rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> as_aux_lemma => unfold PriorityMonoOr3Test; decide +kernel
 
-open BinarySearch.Seeded
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 16000 in
-lemma lowerCertifiedOrderedOr3 : ¬ Steps mask target 12 0 (insert (op true (input 5) (input 6)) base) := by
-  refine boundOrderedMonoBuckets 3 true 5 6 ?_ bandsFrozenOrderedMonoOr3Buckets (by decide +kernel) ?_
-  swap
+lemma lowerPriorityMonoOr3 : ¬ Steps mask target 12 0 (insert (op true (input 5) (input 6)) base) := by
+  refine priorityMonotone priorityOrder 3 true 5 6 ?_ PriorityMonoOr3Bands (by decide +kernel) ?_
+  · intro d i h
+    cases d with
+    | false => exact monoAndCases i
+    | true =>
+      have prev : priorityOrder i < 3 := h.resolve_left (by decide)
+      fin_cases i
+      · exact lowerPriorityMonoOr0
+      · exact lowerPriorityMonoOr1
+      · exact lowerPriorityMonoOr2
+      · norm_num [priorityOrder] at prev
   · intro p hp
-    exact frozenMonoOr3BucketBridge p.1 p.2 (allFrozenOrderedMonoOr3Buckets p hp)
-  intro d i h
-  cases d with
-  | false => exact monoAndCases i
-  | true =>
-    have small : i.val < 3 := h.resolve_left (by decide)
-    fin_cases i
-    · exact lowerCertifiedOrderedOr0
-    · exact lowerCertifiedOrderedOr1
-    · exact lowerCertifiedOrderedOr2
-    · norm_num at small
+    exact PriorityMonoOr3Bridge p.1 p.2 (allPriorityMonoOr3 p hp)
 
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 16000 in
-theorem orderedMonotoneGrade : HasGrade 0 (4,14) := by
+theorem priorityMonotoneGrade : HasGrade 0 (4,14) := by
   apply monoFirstGatesBound
   intro d j
   cases d with
   | false => exact monoAndCases j
   | true =>
     fin_cases j
-    · exact lowerCertifiedOrderedOr0
-    · exact lowerCertifiedOrderedOr1
-    · exact lowerCertifiedOrderedOr2
-    · exact lowerCertifiedOrderedOr3
+    · exact lowerPriorityMonoOr0
+    · exact lowerPriorityMonoOr1
+    · exact lowerPriorityMonoOr2
+    · exact lowerPriorityMonoOr3
 
 end PEqualNP.Outside.L_meta_52180.PinnedFirstGateOrbits.Small
 
@@ -6295,7 +6498,7 @@ lemma fromSixteen : (∀ (gates : List PEqualNP.CircuitLowerBounds.Gate) (o : �
   intro gates o size _ _ _
   exact ⟨CC, 23, by simp [CC], size, witness_correct⟩
 
-lemma NewZ4K13T0Bound : HasGrade 0 (4,14) := PinnedFirstGateOrbits.Small.orderedMonotoneGrade
+lemma NewZ4K13T0Bound : HasGrade 0 (4,14) := PinnedFirstGateOrbits.Small.priorityMonotoneGrade
 end PEqualNP.Outside.L_meta_52180
 
 namespace PEqualNP.Outside.L_meta_52180.Semantic
@@ -6696,7 +6899,7 @@ lemma singleCheck (s : Seed) (test : s.test allBits 1 = false) :
     ¬ Steps mask target 13 s.nots (insert s.smallWord base) :=
   checkedSeed s [(allBits,1)] allCovered (by simpa using test)
 
-noncomputable def testAnd1 (h ph : Nat) := anySub true word1 wiresAnd1 0 (fun r => BinarySearch.startv word1 word2 word0 word53 13 1 word51 h ph r)
+noncomputable def testAnd1 (h ph : Nat) := anySub true word1 wiresAnd1 0 (fun r => BinarySearch.startv word1 word2 word0 word48 13 1 word43 h ph r)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma sameAnd1 (h ph : Nat) : seedAnd1.test h ph = testAnd1 h ph := rfl
@@ -6733,37 +6936,37 @@ lemma okSeedPartAnd1R4To4 : seedAnd1.test 16 0 = false := by
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartAnd1R59To61 : seedAnd1.test word46 0 = false := by
+lemma okSeedPartAnd1R59To61 : seedAnd1.test word36 0 = false := by
   rw [sameAnd1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartAnd1R70To75 : seedAnd1.test word47 0 = false := by
+lemma okSeedPartAnd1R70To75 : seedAnd1.test word37 0 = false := by
   rw [sameAnd1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartAnd1R77To79 : seedAnd1.test word62 0 = false := by
+lemma okSeedPartAnd1R77To79 : seedAnd1.test word64 0 = false := by
   rw [sameAnd1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartAnd1R86To88 : seedAnd1.test word48 0 = false := by
+lemma okSeedPartAnd1R86To88 : seedAnd1.test word38 0 = false := by
   rw [sameAnd1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartAnd1R92To94 : seedAnd1.test word63 0 = false := by
+lemma okSeedPartAnd1R92To94 : seedAnd1.test word65 0 = false := by
   rw [sameAnd1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartAnd1Unary : seedAnd1.test word64 1 = false := by
+lemma okSeedPartAnd1Unary : seedAnd1.test word66 1 = false := by
   rw [sameAnd1]
   decide +kernel
 end PEqualNP.Outside.L_meta_52180.PinnedFirstGateOrbits.Small
@@ -6937,10 +7140,10 @@ lemma finishRoot {l m g B K t p H : Nat} {vs : List W} (keys : List ProbeKey)
     simpa only [rootLeaf,useKey_eq,Bool.not_eq_true'] using List.all_eq_true.1 passed q hq
   simpa only [skipDone_eq _ _ done_,rootProbe,firstStart_eq] using covered (rootReply l m g K)
 
-def keysRecoverAnd1R6 := rootCandidates word1 word2 word0 word53 13 1 word51 64 wiresAnd1
+def keysRecoverAnd1R6 := rootCandidates word1 word2 word0 word48 13 1 word43 64 wiresAnd1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverRecoverAnd1R6 : ∀ f, rootProbe word1 word2 word0 word53 13 1 word51 64 wiresAnd1 (SignFront.skipDone f keysRecoverAnd1R6) = false := by intro f; rfl
+lemma coverRecoverAnd1R6 : ∀ f, rootProbe word1 word2 word0 word48 13 1 word43 64 wiresAnd1 (SignFront.skipDone f keysRecoverAnd1R6) = false := by intro f; rfl
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -7012,7 +7215,7 @@ lemma okFixedAnd1R6 : seedAnd1.test 64 0 = false := by
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma noAnd1 : ¬ Steps mask target 13 seedAnd1.nots (insert seedAnd1.smallWord base) := by
-  apply checkedSeed seedAnd1 [(6291456,0),(0x801000000,0),(0xa000000000,0),(0x500000000000,0),(16,0),(word46,0),(word47,0),(word62,0),(word48,0),(word63,0),(word64,1),(64,0)] (by decide +kernel)
+  apply checkedSeed seedAnd1 [(6291456,0),(0x801000000,0),(0xa000000000,0),(0x500000000000,0),(16,0),(word36,0),(word37,0),(word64,0),(word38,0),(word65,0),(word66,1),(64,0)] (by decide +kernel)
   intro p hp
   simp only [List.mem_cons,List.not_mem_nil,or_false] at hp
   rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
@@ -7038,8 +7241,8 @@ set_option maxHeartbeats 0 in
 lemma acceptedAnd3 : Seed.test (.binary false 5 6) allBits 1 = false := by decide +kernel
 
 def seedNeg0 : Seed := .negative 0
-def wiresNeg0 : List W := [⟨word49,0,word4,word4,3⟩,⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
-noncomputable def testNeg0 (h ph : Nat) := anySub false word1 wiresNeg0 0 (fun r => BinarySearch.startv word1 word2 word0 word50 13 0 word49 h ph r)
+def wiresNeg0 : List W := [⟨word39,0,word4,word4,3⟩,⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+noncomputable def testNeg0 (h ph : Nat) := anySub false word1 wiresNeg0 0 (fun r => BinarySearch.startv word1 word2 word0 word40 13 0 word39 h ph r)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma sameNeg0 (h ph : Nat) : seedNeg0.test h ph = testNeg0 h ph := rfl
@@ -7070,7 +7273,7 @@ lemma okSeedPartNeg0R39To39 : seedNeg0.test (2^39) 0 = false := by
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg0R44To44 : seedNeg0.test word13 0 = false := by
+lemma okSeedPartNeg0R44To44 : seedNeg0.test word19 0 = false := by
   rw [sameNeg0]
   decide +kernel
 
@@ -7082,19 +7285,19 @@ lemma okSeedPartNeg0R4To4 : seedNeg0.test 16 0 = false := by
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg0R50To50 : seedNeg0.test word31 0 = false := by
+lemma okSeedPartNeg0R50To50 : seedNeg0.test word32 0 = false := by
   rw [sameNeg0]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg0R59To61 : seedNeg0.test word46 0 = false := by
+lemma okSeedPartNeg0R59To61 : seedNeg0.test word36 0 = false := by
   rw [sameNeg0]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg0R70To75 : seedNeg0.test word47 0 = false := by
+lemma okSeedPartNeg0R70To75 : seedNeg0.test word37 0 = false := by
   rw [sameNeg0]
   decide +kernel
 
@@ -7106,7 +7309,7 @@ lemma okSeedPartNeg0R77To77 : seedNeg0.test (2^77) 0 = false := by
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg0R86To88 : seedNeg0.test word48 0 = false := by
+lemma okSeedPartNeg0R86To88 : seedNeg0.test word38 0 = false := by
   rw [sameNeg0]
   decide +kernel
 
@@ -7124,14 +7327,14 @@ lemma okSeedPartNeg0R94To94 : seedNeg0.test (2^94) 0 = false := by
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg0Unary : seedNeg0.test word94 1 = false := by
+lemma okSeedPartNeg0Unary : seedNeg0.test word137 1 = false := by
   rw [sameNeg0]
   decide +kernel
 
-def keysRecoverNeg0R6 := rootCandidates word1 word2 word0 word50 13 0 word49 64 wiresNeg0
+def keysRecoverNeg0R6 := rootCandidates word1 word2 word0 word40 13 0 word39 64 wiresNeg0
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverRecoverNeg0R6 : ∀ f, rootProbe word1 word2 word0 word50 13 0 word49 64 wiresNeg0 (SignFront.skipDone f keysRecoverNeg0R6) = false := by intro f; rfl
+lemma coverRecoverNeg0R6 : ∀ f, rootProbe word1 word2 word0 word40 13 0 word39 64 wiresNeg0 (SignFront.skipDone f keysRecoverNeg0R6) = false := by intro f; rfl
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -7163,10 +7366,10 @@ lemma okFixedNeg0R6 : seedNeg0.test 64 0 = false := by
     · exact passRecoverNeg0R6K2
     · exact passRecoverNeg0R6K3
 
-def keysRecoverNeg0R76 := rootCandidates word1 word2 word0 word50 13 0 word49 (2^76) wiresNeg0
+def keysRecoverNeg0R76 := rootCandidates word1 word2 word0 word40 13 0 word39 (2^76) wiresNeg0
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverRecoverNeg0R76 : ∀ f, rootProbe word1 word2 word0 word50 13 0 word49 (2^76) wiresNeg0 (SignFront.skipDone f keysRecoverNeg0R76) = false := by intro f; rfl
+lemma coverRecoverNeg0R76 : ∀ f, rootProbe word1 word2 word0 word40 13 0 word39 (2^76) wiresNeg0 (SignFront.skipDone f keysRecoverNeg0R76) = false := by intro f; rfl
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -7196,7 +7399,7 @@ lemma okFixedNeg0R76 : seedNeg0.test (2^76) 0 = false := by
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma noNeg0 : ¬ Steps mask target 13 seedNeg0.nots (insert seedNeg0.smallWord base) := by
-  apply checkedSeed seedNeg0 [(2101248,0),(20971520,0),((2^37),0),((2^39),0),(word13,0),(16,0),(word31,0),(word46,0),(word47,0),((2^77),0),(word48,0),((2^92),0),((2^94),0),(word94,1),(64,0),((2^76),0)] (by decide +kernel)
+  apply checkedSeed seedNeg0 [(2101248,0),(20971520,0),((2^37),0),((2^39),0),(word19,0),(16,0),(word32,0),(word36,0),(word37,0),((2^77),0),(word38,0),((2^92),0),((2^94),0),(word137,1),(64,0),((2^76),0)] (by decide +kernel)
   intro p hp
   simp only [List.mem_cons,List.not_mem_nil,or_false] at hp
   rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
@@ -7218,15 +7421,15 @@ lemma noNeg0 : ¬ Steps mask target 13 seedNeg0.nots (insert seedNeg0.smallWord 
   · exact okFixedNeg0R76
 
 def seedNeg1 : Seed := .negative 5
-def wiresNeg1 : List W := [⟨((projectedInput 4 6) ^^^ mz 4),0,word3,word3,3⟩,⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
-noncomputable def testNeg1 (h ph : Nat) := anySub false word1 wiresNeg1 0 (fun r => BinarySearch.startv word1 word2 word0 word50 13 0 ((projectedInput 4 6) ^^^ mz 4) h ph r)
+def wiresNeg1 : List W := [⟨((projectedInput 4 6) ^^^ mz 4),0,word3,word3,3⟩,⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+noncomputable def testNeg1 (h ph : Nat) := anySub false word1 wiresNeg1 0 (fun r => BinarySearch.startv word1 word2 word0 word40 13 0 ((projectedInput 4 6) ^^^ mz 4) h ph r)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma sameNeg1 (h ph : Nat) : seedNeg1.test h ph = testNeg1 h ph := rfl
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg1Unary : seedNeg1.test word64 1 = false := by
+lemma okSeedPartNeg1Unary : seedNeg1.test word66 1 = false := by
   rw [sameNeg1]
   decide +kernel
 
@@ -7262,38 +7465,38 @@ lemma okSeedPartNeg1R44To46 : seedNeg1.test 0x500000000000 0 = false := by
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg1R59To61 : seedNeg1.test word46 0 = false := by
+lemma okSeedPartNeg1R59To61 : seedNeg1.test word36 0 = false := by
   rw [sameNeg1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg1R70To75 : seedNeg1.test word47 0 = false := by
+lemma okSeedPartNeg1R70To75 : seedNeg1.test word37 0 = false := by
   rw [sameNeg1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg1R77To79 : seedNeg1.test word62 0 = false := by
+lemma okSeedPartNeg1R77To79 : seedNeg1.test word64 0 = false := by
   rw [sameNeg1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg1R86To88 : seedNeg1.test word48 0 = false := by
+lemma okSeedPartNeg1R86To88 : seedNeg1.test word38 0 = false := by
   rw [sameNeg1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma okSeedPartNeg1R92To94 : seedNeg1.test word63 0 = false := by
+lemma okSeedPartNeg1R92To94 : seedNeg1.test word65 0 = false := by
   rw [sameNeg1]
   decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma noNeg1 : ¬ Steps mask target 13 seedNeg1.nots (insert seedNeg1.smallWord base) := by
-  apply checkedSeed seedNeg1 [(word64,1),(80,0),(6291456,0),(0x801000000,0),(0xa000000000,0),(0x500000000000,0),(word46,0),(word47,0),(word62,0),(word48,0),(word63,0)] (by decide +kernel)
+  apply checkedSeed seedNeg1 [(word66,1),(80,0),(6291456,0),(0x801000000,0),(0xa000000000,0),(0x500000000000,0),(word36,0),(word37,0),(word64,0),(word38,0),(word65,0)] (by decide +kernel)
   intro p hp
   simp only [List.mem_cons,List.not_mem_nil,or_false] at hp
   rcases hp with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
@@ -7309,6 +7512,90 @@ lemma noNeg1 : ¬ Steps mask target 13 seedNeg1.nots (insert seedNeg1.smallWord 
   · exact okSeedPartNeg1R86To88
   · exact okSeedPartNeg1R92To94
 
+open BinarySearch.Seeded
+def allowedOrWords (cut : Nat) : List Nat :=
+  (((List.finRange 4).filter fun j => cut ≤ j.val).flatMap fun j =>
+    (List.finRange 20).map fun i =>
+      op true (inputWord (perm i (rep j).1)) (inputWord (perm i (rep j).2))).eraseDups
+
+lemma allowedOrWord (cut : Nat) (j : Fin 4) (i : Fin 20) (hj : cut ≤ j.val) :
+    (allowedOrWords cut).contains (op true (inputWord (perm i (rep j).1)) (inputWord (perm i (rep j).2))) = true := by
+  rw [List.contains_iff_mem]
+  simp only [allowedOrWords,List.mem_eraseDups,List.mem_flatMap,List.mem_filter,List.mem_finRange,
+    true_and,decide_eq_true_eq,List.mem_map]
+  exact ⟨j,hj,i,rfl⟩
+
+def EarlierBinary (cut k t : Nat) : Prop :=
+  ∀ d (j : Fin 4), (d = false ∨ j.val < cut) →
+    ¬ Steps mask target k t (insert (op d (input (rep j).1) (input (rep j).2)) base)
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 16000 in
+lemma earlierDistinct {cut k t} (earlier : EarlierBinary cut k t) (d : Bool) (a b : V)
+    (hne : a ≠ b) (bad : ¬ (allowedOrWords cut).contains (op d (inputWord a) (inputWord b)) = true) :
+    ¬ Steps (mz 4) (tz 4) k t (insert (op d (inputWord a) (inputWord b)) oldBase) := by
+  intro tail
+  obtain ⟨i,j,h | h⟩ := coversDistinctPairs a b hne
+  · rcases h with ⟨rfl,rfl⟩
+    have eligible : d = false ∨ j.val < cut := by
+      cases d
+      · exact Or.inl rfl
+      · exact Or.inr (Nat.lt_of_not_ge fun h => bad (allowedOrWord cut j i h))
+    have mapped := mapTail i tail
+    rw [rho_op,rowInput,rowInput] at mapped
+    exact earlier d j eligible mapped
+  · rcases h with ⟨rfl,rfl⟩
+    rw [op_comm] at bad
+    have eligible : d = false ∨ j.val < cut := by
+      cases d
+      · exact Or.inl rfl
+      · exact Or.inr (Nat.lt_of_not_ge fun h => bad (allowedOrWord cut j i h))
+    have mapped := mapTail i tail
+    rw [rho_op,rowInput,rowInput,op_comm] at mapped
+    exact earlier d j eligible mapped
+
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 16000 in
+lemma excludedAtSeed {cut k t : Nat} {S : Finset Nat} (f : Bool) (v w : V)
+    (subset : (S : Set Nat) ⊆ wires (Seed.binary f v w).sources 4)
+    (low : NoShort (mz 4) (tz 4) k t (C (mz 4) (wires (Seed.binary f v w).sources 4)))
+    (earlier : EarlierBinary cut k t) :
+    BinarySearch.FrontExclusions (allowedOrWords cut) (rank rawP 4) (mz 4) (tz 4) k t S := by
+  intro d a b ha hb bad n hn tail
+  obtain rfl := hn
+  let s := Seed.binary f v w
+  have liftS : (S : Set Nat) ⊆ insert (s.word &&& mz 4) oldBase := by
+    rw [← sourcesBase]
+    exact fun _ h => Or.inl (subset h)
+  have raw {x : Nat} (h : rank rawP 4 x ≠ 0) : x ∈ oldBase := by
+    have inside : x ∈ {y | rank rawP 4 y ≠ 0} := h
+    rw [rank_set] at inside
+    obtain ⟨p,hp,rfl⟩ := inside
+    exact rawInBase hp 4
+  have aa := raw ha
+  have bb := raw hb
+  have known (h : op d a b ∈ oldBase) : False := by
+    apply low n t le_rfl (by simp)
+    rw [sourcesBase]
+    exact tail.widen (Set.insert_subset (Or.inr h) liftS)
+  have moved : Steps (mz 4) (tz 4) (n+1) t (insert (op d a b) oldBase) := by
+    refine Steps.bi (d := f) (a := originalWord v &&& mz 4) (b := originalWord w &&& mz 4)
+      (Or.inr (rawInBase (rawIn v) 4)) (Or.inr (rawInBase (rawIn w) 4)) ?_
+    rw [← maskedOp]
+    have larger := tail.widen (Set.insert_subset_insert liftS (a := op d a b))
+    rw [Set.insert_comm] at larger
+    exact larger
+  rcases oldMembers aa with rfl | rfl | ⟨a,rfl⟩
+  · exact known (opZeroLeft bb d)
+  · exact known (opMaskLeft bb d)
+  rcases oldMembers bb with rfl | rfl | ⟨b,rfl⟩
+  · exact known (by rw [op_comm]; exact opZeroLeft aa d)
+  · exact known (by rw [op_comm]; exact opMaskLeft aa d)
+  by_cases same : a = b
+  · subst b
+    exact known (by rw [op_self]; exact aa)
+  exact earlierDistinct earlier d a b same bad moved
+
 open BinarySearch BinarySearch.Seeded
 def seedPairs (s : Seed) (cut : Nat) : List Nat :=
   allowedOrWords cut ++ s.sources.flatMap fun w =>
@@ -7319,20 +7606,6 @@ lemma seedPairMem (s : Seed) (cut : Nat) (d : Bool) {b : Nat} (hb : b ∈ wires 
   obtain ⟨w,hw,rfl⟩ := hb
   apply List.mem_append_right _ (List.mem_flatMap.mpr ⟨w,hw,?_⟩)
   cases d <;> simp
-
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 16000 in
-lemma seedRankSplit (s : Seed) {a : Nat} (ha : rank s.sources 4 a ≠ 0) :
-    a = (s.word &&& mz 4) ∨ rank rawP 4 a ≠ 0 := by
-  have h : a ∈ {x | rank s.sources 4 x ≠ 0} := ha
-  rw [rank_set] at h
-  obtain ⟨w,hw,rfl⟩ := h
-  rcases List.mem_cons.mp hw with rfl | hraw
-  · exact Or.inl rfl
-  · right
-    change w &&& mz 4 ∈ {x | rank rawP 4 x ≠ 0}
-    rw [rank_set]
-    exact ⟨w,hraw,rfl⟩
 
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 16000 in
@@ -7354,449 +7627,8 @@ lemma excludedAllAtSeed {cut k t : Nat} {S : Finset Nat} (f : Bool) (v w : V)
   apply excludedAtSeed f v w subset low earlier d a b ar br _ n hn tail
   intro h
   exact bad (List.contains_iff_mem.mpr (List.mem_append_left _ (List.contains_iff_mem.mp h)))
-end PEqualNP.Outside.L_meta_52180.PinnedFirstGateOrbits.Small
 
-namespace PEqualNP.Outside.L_meta_52180.BinarySearch
-def UnaryCut (ban : List Nat) (m T k t : Nat) (S : Finset Nat) : Prop :=
-  t ≤ 1 ∧ ∀ a ∈ ban, ∀ n, k = n+1 → t = 1 → ¬ Steps m T n 0 (insert (a ^^^ m) (S : Set Nat))
-
-lemma UnaryCut.zero (ban : List Nat) (m T k : Nat) (S : Finset Nat) : UnaryCut ban m T k 0 S :=
-  ⟨by decide, by intro a ha n hn impossible; cases impossible⟩
-
-lemma UnaryCut.afterBi {ban m T k t S S' R d a b} (cut : UnaryCut ban m T (k+1) t S)
-    (hb : Bi R d a b S S') : UnaryCut ban m T k t S' := by
-  refine ⟨cut.1,?_⟩
-  rintro w hw n rfl ht tail
-  apply cut.2 w hw (n+1) rfl ht
-  refine Steps.bi (d := d) (a := a) (b := b) (Or.inr hb.sub.1) (Or.inr hb.sub.2.1) (tail.widen ?_)
-  rintro x (hx | hx)
-  · exact Or.inr (Or.inl hx)
-  · rcases Finset.mem_insert.mp (hb.sub.2.2 hx) with e | h
-    · exact Or.inl e
-    · exact Or.inr (Or.inr h)
-noncomputable def filteredMove (ban : List Nat) (F : Nat → Nat → Nat → List W → Bool) (l m g k t z : Nat) (v : List W) (y : Nat) : Bool :=
-  (fun n => Bool.rec (motive := fun _ => Bool) (prd t (fun s => nots (fun q z v => cv (pos s) l v (tst (pos s) l (Nat.sub k s) v (fun y =>
-      Bool.rec (motive := fun _ => Bool) (prd s (fun s => nots (fun q' z v => cv (pos s) l v (tst (pos s) l (Nat.sub (Nat.sub k 1) s) v (fun y =>
-          node (F (Nat.sub k 3) s) (pos s) l m g (Nat.sub (Nat.sub (Nat.sub k 2) s) y) v.length z v (pairsQ q q'))))
-          m g (Nat.sub (Nat.sub (Nat.sub k 1) s) y) v.length z (Nat.succ q) v v)) true
-        (node (F (Nat.sub k 2) s) (pos s) l m g (Nat.sub (Nat.sub (Nat.sub k 1) s) y) v.length z v (pairsP q)))))
-      m g (Nat.sub (Nat.sub k s) y) n z 0 v (v.filter fun w => !ban.contains w.s))) true
-    (node (F (Nat.sub k 1) t) (pos t) l m g (Nat.sub (Nat.sub k t) y) n z v pairsN)) v.length
-noncomputable def filteredLook (ban : List Nat) (l m g : Nat) (fuel : Nat) : Nat → Nat → Nat → List W → Bool :=
-  Nat.rec (motive := fun _ => Nat → Nat → Nat → List W → Bool) (fun _ _ _ _ => true)
-    (fun _ ih k t z v => Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y => filteredMove ban ih l m g k t z v y)) true (Nat.ble v.length 1)) fuel
-lemma filteredMoveFalse (ban : List Nat) (F : ℕ → ℕ → ℕ → List W → Bool) (l m g k t z : ℕ) (v : List W) (y : ℕ) (h : filteredMove ban F l m g k t z v y = false) :
-    node (F (k - 1) t) (pos' t) l m g (k - t - y) v.length z v pairsN = false ∧
-    ∀ s, t = s + 1 → nots (fun q z v => cv (pos' s) l v (tst (pos' s) l (k - s) v (fun y =>
-      bif node (F (k - 2) s) (pos' s) l m g (k - 1 - s - y) v.length z v (pairsP q) then true
-      else prd s (fun s => nots (fun q' z v => cv (pos' s) l v (tst (pos' s) l (k - 1 - s) v (fun y =>
-        node (F (k - 3) s) (pos' s) l m g (k - 2 - s - y) v.length z v (pairsQ q q'))))
-        m g (k - 1 - s - y) v.length z (q + 1) v v)))) m g (k - s - y) v.length z 0 v (v.filter fun w => !ban.contains w.s) = false := by
-  change (Bool.rec (motive := fun _ => Bool) (prd t (fun s => nots (fun q z v => cv (pos s) l v (tst (pos s) l (k - s) v (fun y =>
-      (Bool.rec (motive := fun _ => Bool) (prd s (fun s => nots (fun q' z v => cv (pos s) l v (tst (pos s) l (k - 1 - s) v (fun y =>
-        node (F (k - 3) s) (pos s) l m g (k - 2 - s - y) v.length z v (pairsQ q q'))))
-        m g (k - 1 - s - y) v.length z (q + 1) v v)) true
-        (node (F (k - 2) s) (pos s) l m g (k - 1 - s - y) v.length z v (pairsP q)) : Bool)))) m g (k - s - y) v.length z 0 v (v.filter fun w => !ban.contains w.s))) true
-      (node (F (k - 1) t) (pos t) l m g (k - t - y) v.length z v pairsN) : Bool) = false at h
-  simp only [bR, pos_eq] at h
-  cases h1 : node (F (k - 1) t) (pos' t) l m g (k - t - y) v.length z v pairsN with
-  | true => rw [h1] at h; simp at h
-  | false =>
-    rw [h1, Bool.cond_false] at h
-    refine ⟨rfl, ?_⟩
-    rintro s rfl
-    exact h
-section
-variable {P : List ℕ} {l m g T : ℕ} (X : Ctx P l m g T)
-include X
-lemma filteredMoveSound (ban : List Nat) (hR : RR R) {F : ℕ → ℕ → ℕ → List W → Bool}
-    (hF : ∀ (k t z : ℕ) (v : List W) (S : Finset ℕ), F k t z v = false → StOk P T l k t z v S → Cod R v → ∀ k' ≤ k, UnaryCut ban m T k' t S → ¬ Min R m T k' t S)
-    {k t z y : ℕ} {v : List W} {S : Finset ℕ} (hs : StOk P T l k t z v S) (hcod : Cod R v) (hlen : 2 ≤ v.length)
-    (h : filteredMove ban F l m g k t z v y = false) : ∀ k' ≤ k, Min R m T k' t S → UnaryCut ban m T k' t S → (y = 0 ∨ (y = 1 ∧ v.length + t = k ∧ NK R m T k' t S)) → False := by
-  intro k' hk hm cut hy
-  obtain ⟨hA, hN⟩ := filteredMoveFalse ban F l m g k t z v y h
-  have hcard := hs.rep.card
-  have codB : ∀ {v r : List W} {o : ℕ}, Cod R v → (∀ w ∈ r, (w.s = o ∧ w.r = 0) ∨ w ∈ v) → Cod R r := by
-    intro v r o hv hr w hw
-    rcases hr w hw with ⟨_, h⟩ | h
-    · exact Or.inl h
-    · exact hv w h
-  have codU : ∀ {v r : List W} {a : W}, Cod R v → (∀ w ∈ r, w = notW m a ∨ w ∈ v) → Cod R r := by
-    intro v r o hv hr w hw
-    rcases hr w hw with h | h
-    · exact Or.inl (by rw [h]; rfl)
-    · exact hv w h
-  rcases first_move k' t S hm (by omega) with
-    ⟨k0, d, a, b, S1, rfl, hb, hl⟩ | ⟨k0, t0, a, d, c, S1, S2, rfl, rfl, hu, hb, hl⟩ |
-    ⟨k0, t0, a, a', d, S1, S2, S3, rfl, rfl, hu, hne, hu', hb, hl⟩
-  · obtain ⟨k, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
-    obtain ⟨z', r, hf, hst, hmem⟩ := node_bi X hs hm (by omega) rfl rfl (NK.sizeB hcard hm hk hb hl hy) hb hl (fun h xs hp a c ha hc hax hcy hxs => by
-      subst hxs
-      refine pairsN_false hp (List.mem_map_of_mem ha) (List.mem_map_of_mem hc) ?_ ?_
-      · intro e
-        have : a.s = c.s := congrArg L_meta_52180.X.s e
-        exact hb.1 (by rw [← hax, ← hcy, this])
-      · by_contra hc'
-        push Not at hc'
-        obtain ⟨_, U, _, _, hal⟩ := hb
-        have h1 : a.r = R a.s := (hcod a ha).resolve_left hc'.1
-        have h2 : c.r = R c.s := (hcod c hc).resolve_left hc'.2
-        have g1 : a.r ≠ 0 := hc'.1
-        have g2 : c.r ≠ 0 := hc'.2
-        rw [← hax, ← hcy] at hal
-        exact hR _ _ _ (by rw [← h1]; exact g1) (by rw [← h2]; exact g2) hal) hA
-    exact hF _ _ _ _ _ hf hst (codB hcod hmem) k0 (by simpa using hk) (cut.afterBi hb) (hb.min hl hm.2)
-  · obtain ⟨k, rfl⟩ : ∃ j, k = j + 2 := ⟨k - 2, by omega⟩
-    have hl1 := hb.live hl
-    obtain ⟨wa, hwa, rfl⟩ := hs.rep.mem.1 hu.sub.1
-    obtain rfl : t0 = 0 := by have := cut.1; omega
-    have admissible : wa ∈ v.filter (fun w => !ban.contains w.s) := by
-      apply List.mem_filter.mpr
-      refine ⟨hwa,?_⟩
-      have deny : ¬ ban.contains wa.s = true := by
-        intro found
-        apply cut.2 wa.s (List.contains_iff_mem.mp found) (k0+1) rfl rfl
-        exact hl1.steps.widen fun x hx => by simpa using hu.sub.2 hx
-      rw [Bool.eq_false_iff.mpr deny]
-      rfl
-    have h2 := hN 0 rfl
-    obtain ⟨z1, r1, hf1, hst1, hmem1⟩ := nots_sound X (k := k + 1) hs hm (by omega) rfl (NK.sizeU hcard hm hk hu hl1 hy) hu hl1 hwa (by omega) admissible h2
-    have hm1 := hu.min hl1 hm.2
-    have hf1 := cv_ok X hst1 hl1 hf1
-    obtain ⟨y1, hF1, hy1⟩ := tst_sound X hst1 hm1 (by omega)
-    have hf1 := (hF1 _).symm.trans hf1
-    beta_reduce at hf1
-    rw [Bool.cond_eq_ite] at hf1
-    split_ifs at hf1 with hf2
-    rw [Bool.not_eq_true] at hf2
-    obtain ⟨z', r, hf, hst, hmem⟩ := node_bi X hst1 hm1 (by omega) rfl rfl (NK.sizeB hst1.rep.card hm1 (by omega) hb hl hy1) hb hl (fun h xs hp a c ha hc hax hcy hxs => by
-      subst hxs
-      exact Or.inl (pairsP_false hp (List.mem_map_of_mem ha) hax (List.mem_map_of_mem hc) (fun e => hb.1 (by rw [← hcy, ← e]; rfl)))) hf2
-    exact hF _ _ _ _ _ hf hst (codB (codU hcod hmem1) hmem) k0 (by simpa using hk) (UnaryCut.zero _ _ _ _ _) (hb.min hl hm1.2)
-  · have := cut.1
-    omega
-theorem filteredLookSound (ban : List Nat) (hR : RR R) : ∀ (fuel k t z : ℕ) (v : List W) (S : Finset ℕ), filteredLook ban l m g fuel k t z v = false → StOk P T l k t z v S → Cod R v →
-    ∀ k' ≤ k, UnaryCut ban m T k' t S → ¬ Min R m T k' t S := by
-  intro fuel
-  induction fuel with
-  | zero => intro k t z v S h; simp [filteredLook] at h
-  | succ fuel ih =>
-    intro k t z v S h hs hcod k' hk cut hm
-    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y => filteredMove ban (filteredLook ban l m g fuel) l m g k t z v y)) true (Nat.ble v.length 1) : Bool) = false at h
-    rw [bR, pos_eq] at h
-    cases h0 : Nat.ble v.length 1 with
-    | true => rw [h0] at h; simp at h
-    | false =>
-      rw [h0, cond_false] at h
-      have hlen : 2 ≤ v.length := by
-        by_contra hc
-        rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
-      obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hm hk
-      have hy := (hFy _).symm.trans h
-      beta_reduce at hy
-      exact filteredMoveSound X ban hR ih hs hcod hlen hy k' hk hm cut hyk
-end
-
-noncomputable def filteredOrderedLook (ban allowed : List Nat) (l m g K : Nat) (fuel : Nat) : Nat → Nat → Nat → Nat → List W → Bool :=
-  Nat.rec (motive := fun _ => Nat → Nat → Nat → Nat → List W → Bool) (fun _ _ _ _ _ => true)
-    (fun _ ih k t κ z v => Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y =>
-      Bool.rec (motive := fun _ => Bool) (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) true
-        (nodeO (fun s z r => allowed.contains s && ih (Nat.sub k 1) t s z r) κ (pos t) l m g (Nat.sub (Nat.sub k t) y) v.length z v pairsS))) true (Nat.ble v.length 1)) fuel
-section
-variable {R : Nat → Nat} {P : List Nat} {l m g T : Nat} (X : Ctx P l m g T)
-include X
-lemma filteredOneSound (ban allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K : ℕ} {f : ℕ → ℕ → ℕ → ℕ → List W → Bool}
-    (hF : ∀ (k t κ z : ℕ) (v : List W) (S : Finset ℕ), f k t κ z v = false → StOk P T l k t z v S → (∀ w ∈ v, w.r = R w.s) →
-      ∀ k' ≤ k, LiveG R m T κ k' t S → NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))) → FrontExclusions allowed R m T k' t S → UnaryCut ban m T k' t S → False)
-    {k t κ z y : ℕ} {v : List W} {S : Finset ℕ} (hs : StOk P T l k t z v S) (hcod : ∀ w ∈ v, w.r = R w.s) (hlen : 2 ≤ v.length)
-    {k' : ℕ} (hk : k' ≤ k) (hl : LiveG R m T κ k' t S) (hmW : NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))))
-    (excluded : FrontExclusions allowed R m T k' t S)
-    (cut : UnaryCut ban m T k' t S)
-    (hy : y = 0 ∨ (y = 1 ∧ v.length + t = k ∧ NK Z0 m T k' t S))
-    (h2 : filteredMove ban (filteredLook ban l m g K) l m g k t z v y = false)
-    (h1 : ∀ a ∈ v, ∀ c ∈ v, a.s ≠ c.s → a.r ≠ 0 → c.r ≠ 0 → ∃ go : (L_meta_52180.X → L_meta_52180.X → Bool) → List L_meta_52180.X → Bool,
-      nodeO (fun s z r => allowed.contains s && f (k - 1) t s z r) κ (pos' t) l m g (k - t - y) v.length z v go = false ∧
-      ∀ h, go h (v.map (mkx (pos' t) l (wst (pos' t) l v))) = false →
-        h (mkx (pos' t) l (wst (pos' t) l v) a) (mkx (pos' t) l (wst (pos' t) l v) c) = false ∨
-        h (mkx (pos' t) l (wst (pos' t) l v) c) (mkx (pos' t) l (wst (pos' t) l v) a) = false) : False := by
-  have hmin : Min Z0 m T k' t S := ⟨hl.live, hmW.mono (C_mono Set.subset_union_right)⟩
-  have hcard := hs.rep.card
-  rcases front_min hR2 hR hl hmW with hlR | ⟨k0, d, a, b, S1, rfl, ha, hb', hκ, hb, hl1⟩
-  · exact filteredMoveSound X ban hR (filteredLookSound X ban hR K) hs (fun w hw => Or.inr (hcod w hw)) hlen h2 k' hk ⟨hlR, hmin.2⟩ cut (hy.imp id fun ⟨q1, q2, q3⟩ => ⟨q1, q2, q3.toR⟩)
-  · obtain ⟨k, rfl⟩ : ∃ j, k = j + 1 := ⟨k - 1, by omega⟩
-    obtain ⟨wa, hwa, rfl⟩ := hs.rep.mem.1 hb.sub.1
-    obtain ⟨wb, hwb, rfl⟩ := hs.rep.mem.1 hb.sub.2.1
-    obtain ⟨go, hg1, hg2⟩ := h1 wa hwa wb hwb hb.1 (by rw [hcod wa hwa]; exact ha) (by rw [hcod wb hwb]; exact hb')
-    obtain ⟨z', r, hf, hst, hmem⟩ := node_biO X hs hmin (by omega) rfl rfl (NK.sizeB hcard hmin hk hb hl1.live hy) hb hl1.live hκ (fun h xs hp a c ha hc hax hcy hxs => by
-      subst hxs
-      rw [hs.rep.inj ha hwa hax, hs.rep.inj hc hwb hcy]
-      exact hg2 h hp) hg1
-    have hfr : R (op d wa.s wb.s) = 0 := by
-      by_contra hne
-      refine hmW k0 t le_rfl (by simp) (hl1.live.steps.widen fun x hx => ?_)
-      have hx' := hb.sub.2.2 hx
-      simp only [Finset.mem_insert] at hx'
-      rcases hx' with rfl | hx'
-      · exact Or.inl (Or.inl hne)
-      · exact Or.inl (Or.inr hx')
-    have permit : allowed.contains (op d wa.s wb.s) = true := by
-      by_contra bad
-      apply excluded d wa.s wb.s ha hb' bad k0 rfl
-      exact hl1.live.steps.widen fun x hx => by simpa using hb.sub.2.2 hx
-    change (allowed.contains (op d wa.s wb.s) && f _ _ _ _ _) = false at hf
-    rw [permit, Bool.true_and] at hf
-    refine hF _ _ _ _ _ _ hf hst ?_ k0 (by simpa using hk) hl1 ?_ ?_ (cut.afterBi hb)
-    · intro w hw
-      rcases hmem w hw with ⟨e1, e2⟩ | h
-      · rw [e1, e2, hfr]
-      · exact hcod w h
-    · intro q u hu hq hs'
-      refine hmW (q + 1) u hu (by split_ifs at hq ⊢ <;> omega) (.bi (d := d) (a := wa.s) (b := wb.s) (Or.inl (Or.inr hb.sub.1)) (Or.inl (Or.inr hb.sub.2.1)) (hs'.widen ?_))
-      rintro x ((hx | hx) | hx)
-      · exact Or.inr (Or.inl (Or.inl hx))
-      · have hx' := hb.sub.2.2 hx
-        simp only [Finset.mem_insert] at hx'
-        rcases hx' with rfl | hx'
-        · exact Or.inl rfl
-        · exact Or.inr (Or.inl (Or.inr hx'))
-      · exact Or.inr (Or.inr hx)
-    · intro d' x y hx hy bad n hn tail
-      apply excluded d' x y hx hy bad (n+1) (by omega)
-      refine Steps.bi (d := d) (a := wa.s) (b := wb.s) (Or.inr hb.sub.1) (Or.inr hb.sub.2.1) (tail.widen ?_)
-      rintro v (h | h)
-      · exact Or.inr (Or.inl h)
-      · rcases Finset.mem_insert.mp (hb.sub.2.2 h) with he | he
-        · exact Or.inl he
-        · exact Or.inr (Or.inr he)
-theorem filteredOrderedSound (ban allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K : ℕ} : ∀ (fuel k t κ z : ℕ) (v : List W) (S : Finset ℕ),
-    filteredOrderedLook ban allowed l m g K fuel k t κ z v = false → StOk P T l k t z v S → (∀ w ∈ v, w.r = R w.s) →
-      ∀ k' ≤ k, LiveG R m T κ k' t S → NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ))) → FrontExclusions allowed R m T k' t S → UnaryCut ban m T k' t S → False := by
-  intro fuel
-  induction fuel with
-  | zero => intro k t κ z v S h; simp [filteredOrderedLook] at h
-  | succ fuel ih =>
-    intro k t κ z v S h hs hcod k' hk hl hmW excluded cut
-    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y => Bool.rec (motive := fun _ => Bool) (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) true
-        (nodeO (fun s z r => allowed.contains s && filteredOrderedLook ban allowed l m g K fuel (k - 1) t s z r) κ (pos t) l m g (k - t - y) v.length z v pairsS))) true (Nat.ble v.length 1) : Bool) = false at h
-    rw [bR, pos_eq] at h
-    cases h0 : Nat.ble v.length 1 with
-    | true => rw [h0] at h; simp at h
-    | false =>
-      rw [h0, cond_false] at h
-      have hlen : 2 ≤ v.length := by
-        by_contra hc
-        rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
-      have hmin : Min Z0 m T k' t S := ⟨hl.live, hmW.mono (C_mono Set.subset_union_right)⟩
-      obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hmin hk
-      have hy := (hFy _).symm.trans h
-      beta_reduce at hy
-      obtain ⟨hy1, hy2⟩ := or_false' X hy
-      refine filteredOneSound X ban allowed hR hR2 ih hs hcod hlen hk hl hmW excluded cut hyk hy2 fun a ha c hc hne har hcr => ⟨pairsS, hy1, fun h hp => ?_⟩
-      exact pairs_any hp (fs_mem (List.mem_map_of_mem ha) har) (fs_mem (List.mem_map_of_mem hc) hcr) (fun e => hne (congrArg L_meta_52180.X.s e))
-end
-
-noncomputable def filteredTop (ban allowed : List Nat) (l m g K H ph k t z : ℕ) (v : List W) : Bool :=
-  Bool.rec (motive := fun _ => Bool) (tst (pos t) l (Nat.sub (Nat.succ k) t) v (fun y =>
-    Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) (Nat.beq ph 1)) true
-      (nodeO (fun s z r => allowed.contains s && filteredOrderedLook ban allowed l m g K K (Nat.sub k 1) t s z r) 0 (pos t) l m g (Nat.sub (Nat.sub k t) y) v.length z v (fun h xs => pairsC H h (fs xs))))) true (Nat.ble v.length 1)
-section
-variable {R : Nat → Nat} {P : List Nat} {l m g T : Nat} (X : Ctx P l m g T)
-include X
-lemma filteredTopSound (ban allowed : List Nat) (hR : RR R) (hR2 : ∀ d a b, (R a = 0 ∨ R b = 0) → Al R d a b) {K k t z : ℕ} {v : List W} {S : Finset ℕ} {M : List (ℕ × ℕ)}
-    (hM : mFull M = true) (h : ∀ p ∈ M, filteredTop ban allowed l m g K p.1 p.2 k t z v = false) (hs : StOk P T l k t z v S) (hcod : ∀ w ∈ v, w.r = R w.s)
-    {k' : ℕ} (hk : k' ≤ k) (hl : Live Z0 m T k' t S) (hmW : NoShort m T k' t (C m ({x | R x ≠ 0} ∪ (S : Set ℕ)))) (excluded : FrontExclusions allowed R m T k' t S) (cut : UnaryCut ban m T k' t S) : False := by
-  simp only [mFull, Bool.and_eq_true, List.all_eq_true, List.mem_range, List.any_eq_true] at hM
-  obtain ⟨hM1, p0, hp0, hp1⟩ := hM
-  have un : ∀ p ∈ M, 2 ≤ v.length ∧ tst (pos' t) l (k + 1 - t) v (fun y =>
-      Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) (Nat.beq p.2 1)) true
-      (nodeO (fun s z r => allowed.contains s && filteredOrderedLook ban allowed l m g K K (k - 1) t s z r) 0 (pos' t) l m g (k - t - y) v.length z v (fun h xs => pairsC p.1 h (fs xs)))) = false := by
-    intro p hp
-    have h := h p hp
-    change (Bool.rec (motive := fun _ => Bool) (tst (pos t) l (k + 1 - t) v (fun y =>
-      Bool.rec (motive := fun _ => Bool) (Bool.rec (motive := fun _ => Bool) false (filteredMove ban (filteredLook ban l m g K) l m g k t z v y) (Nat.beq p.2 1)) true
-      (nodeO (fun s z r => allowed.contains s && filteredOrderedLook ban allowed l m g K K (k - 1) t s z r) 0 (pos t) l m g (k - t - y) v.length z v (fun h xs => pairsC p.1 h (fs xs))))) true (Nat.ble v.length 1) : Bool) = false at h
-    rw [bR, pos_eq] at h
-    cases h0 : Nat.ble v.length 1 with
-    | true => rw [h0] at h; simp at h
-    | false =>
-      rw [h0, cond_false] at h
-      refine ⟨?_, h⟩
-      by_contra hc
-      rw [Nat.ble_eq_true_of_le (by omega)] at h0; simp at h0
-  have hmin : Min Z0 m T k' t S := ⟨hl, hmW.mono (C_mono Set.subset_union_right)⟩
-  obtain ⟨y, hFy, hyk⟩ := tst_sound X hs hmin hk
-  have un2 := fun p hp => (hFy _).symm.trans (un p hp).2
-  refine filteredOneSound X ban allowed hR hR2 (K := K) (f := filteredOrderedLook ban allowed l m g K K) (filteredOrderedSound X ban allowed hR hR2 (K := K) K) hs hcod (un p0 hp0).1 hk hl.toG0 hmW excluded cut hyk ?_ ?_
-  · have := (or_false' X (un2 p0 hp0)).2
-    rw [bR, hp1, cond_true] at this; exact this
-  · intro a ha c hc hne har hcr
-    obtain ⟨p, hpM, hpb⟩ := hM1 ((a.s + c.s) % MM) (Nat.mod_lt _ (by decide))
-    rw [← hb_mod] at hpb
-    refine ⟨_, (or_false' X (un2 p hpM)).1, fun h hp => ?_⟩
-    have hpw := pairsC_false hp
-    have : Std.Symm (fun a b : L_meta_52180.X => hb p.1 (a.s + b.s) = true → (h a b = false ∨ h b a = false)) :=
-      ⟨fun a b h e => (h (by rw [Nat.add_comm]; exact e)).symm⟩
-    exact (hpw.imp (S := fun a b => hb p.1 (a.s + b.s) = true → (h a b = false ∨ h b a = false)) fun h e => Or.inl (h e)).forall
-      (fs_mem (List.mem_map_of_mem ha) har) (fs_mem (List.mem_map_of_mem hc) hcr) (fun e => hne (congrArg L_meta_52180.X.s e)) hpb
-end
-end PEqualNP.Outside.L_meta_52180.BinarySearch
-
-namespace PEqualNP.Outside.L_meta_52180.BinarySearch.Seeded
-noncomputable def filteredBucket (ban allowed ys : List Nat) (must : Nat) (Q : List (Nat × Nat)) (Z K t h ph : Nat) (v : List W) :=
-  let g := pL (Q.map fun _ => 16)
-  let B := pL (Q.map fun e => 16+(K-t-e.2))
-  hasP must v && Nat.ble v.length (K+1-t) &&
-    child (fun z r => filteredTop ban allowed (lz Z) (mz Z) g K h ph K t z (r.map (mark ys (mz Z)))) g (fun f => f v) (B-sumc v)
-lemma rejectFilteredBuckets (ban allowed ys : List Nat) {xs : List Nat} {must : Nat} {Q : List (ℕ × ℕ)} {Z L k t : ℕ} {S : Finset ℕ}
-    (initialGood : ∀ w ∈ xs, Good (lz Z) (w &&& mz Z))
-    (initialMust : must = 0 ∨ must ∈ S) (hp : pOk Z Q = true) (hL : L ≤ 16 + t) (hk : k < L)
-    (hI : ∀ e ∈ Q, ∀ q u, u ≤ t → q < e.2 + u → ¬ Steps (mz e.1) (tz e.1) q u (C (mz e.1) (wires xs e.1))) (hSW : (S : Set ℕ) ⊆ wires xs Z)
-    (hl : Live Z0 (mz Z) (tz Z) k t S)
-    (lower : NoShort (mz Z) (tz Z) k t (C (mz Z) (wires xs Z)))
-    (subset : wires ys Z ⊆ wires xs Z)
-    (excluded : FrontExclusions allowed (rank ys Z) (mz Z) (tz Z) k t S)
-    (cut : UnaryCut ban (mz Z) (tz Z) k t S)
-    (M : List (Nat × Nat)) (cover : mFull M = true)
-    (hchk : ∀ p ∈ M, ∀ v ∈ orderedInitials xs must Q Z (L-1) t, filteredBucket ban allowed ys must Q Z (L-1) t p.1 p.2 v = false) : False := by
-  classical
-  simp only [pOk, Bool.and_eq_true, Bool.not_eq_true', List.all_eq_true] at hp
-  obtain ⟨⟨hp0,hp1⟩, hp2⟩ := hp
-  have nb : ∀ {x y : ℕ}, Nat.beq x y = false → x ≠ y := fun h e => by rw [e, Nat.beq_refl] at h; simp at h
-  have hT : tz Z &&& mz Z = tz Z := by simp only [tz,nl,Nat.and_assoc,Nat.and_self]
-  have hm : Min Z0 (mz Z) (tz Z) k t S := ⟨hl, lower.mono (C_mono hSW)⟩
-  have hbd : ∀ x ∈ S, x &&& mz Z = x := by
-    intro x hx
-    obtain ⟨w,_,rfl⟩ := hSW hx
-    rw [Nat.and_assoc,Nat.and_self]
-  obtain ⟨h0,h1⟩ := hm.proper hT (nb hp0) (nb hp1) hbd
-  have hproj : ∀ e ∈ Q, mz e.1 &&& mz Z = mz e.1 ∧ tz e.1 ≠ 0 ∧ tz e.1 ≠ mz e.1 := by
-    intro e he
-    obtain ⟨⟨a, b⟩, c⟩ := hp2 e he
-    exact ⟨Nat.eq_of_beq_eq_true a, nb b, nb c⟩
-  have hno : ∀ e ∈ Q, ∀ q u, u ≤ t → q < e.2 + u →
-      ¬ Steps (mz e.1) (tz Z &&& mz e.1) q u (C (mz e.1) (Im (mz e.1) S)) := by
-    intro e he q u hu hq hs
-    have h3 := (hproj e he).1
-    rw [tz_sub h3] at hs
-    exact hI e he q u hu hq (hs.widen (C_mono (projectWires h3 hSW)))
-  have htk := hm.size.2
-  obtain ⟨a1, a2, a3⟩ := avl_spec (PZ Q) (mz Z) xs
-  set v := (avl (PZ Q) (mz Z) xs).filter (fun w => decide (w.s ∈ S)) with hv
-  have hsub : v.Sublist (avl (PZ Q) (mz Z) xs) := List.filter_sublist
-  have hnd : (v.map W.s).Nodup := by
-    rw [List.Nodup, List.pairwise_map]
-    exact (a1.sublist hsub).imp fun h => Nat.ne_of_gt h
-  have hrep : Rep v S := by
-    refine ⟨hnd, Finset.ext fun x => ?_⟩
-    rw [List.mem_toFinset, List.mem_map]
-    constructor
-    · rintro ⟨w, hw, rfl⟩
-      rw [hv, List.mem_filter] at hw; simpa using hw.2
-    · intro hx
-      obtain ⟨w, hw, rfl⟩ := hSW hx
-      obtain ⟨w', hw', e⟩ := a3 w hw (fun e => h0 (e ▸ hx)) (fun e => h1 (e ▸ hx))
-      exact ⟨w', by rw [hv, List.mem_filter]; exact ⟨hw', by simpa [e] using hx⟩, e⟩
-  have hwok : ∀ w ∈ v, WOk (PZ Q) w := by
-    intro w hw
-    obtain ⟨x, _, rfl⟩ := a2 w (hsub.subset hw); exact mkW_ok _ _
-  have hgood : ∀ w ∈ v, Good (lz Z) w.s := by
-    intro w hw
-    obtain ⟨x, hx, rfl⟩ := a2 w (hsub.subset hw); exact initialGood x hx
-  have hPlen : (PZ Q).length = Q.length := by simp [PZ]
-  have hPget : ∀ j < (PZ Q).length, (PZ Q).getD j 0 = mz (Q.getD j (0, L - 1)).1 ∧ Q.getD j (0, L - 1) ∈ Q := by
-    intro j hj
-    rw [hPlen] at hj
-    simp [PZ, List.getD_eq_getElem?_getD, List.getElem?_map, List.getElem?_eq_getElem hj]
-  have X : Ctx (PZ Q) (lz Z) (mz Z) (pL (Q.map fun _ => 16)) (tz Z) := by
-    refine ⟨fun i hi => lz_lg Z i hi, fun j hj => ?_, ?_⟩
-    · obtain ⟨e1, e2⟩ := hPget j hj
-      have h3 := hproj _ e2
-      rw [e1, tz_sub h3.1]; exact h3
-    · rw [pL_pk, List.length_map, hPlen]
-      refine pk_congr fun j hj => ?_
-      rw [List.getD_eq_getElem?_getD, List.getElem?_map, List.getElem?_eq_getElem hj]; rfl
-  have hcl : Cl (PZ Q) (tz Z) (L - 1) t (fun j => L - 1 - t - (Q.getD j (0, L - 1 - t)).2) S := by
-    intro j hj q u hu hq
-    obtain ⟨e1,e2⟩ := hPget j hj
-    have memj : j < Q.length := by simpa [PZ] using hj
-    have eqj : Q.getD j (0,L-1-t) = Q.getD j (0,L-1) := by
-      simp [List.getD_eq_getElem?_getD,List.getElem?_eq_getElem memj]
-    change q + (L-1-t-(Q.getD j (0,L-1-t)).2) + t < L-1+u at hq
-    rw [eqj] at hq
-    rw [e1]
-    exact hno _ e2 q u hu (by omega)
-  have hle := cnt_le X hrep hwok hcl hm (by omega)
-  have hst : StOk (PZ Q) (tz Z) (lz Z) (L - 1) t (pL (Q.map fun e => 16 + (L - 1 - t - e.2)) - sumc v) v S := by
-    refine ⟨hrep, hwok, hgood, _, fun j _ => by omega, hcl, ?_⟩
-    rw [sumc_eq hwok, pk16, pk_sub]
-    intro j hj; have := hle j hj; omega
-  have hcov : ∀ i, (lz Z).testBit i = true → (0 : ℕ).testBit i = true ∨ (cov (pos t) (lz Z) v).testBit i = true := by
-    intro i hli
-    right
-    rw [cov_bit]
-    obtain ⟨⟨m1, m2, t1, t2⟩, _⟩ := lz_lg Z i hli
-    obtain ⟨w, hw, hs⟩ := hl.cov m1 m2 t1 t2
-    obtain ⟨w', hw', rfl⟩ := hrep.mem.1 hw
-    exact ⟨w', hw', by rw [sp_bit, hli, pos_eq, hs]; rfl⟩
-  have hsz := hm.size.1
-  have hcard := hrep.card
-  have hble : Nat.ble v.length (Nat.sub (Nat.succ (L - 1)) t) = true := Nat.ble_eq_true_of_le (by
-    change v.length ≤ L - 1 + 1 - t; omega)
-  have hhas : hasP must v = true := hasP_ok (initialMust.imp id fun h => hrep.mem.1 h)
-  have maskEq : (cov (pos t) (lz Z) v &&& lz Z) = lz Z := by
-    apply Nat.eq_of_testBit_eq; intro i
-    rw [Nat.testBit_and]
-    cases he : (lz Z).testBit i with
-    | false => simp
-    | true =>
-      have hc := hcov i he
-      simp at hc
-      simp [hc]
-  have inside : v ∈ orderedInitials xs must Q Z (L-1) t := by
-    simp only [orderedInitials,List.mem_filter,List.mem_sublists,Bool.and_eq_true,beq_iff_eq]
-    exact ⟨hsub,⟨hhas,hble⟩,maskEq⟩
-  change Nat.ble v.length (L-1+1-t) = true at hble
-  have computed : ∀ p ∈ M, filteredTop ban allowed (lz Z) (mz Z) (pL (Q.map fun _ => 16)) (L-1) p.1 p.2
-      (L-1) t (pL (Q.map fun e => 16+(L-1-t-e.2))-sumc v) (v.map (mark ys (mz Z))) = false := by
-    intro p hp
-    have h3 := hchk p hp v inside
-    simp only [filteredBucket,hhas,hble,Bool.true_and] at h3
-    exact child_sound X (f := fun z r => filteredTop ban allowed (lz Z) (mz Z) _ (L-1) p.1 p.2 (L-1) t z (r.map (mark ys (mz Z))))
-      (fun h => rfl) hst hm (by omega) h3
-  have mc : ∀ w ∈ v.map (mark ys (mz Z)), w.r = rank ys Z w.s := by
-    intro w hw
-    obtain ⟨a,_,rfl⟩ := List.mem_map.mp hw
-    exact mark_rank ys Z a
-  refine filteredTopSound X ban allowed (rank_R ys Z) (rank_R2 ys Z) cover computed
-    (mark_valid ys _ hst) mc (by omega) hl ?_ excluded cut
-  apply lower.mono
-  apply C_mono
-  rw [rank_set]
-  exact Set.union_subset subset hSW
-lemma frozenFilteredBucket {ban allowed ys : List Nat} {must : Nat} {Q : List (Nat × Nat)}
-    {Z K t l m g z H ph : Nat} {r ws : List W} {aa : List Nat}
-    (qa : allowed = aa) (ql : lz Z = l) (qm : mz Z = m)
-    (qg : pL (Q.map fun _ => 16) = g)
-    (qz : pL (Q.map fun e => 16 + (K-t-e.2)) - sumc r = z)
-    (qw : r.map (mark ys (mz Z)) = ws)
-    (test : ((z &&& g) == g && filteredTop ban aa l m g K H ph K t z ws) = false) :
-    filteredBucket ban allowed ys must Q Z K t H ph r = false := by
-  unfold filteredBucket child
-  simp only [st_eq,bR]
-  rw [qz,qg,qw,ql,qm,qa]
-  by_cases h : (z &&& g) == g
-  · rw [h,Bool.true_and] at test
-    simp [h,test]
-  · have e : Nat.beq (z &&& g) g = false := by
-      change ((z &&& g) == g) = false
-      cases he : ((z &&& g) == g) <;> simp_all
-    simp [e]
-end PEqualNP.Outside.L_meta_52180.BinarySearch.Seeded
-
-namespace PEqualNP.Outside.L_meta_52180.PinnedFirstGateOrbits.Small
 open BinarySearch BinarySearch.Seeded
-def originalInputs := (List.finRange 7).map inputWord
-
 def InitialNegatives : Prop := ∀ j : Fin 2,
   ¬ Steps mask target 13 0 (insert (input (vertexRep j) ^^^ mask) base)
 
@@ -7892,9 +7724,9 @@ lemma initialAndChecked : ∀ j : Fin 4, ¬ Steps mask target 13 1 (insert (op f
   · exact singleCheck (.binary false 5 6) acceptedAnd3
 
 open BinarySearch BinarySearch.Seeded
-def FilteredOr0Ban : List Nat := [word14,word11,word15,word18,word16,word12,word17]
-def FilteredOr0Allowed : List Nat := [word32,word90,word91,word92,word93,word30,word54,word55,word56,word57,word28,word37,word38,word39,word40,word41,word42,word43,word44,word45,word26,word32,word32,word14,word32,word11,word32,0,word32,(((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 3)),(((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 3)),(((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 4)),(((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 4)),(((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 5)),word95,(((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 6)),(((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 6)),(((projectedInput 4 0) ||| (projectedInput 4 1)) &&& (projectedInput 4 7)),(((projectedInput 4 0) ||| (projectedInput 4 1)) ||| (projectedInput 4 7))]
-def FilteredOr0Wires : List W := [⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word32,word58,0,word58,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+def FilteredOr0Ban : List Nat := [word13,word11,word14,word18,word15,word12,word16]
+def FilteredOr0Allowed : List Nat := [word28,word81,word82,word83,word84,word20,word44,word45,word46,word47,word21,word49,word50,word51,word52,word53,word54,word55,word56,word57,word17,word28,word28,word13,word28,word11,word28,0,word28,word110,word111,word112,word113,word114,word60,word115,word116,word117,word118]
+def FilteredOr0Wires : List W := [⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word28,word61,0,word61,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
 abbrev FilteredOr0Init := avl (PZ (Seed.binary true 0 1).table) (mz 4) (Seed.binary true 0 1).sources
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -8158,10 +7990,10 @@ lemma fixedFilteredOr0B9 : FilteredOr0Test (2^39) 0 := by
     · as_aux_lemma => decide +kernel
   exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr0Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^39)) (t := 1) (z := word10) (v := FilteredOr0Wires) childrenFilteredOr0B9 coverFilteredOr0B9 joined)
 
-def childrenFilteredOr0B12 := filteredCandidates word1 word2 word0 13 1 word10 word31 FilteredOr0Wires
+def childrenFilteredOr0B12 := filteredCandidates word1 word2 word0 13 1 word10 word32 FilteredOr0Wires
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverFilteredOr0B12 : ∀ f, firstProbe word1 word2 word0 13 word31 1 word10 FilteredOr0Wires (SignFront.skipDone f childrenFilteredOr0B12) = false := by intro f; rfl
+lemma coverFilteredOr0B12 : ∀ f, firstProbe word1 word2 word0 13 word32 1 word10 FilteredOr0Wires (SignFront.skipDone f childrenFilteredOr0B12) = false := by intro f; rfl
 
 def initialFilteredOr0B12Child1 : SignFront.ProbeKey := childrenFilteredOr0B12[1]!
 def deeperFilteredOr0B12Child1 := innerFilteredKeys FilteredOr0Ban FilteredOr0Allowed word1 word2 word0 initialFilteredOr0B12Child1
@@ -8183,7 +8015,7 @@ lemma fixedFilteredOr0B12Child1 : ((childrenFilteredOr0B12.drop 1).take 1).all (
 open BinarySearch
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma fixedFilteredOr0B12 : FilteredOr0Test word31 0 := by
+lemma fixedFilteredOr0B12 : FilteredOr0Test word32 0 := by
   have joined : childrenFilteredOr0B12.all (filteredLeaf FilteredOr0Ban FilteredOr0Allowed word1 word2 word0 13) = true := by
     refine SignFront.chunkJoin 1 childrenFilteredOr0B12 (filteredLeaf FilteredOr0Ban FilteredOr0Allowed word1 word2 word0 13) 3 (by decide +kernel) ?_
     intro i hi
@@ -8192,7 +8024,7 @@ lemma fixedFilteredOr0B12 : FilteredOr0Test word31 0 := by
     · as_aux_lemma => decide +kernel
     · exact fixedFilteredOr0B12Child1
     · as_aux_lemma => decide +kernel
-  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr0Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := word31) (t := 1) (z := word10) (v := FilteredOr0Wires) childrenFilteredOr0B12 coverFilteredOr0B12 joined)
+  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr0Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := word32) (t := 1) (z := word10) (v := FilteredOr0Wires) childrenFilteredOr0B12 coverFilteredOr0B12 joined)
 
 def childrenFilteredOr0B15 := filteredCandidates word1 word2 word0 13 1 word10 0x400000000000000000 FilteredOr0Wires
 set_option maxRecDepth 100000 in
@@ -8229,7 +8061,7 @@ lemma fixedFilteredOr0B15 : FilteredOr0Test 0x400000000000000000 0 := by
     · as_aux_lemma => decide +kernel
   exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr0Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := 0x400000000000000000) (t := 1) (z := word10) (v := FilteredOr0Wires) childrenFilteredOr0B15 coverFilteredOr0B15 joined)
 
-def FilteredOr0Bands : List (Nat × Nat) := [(word96,1),(16,0),(64,0),(131072,0),((2^21),0),((2^22),0),((2^24),0),((2^32),0),((2^37),0),((2^39),0),(word13,0),(word36,0),(word31,0),(word19,0),((2^65),0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
+def FilteredOr0Bands : List (Nat × Nat) := [(word87,1),(16,0),(64,0),(131072,0),((2^21),0),((2^22),0),((2^24),0),((2^32),0),((2^37),0),((2^39),0),(word19,0),(word33,0),(word32,0),(word30,0),((2^65),0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma allFilteredOr0 : ∀ p ∈ FilteredOr0Bands, FilteredOr0Test p.1 p.2 := by
@@ -8273,13 +8105,13 @@ lemma certFilteredOr0 : ¬ Steps mask target 13 1 (insert (op true (input 0) (in
     exact FilteredOr0Bridge p.1 p.2 (allFilteredOr0 p hp)
 
 open BinarySearch BinarySearch.Seeded
-def FilteredOr1Allowed : List Nat := [word30,word54,word55,word56,word57,word28,word37,word38,word39,word40,word41,word42,word43,word44,word45,word26,word30,word30,(((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 0)),word95,word11,word30,0,word30,(((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 3)),(((projectedInput 4 1) ||| (projectedInput 4 3)) ||| (projectedInput 4 5)),(((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 4)),(((projectedInput 4 1) ||| (projectedInput 4 4)) ||| (projectedInput 4 5)),word16,word30,(((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 6)),(((projectedInput 4 1) ||| (projectedInput 4 5)) ||| (projectedInput 4 6)),(((projectedInput 4 1) ||| (projectedInput 4 5)) &&& (projectedInput 4 7)),(((projectedInput 4 1) ||| (projectedInput 4 5)) ||| (projectedInput 4 7))]
-def FilteredOr1Wires : List W := [⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word30,word59,0,word59,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+def FilteredOr1Allowed : List Nat := [word20,word44,word45,word46,word47,word21,word49,word50,word51,word52,word53,word54,word55,word56,word57,word17,word20,word20,word119,word60,word11,word20,0,word20,word120,word121,word122,word123,word15,word20,word124,word125,word126,word127]
+def FilteredOr1Wires : List W := [⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word20,word62,0,word62,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
 abbrev FilteredOr1Init := avl (PZ (Seed.binary true 1 4).table) (mz 4) (Seed.binary true 1 4).sources
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma FilteredOr1Only : orderedInitials (Seed.binary true 1 4).sources ((Seed.binary true 1 4).word &&& mz 4) (Seed.binary true 1 4).table 4 13 1 = [FilteredOr1Init] := rfl
-def FilteredOr1Test (h ph : Nat) : Prop := ((word27 &&& word0) == word0 && filteredTop FilteredOr0Ban FilteredOr1Allowed word1 word2 word0 13 h ph 13 1 word27 FilteredOr1Wires) = false
+def FilteredOr1Test (h ph : Nat) : Prop := ((word29 &&& word0) == word0 && filteredTop FilteredOr0Ban FilteredOr1Allowed word1 word2 word0 13 h ph 13 1 word29 FilteredOr1Wires) = false
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma FilteredOr1Bridge (h ph : Nat) (p : FilteredOr1Test h ph) : ∀ v ∈ orderedInitials (Seed.binary true 1 4).sources ((Seed.binary true 1 4).word &&& mz 4) (Seed.binary true 1 4).table 4 13 1, filteredBucket originalInputs (seedPairs (Seed.binary true 1 4) 1) (Seed.binary true 1 4).sources ((Seed.binary true 1 4).word &&& mz 4) (Seed.binary true 1 4).table 4 13 1 h ph v = false := by
@@ -8287,12 +8119,12 @@ lemma FilteredOr1Bridge (h ph : Nat) (p : FilteredOr1Test h ph) : ∀ v ∈ orde
   intro v hv
   obtain rfl := List.mem_singleton.mp hv
   rw [show originalInputs = FilteredOr0Ban from rfl]
-  exact frozenFilteredBucket (aa := FilteredOr1Allowed) (ws := FilteredOr1Wires) (l := word1) (m := word2) (g := word0) (z := word27) rfl rfl rfl rfl rfl rfl p
+  exact frozenFilteredBucket (aa := FilteredOr1Allowed) (ws := FilteredOr1Wires) (l := word1) (m := word2) (g := word0) (z := word29) rfl rfl rfl rfl rfl rfl p
 
-def childrenFilteredOr1B4 := filteredCandidates word1 word2 word0 13 1 word27 (2^21) FilteredOr1Wires
+def childrenFilteredOr1B4 := filteredCandidates word1 word2 word0 13 1 word29 (2^21) FilteredOr1Wires
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverFilteredOr1B4 : ∀ f, firstProbe word1 word2 word0 13 (2^21) 1 word27 FilteredOr1Wires (SignFront.skipDone f childrenFilteredOr1B4) = false := by intro f; rfl
+lemma coverFilteredOr1B4 : ∀ f, firstProbe word1 word2 word0 13 (2^21) 1 word29 FilteredOr1Wires (SignFront.skipDone f childrenFilteredOr1B4) = false := by intro f; rfl
 
 open BinarySearch
 set_option maxRecDepth 100000 in
@@ -8305,12 +8137,12 @@ lemma fixedFilteredOr1B4 : FilteredOr1Test (2^21) 0 := by
     interval_cases i
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
-  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr1Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^21)) (t := 1) (z := word27) (v := FilteredOr1Wires) childrenFilteredOr1B4 coverFilteredOr1B4 joined)
+  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr1Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^21)) (t := 1) (z := word29) (v := FilteredOr1Wires) childrenFilteredOr1B4 coverFilteredOr1B4 joined)
 
-def childrenFilteredOr1B9 := filteredCandidates word1 word2 word0 13 1 word27 (2^39) FilteredOr1Wires
+def childrenFilteredOr1B9 := filteredCandidates word1 word2 word0 13 1 word29 (2^39) FilteredOr1Wires
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverFilteredOr1B9 : ∀ f, firstProbe word1 word2 word0 13 (2^39) 1 word27 FilteredOr1Wires (SignFront.skipDone f childrenFilteredOr1B9) = false := by intro f; rfl
+lemma coverFilteredOr1B9 : ∀ f, firstProbe word1 word2 word0 13 (2^39) 1 word29 FilteredOr1Wires (SignFront.skipDone f childrenFilteredOr1B9) = false := by intro f; rfl
 
 open BinarySearch
 set_option maxRecDepth 100000 in
@@ -8324,12 +8156,12 @@ lemma fixedFilteredOr1B9 : FilteredOr1Test (2^39) 0 := by
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
-  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr1Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^39)) (t := 1) (z := word27) (v := FilteredOr1Wires) childrenFilteredOr1B9 coverFilteredOr1B9 joined)
+  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr1Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^39)) (t := 1) (z := word29) (v := FilteredOr1Wires) childrenFilteredOr1B9 coverFilteredOr1B9 joined)
 
-def childrenFilteredOr1B12 := filteredCandidates word1 word2 word0 13 1 word27 word36 FilteredOr1Wires
+def childrenFilteredOr1B12 := filteredCandidates word1 word2 word0 13 1 word29 word33 FilteredOr1Wires
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverFilteredOr1B12 : ∀ f, firstProbe word1 word2 word0 13 word36 1 word27 FilteredOr1Wires (SignFront.skipDone f childrenFilteredOr1B12) = false := by intro f; rfl
+lemma coverFilteredOr1B12 : ∀ f, firstProbe word1 word2 word0 13 word33 1 word29 FilteredOr1Wires (SignFront.skipDone f childrenFilteredOr1B12) = false := by intro f; rfl
 
 def initialFilteredOr1B12Child1 : SignFront.ProbeKey := childrenFilteredOr1B12[1]!
 def deeperFilteredOr1B12Child1 := innerFilteredKeys FilteredOr0Ban FilteredOr1Allowed word1 word2 word0 initialFilteredOr1B12Child1
@@ -8351,7 +8183,7 @@ lemma fixedFilteredOr1B12Child1 : ((childrenFilteredOr1B12.drop 1).take 1).all (
 open BinarySearch
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma fixedFilteredOr1B12 : FilteredOr1Test word36 0 := by
+lemma fixedFilteredOr1B12 : FilteredOr1Test word33 0 := by
   have joined : childrenFilteredOr1B12.all (filteredLeaf FilteredOr0Ban FilteredOr1Allowed word1 word2 word0 13) = true := by
     refine SignFront.chunkJoin 1 childrenFilteredOr1B12 (filteredLeaf FilteredOr0Ban FilteredOr1Allowed word1 word2 word0 13) 3 (by decide +kernel) ?_
     intro i hi
@@ -8360,9 +8192,9 @@ lemma fixedFilteredOr1B12 : FilteredOr1Test word36 0 := by
     · as_aux_lemma => decide +kernel
     · exact fixedFilteredOr1B12Child1
     · as_aux_lemma => decide +kernel
-  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr1Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := word36) (t := 1) (z := word27) (v := FilteredOr1Wires) childrenFilteredOr1B12 coverFilteredOr1B12 joined)
+  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr1Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := word33) (t := 1) (z := word29) (v := FilteredOr1Wires) childrenFilteredOr1B12 coverFilteredOr1B12 joined)
 
-def FilteredOr1Bands : List (Nat × Nat) := [(word97,1),(16,0),(64,0),(32768,0),((2^21),0),((2^22),0),((2^24),0),((2^30),0),((2^37),0),((2^39),0),(word13,0),((2^46),0),(word36,0),(word19,0),(word52,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
+def FilteredOr1Bands : List (Nat × Nat) := [(word88,1),(16,0),(64,0),(32768,0),((2^21),0),((2^22),0),((2^24),0),((2^30),0),((2^37),0),((2^39),0),(word19,0),((2^46),0),(word33,0),(word30,0),(word41,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^92),0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma allFilteredOr1 : ∀ p ∈ FilteredOr1Bands, FilteredOr1Test p.1 p.2 := by
@@ -8531,197 +8363,197 @@ open BinarySearch.Seeded
 def boosted (s : Seed) (zs : List Nat) :=
   s.table.map fun e => (e.1, if e.1 ∈ zs then e.2+1 else e.2)
 
-private def wsProjectionOr2Z5T0 : List W := [⟨(projectedInput 5 7),word20,0,word20,3⟩,⟨word65,(2^65),0,(2^65),3⟩,⟨(projectedInput 5 6),word21,0,word21,3⟩,⟨(projectedInput 5 5),word22,0,word22,3⟩,⟨(projectedInput 5 4),word23,0,word23,3⟩,⟨(projectedInput 5 3),word24,0,word24,3⟩,⟨(projectedInput 5 1),word25,0,word25,3⟩]
+private def wsProjectionOr2Z5T0 : List W := [⟨(projectedInput 5 7),word22,0,word22,3⟩,⟨word67,(2^65),0,(2^65),3⟩,⟨(projectedInput 5 6),word23,0,word23,3⟩,⟨(projectedInput 5 5),word24,0,word24,3⟩,⟨(projectedInput 5 4),word25,0,word25,3⟩,⟨(projectedInput 5 3),word26,0,word26,3⟩,⟨(projectedInput 5 1),word27,0,word27,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z5T0 : projectedTest projectionSeed 5 9 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z5T0 word35 word98 word65 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z5T0 word35 word138 word67 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z5T1 : projectedTest projectionSeed 5 9 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z5T0 word35 word98 word65 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z5T0 word35 word138 word67 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z5 : Floor projectionSeed 5 10 1 :=
   recoverFloor 5 9 (by decide +kernel) (wheelBounds_ok (5,10) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z5T0 calcProjectionOr2Z5T1
 
-private def wsProjectionOr2Z6T0 : List W := [⟨(projectedInput 6 7),word20,0,word20,3⟩,⟨word66,(2^65),0,(2^65),3⟩,⟨(projectedInput 6 6),word21,0,word21,3⟩,⟨(projectedInput 6 5),word22,0,word22,3⟩,⟨(projectedInput 6 4),word23,0,word23,3⟩,⟨(projectedInput 6 0),word25,0,word25,3⟩,⟨(projectedInput 6 3),word24,0,word24,3⟩]
+private def wsProjectionOr2Z6T0 : List W := [⟨(projectedInput 6 7),word22,0,word22,3⟩,⟨word68,(2^65),0,(2^65),3⟩,⟨(projectedInput 6 6),word23,0,word23,3⟩,⟨(projectedInput 6 5),word24,0,word24,3⟩,⟨(projectedInput 6 4),word25,0,word25,3⟩,⟨(projectedInput 6 0),word27,0,word27,3⟩,⟨(projectedInput 6 3),word26,0,word26,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z6T0 : projectedTest projectionSeed 6 9 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z6T0 word35 word99 word66 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z6T0 word35 word139 word68 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z6T1 : projectedTest projectionSeed 6 9 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z6T0 word35 word99 word66 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z6T0 word35 word139 word68 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z6 : Floor projectionSeed 6 10 1 :=
   recoverFloor 6 9 (by decide +kernel) (wheelBounds_ok (6,10) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z6T0 calcProjectionOr2Z6T1
 
-private def wsProjectionOr2Z20T0 : List W := [⟨(projectedInput 20 7),word20,0,word20,3⟩,⟨word67,0x400000000000000000,0,0x400000000000000000,3⟩,⟨(projectedInput 20 6),word21,0,word21,3⟩,⟨(projectedInput 20 5),word22,0,word22,3⟩,⟨(projectedInput 20 0),word25,0,word25,3⟩,⟨(projectedInput 20 3),word23,0,word23,3⟩,⟨(projectedInput 20 1),word24,0,word24,3⟩]
+private def wsProjectionOr2Z20T0 : List W := [⟨(projectedInput 20 7),word22,0,word22,3⟩,⟨word69,0x400000000000000000,0,0x400000000000000000,3⟩,⟨(projectedInput 20 6),word23,0,word23,3⟩,⟨(projectedInput 20 5),word24,0,word24,3⟩,⟨(projectedInput 20 0),word27,0,word27,3⟩,⟨(projectedInput 20 3),word25,0,word25,3⟩,⟨(projectedInput 20 1),word26,0,word26,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z20T0 : projectedTest projectionSeed 20 9 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z20T0 word35 word100 word67 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z20T0 word35 word140 word69 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z20T1 : projectedTest projectionSeed 20 9 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z20T0 word35 word100 word67 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z20T0 word35 word140 word69 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z20 : Floor projectionSeed 20 10 1 :=
   recoverFloor 20 9 (by decide +kernel) (wheelBounds_ok (20,10) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z20T0 calcProjectionOr2Z20T1
 
-private def wsProjectionOr2Z36T0 : List W := [⟨(projectedInput 36 7),word20,0,word20,3⟩,⟨word68,0x400000000000000000,0,0x400000000000000000,3⟩,⟨(projectedInput 36 6),word21,0,word21,3⟩,⟨(projectedInput 36 4),word22,0,word22,3⟩,⟨(projectedInput 36 3),word23,0,word23,3⟩,⟨(projectedInput 36 1),word24,0,word24,3⟩,⟨(projectedInput 36 0),word25,0,word25,3⟩]
+private def wsProjectionOr2Z36T0 : List W := [⟨(projectedInput 36 7),word22,0,word22,3⟩,⟨word70,0x400000000000000000,0,0x400000000000000000,3⟩,⟨(projectedInput 36 6),word23,0,word23,3⟩,⟨(projectedInput 36 4),word24,0,word24,3⟩,⟨(projectedInput 36 3),word25,0,word25,3⟩,⟨(projectedInput 36 1),word26,0,word26,3⟩,⟨(projectedInput 36 0),word27,0,word27,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z36T0 : projectedTest projectionSeed 36 9 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z36T0 word35 word101 word68 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z36T0 word35 word141 word70 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z36T1 : projectedTest projectionSeed 36 9 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z36T0 word35 word101 word68 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z36T0 word35 word141 word70 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z36 : Floor projectionSeed 36 10 1 :=
   recoverFloor 36 9 (by decide +kernel) (wheelBounds_ok (36,10) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z36T0 calcProjectionOr2Z36T1
 
-private def wsProjectionOr2Z21T0 : List W := [⟨(projectedInput 21 7),(2^20),0,(2^20),3⟩,⟨word69,0,0,0,3⟩,⟨(projectedInput 21 6),32768,0,32768,3⟩,⟨(projectedInput 21 5),1024,0,1024,3⟩,⟨(projectedInput 21 3),32,0,32,3⟩,⟨(projectedInput 21 1),1,0,1,3⟩]
+private def wsProjectionOr2Z21T0 : List W := [⟨(projectedInput 21 7),(2^20),0,(2^20),3⟩,⟨word71,0,0,0,3⟩,⟨(projectedInput 21 6),32768,0,32768,3⟩,⟨(projectedInput 21 5),1024,0,1024,3⟩,⟨(projectedInput 21 3),32,0,32,3⟩,⟨(projectedInput 21 1),1,0,1,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z21T0 : projectedTest projectionSeed 21 7 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z21T0 17318416 20532753 word69 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z21T0 17318416 20532753 word71 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z21T1 : projectedTest projectionSeed 21 7 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z21T0 17318416 20532753 word69 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z21T0 17318416 20532753 word71 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z21 : Floor projectionSeed 21 8 1 :=
   recoverFloor 21 7 (by decide +kernel) (wheelBounds_ok (21,8) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z21T0 calcProjectionOr2Z21T1
 
-private def wsProjectionOr2Z37T0 : List W := [⟨(projectedInput 37 7),(2^20),0,(2^20),3⟩,⟨word70,0,0,0,3⟩,⟨(projectedInput 37 6),32768,0,32768,3⟩,⟨(projectedInput 37 4),1024,0,1024,3⟩,⟨(projectedInput 37 3),32,0,32,3⟩,⟨(projectedInput 37 1),1,0,1,3⟩]
+private def wsProjectionOr2Z37T0 : List W := [⟨(projectedInput 37 7),(2^20),0,(2^20),3⟩,⟨word72,0,0,0,3⟩,⟨(projectedInput 37 6),32768,0,32768,3⟩,⟨(projectedInput 37 4),1024,0,1024,3⟩,⟨(projectedInput 37 3),32,0,32,3⟩,⟨(projectedInput 37 1),1,0,1,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z37T0 : projectedTest projectionSeed 37 7 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z37T0 17318416 20532755 word70 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z37T0 17318416 20532755 word72 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z37T1 : projectedTest projectionSeed 37 7 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z37T0 17318416 20532755 word70 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z37T0 17318416 20532755 word72 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z37 : Floor projectionSeed 37 8 1 :=
   recoverFloor 37 7 (by decide +kernel) (wheelBounds_ok (37,8) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z37T0 calcProjectionOr2Z37T1
 
-private def wsProjectionOr2Z38T0 : List W := [⟨(projectedInput 38 7),(2^20),0,(2^20),3⟩,⟨word71,0,0,0,3⟩,⟨(projectedInput 38 6),32768,0,32768,3⟩,⟨(projectedInput 38 4),1024,0,1024,3⟩,⟨(projectedInput 38 3),32,0,32,3⟩,⟨(projectedInput 38 0),1,0,1,3⟩]
+private def wsProjectionOr2Z38T0 : List W := [⟨(projectedInput 38 7),(2^20),0,(2^20),3⟩,⟨word73,0,0,0,3⟩,⟨(projectedInput 38 6),32768,0,32768,3⟩,⟨(projectedInput 38 4),1024,0,1024,3⟩,⟨(projectedInput 38 3),32,0,32,3⟩,⟨(projectedInput 38 0),1,0,1,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z38T0 : projectedTest projectionSeed 38 7 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z38T0 17318416 20530707 word71 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z38T0 17318416 20530707 word73 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z38T1 : projectedTest projectionSeed 38 7 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z38T0 17318416 20530707 word71 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z38T0 17318416 20530707 word73 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z38 : Floor projectionSeed 38 8 1 :=
   recoverFloor 38 7 (by decide +kernel) (wheelBounds_ok (38,8) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z38T0 calcProjectionOr2Z38T1
 
-private def wsProjectionOr2Z133T0 : List W := [⟨word72,0,0,0,3⟩,⟨(projectedInput 133 6),(2^20),0,(2^20),3⟩,⟨(projectedInput 133 5),32768,0,32768,3⟩,⟨(projectedInput 133 4),1024,0,1024,3⟩,⟨(projectedInput 133 3),32,0,32,3⟩,⟨(projectedInput 133 1),1,0,1,3⟩]
+private def wsProjectionOr2Z133T0 : List W := [⟨word74,0,0,0,3⟩,⟨(projectedInput 133 6),(2^20),0,(2^20),3⟩,⟨(projectedInput 133 5),32768,0,32768,3⟩,⟨(projectedInput 133 4),1024,0,1024,3⟩,⟨(projectedInput 133 3),32,0,32,3⟩,⟨(projectedInput 133 1),1,0,1,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z133T0 : projectedTest projectionSeed 133 6 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z133T0 17318416 19483186 word72 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z133T0 17318416 19483186 word74 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z133T1 : projectedTest projectionSeed 133 6 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z133T0 17318416 19483186 word72 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z133T0 17318416 19483186 word74 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z133 : Floor projectionSeed 133 7 1 :=
   recoverFloor 133 6 (by decide +kernel) (wheelBounds_ok (133,7) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z133T0 calcProjectionOr2Z133T1
 
-private def wsProjectionOr2Z164T0 : List W := [⟨word73,0,0,0,3⟩,⟨(projectedInput 164 6),(2^20),0,(2^20),3⟩,⟨(projectedInput 164 4),32768,0,32768,3⟩,⟨(projectedInput 164 3),1024,0,1024,3⟩,⟨(projectedInput 164 1),32,0,32,3⟩,⟨(projectedInput 164 0),1,0,1,3⟩]
+private def wsProjectionOr2Z164T0 : List W := [⟨word75,0,0,0,3⟩,⟨(projectedInput 164 6),(2^20),0,(2^20),3⟩,⟨(projectedInput 164 4),32768,0,32768,3⟩,⟨(projectedInput 164 3),1024,0,1024,3⟩,⟨(projectedInput 164 1),32,0,32,3⟩,⟨(projectedInput 164 0),1,0,1,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z164T0 : projectedTest projectionSeed 164 6 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z164T0 17318416 19482194 word73 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z164T0 17318416 19482194 word75 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z164T1 : projectedTest projectionSeed 164 6 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z164T0 17318416 19482194 word73 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z164T0 17318416 19482194 word75 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z164 : Floor projectionSeed 164 7 1 :=
   recoverFloor 164 6 (by decide +kernel) (wheelBounds_ok (164,7) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z164T0 calcProjectionOr2Z164T1
 
-private def wsProjectionOr2Z39T0 : List W := [⟨(projectedInput 39 7),0,0,0,3⟩,⟨word74,0,0,0,3⟩,⟨(projectedInput 39 6),0,0,0,3⟩,⟨(projectedInput 39 4),0,0,0,3⟩,⟨(projectedInput 39 3),0,0,0,3⟩]
+private def wsProjectionOr2Z39T0 : List W := [⟨(projectedInput 39 7),0,0,0,3⟩,⟨word76,0,0,0,3⟩,⟨(projectedInput 39 6),0,0,0,3⟩,⟨(projectedInput 39 4),0,0,0,3⟩,⟨(projectedInput 39 3),0,0,0,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z39T0 : projectedTest projectionSeed 39 4 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z39T0 0 0 word74 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z39T0 0 0 word76 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z39T1 : projectedTest projectionSeed 39 4 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z39T0 0 0 word74 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z39T0 0 0 word76 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z39 : Floor projectionSeed 39 5 1 :=
   recoverFloor 39 4 (by decide +kernel) (wheelBounds_ok (39,5) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z39T0 calcProjectionOr2Z39T1
 
-private def wsProjectionOr2Z53T0 : List W := [⟨(projectedInput 53 7),0,0,0,3⟩,⟨word75,0,0,0,3⟩,⟨(projectedInput 53 6),0,0,0,3⟩,⟨(projectedInput 53 3),0,0,0,3⟩,⟨(projectedInput 53 1),0,0,0,3⟩]
+private def wsProjectionOr2Z53T0 : List W := [⟨(projectedInput 53 7),0,0,0,3⟩,⟨word77,0,0,0,3⟩,⟨(projectedInput 53 6),0,0,0,3⟩,⟨(projectedInput 53 3),0,0,0,3⟩,⟨(projectedInput 53 1),0,0,0,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z53T0 : projectedTest projectionSeed 53 4 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z53T0 0 0 word75 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z53T0 0 0 word77 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z53T1 : projectedTest projectionSeed 53 4 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z53T0 0 0 word75 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z53T0 0 0 word77 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z53 : Floor projectionSeed 53 5 1 :=
   recoverFloor 53 4 (by decide +kernel) (wheelBounds_ok (53,5) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z53T0 calcProjectionOr2Z53T1
 
-private def wsProjectionOr2Z149T0 : List W := [⟨word76,0,0,0,3⟩,⟨(projectedInput 149 6),0,0,0,3⟩,⟨(projectedInput 149 5),0,0,0,3⟩,⟨(projectedInput 149 3),0,0,0,3⟩,⟨(projectedInput 149 1),0,0,0,3⟩]
+private def wsProjectionOr2Z149T0 : List W := [⟨word78,0,0,0,3⟩,⟨(projectedInput 149 6),0,0,0,3⟩,⟨(projectedInput 149 5),0,0,0,3⟩,⟨(projectedInput 149 3),0,0,0,3⟩,⟨(projectedInput 149 1),0,0,0,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z149T0 : projectedTest projectionSeed 149 4 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z149T0 0 0 word76 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z149T0 0 0 word78 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z149T1 : projectedTest projectionSeed 149 4 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z149T0 0 0 word76 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z149T0 0 0 word78 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z149 : Floor projectionSeed 149 5 1 :=
   recoverFloor 149 4 (by decide +kernel) (wheelBounds_ok (149,5) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z149T0 calcProjectionOr2Z149T1
 
-private def wsProjectionOr2Z165T0 : List W := [⟨word77,0,0,0,3⟩,⟨(projectedInput 165 6),0,0,0,3⟩,⟨(projectedInput 165 4),0,0,0,3⟩,⟨(projectedInput 165 3),0,0,0,3⟩,⟨(projectedInput 165 1),0,0,0,3⟩]
+private def wsProjectionOr2Z165T0 : List W := [⟨word79,0,0,0,3⟩,⟨(projectedInput 165 6),0,0,0,3⟩,⟨(projectedInput 165 4),0,0,0,3⟩,⟨(projectedInput 165 3),0,0,0,3⟩,⟨(projectedInput 165 1),0,0,0,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z165T0 : projectedTest projectionSeed 165 4 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z165T0 0 0 word77 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z165T0 0 0 word79 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z165T1 : projectedTest projectionSeed 165 4 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z165T0 0 0 word77 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z165T0 0 0 word79 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z165 : Floor projectionSeed 165 5 1 :=
   recoverFloor 165 4 (by decide +kernel) (wheelBounds_ok (165,5) (by decide +kernel)) (by decide) (by decide +kernel) calcProjectionOr2Z165T0 calcProjectionOr2Z165T1
 
-private def wsProjectionOr2Z166T0 : List W := [⟨word78,0,0,0,3⟩,⟨(projectedInput 166 6),0,0,0,3⟩,⟨(projectedInput 166 4),0,0,0,3⟩,⟨(projectedInput 166 3),0,0,0,3⟩,⟨(projectedInput 166 0),0,0,0,3⟩]
+private def wsProjectionOr2Z166T0 : List W := [⟨word80,0,0,0,3⟩,⟨(projectedInput 166 6),0,0,0,3⟩,⟨(projectedInput 166 4),0,0,0,3⟩,⟨(projectedInput 166 3),0,0,0,3⟩,⟨(projectedInput 166 0),0,0,0,3⟩]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z166T0 : projectedTest projectionSeed 166 4 0 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z166T0 0 0 word78 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z166T0 0 0 word80 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 private lemma calcProjectionOr2Z166T1 : projectedTest projectionSeed 166 4 1 = false := by
-  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z166T0 0 0 word78 rfl rfl rfl rfl (by decide +kernel)
+  exact checkFrozenProjection _ _ _ _ wsProjectionOr2Z166T0 0 0 word80 rfl rfl rfl rfl (by decide +kernel)
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma boundProjectionOr2Z166 : Floor projectionSeed 166 5 1 :=
@@ -8753,13 +8585,13 @@ lemma betterStrongOr2 : ∀ e ∈ projectionSeed.table, e.1 ∈ cutsStrongOr2 �
   · exact boundProjectionOr2Z166
 
 open BinarySearch BinarySearch.Seeded
-def FilteredOr2Allowed : List Nat := [word28,word37,word38,word39,word40,word41,word42,word43,word44,word45,word26,word28,word28,(((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 0)),(((projectedInput 4 0) ||| (projectedInput 4 3)) ||| (projectedInput 4 6)),(((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 1)),(((projectedInput 4 1) ||| (projectedInput 4 3)) ||| (projectedInput 4 6)),0,word28,word15,word28,(((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 4)),(((projectedInput 4 3) ||| (projectedInput 4 4)) ||| (projectedInput 4 6)),(((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 5)),(((projectedInput 4 3) ||| (projectedInput 4 5)) ||| (projectedInput 4 6)),word12,word28,(((projectedInput 4 3) ||| (projectedInput 4 6)) &&& (projectedInput 4 7)),word102]
-def FilteredOr2Wires : List W := [⟨word17,word5,0,word5,3⟩,⟨word28,word60,0,word60,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+def FilteredOr2Allowed : List Nat := [word21,word49,word50,word51,word52,word53,word54,word55,word56,word57,word17,word21,word21,word101,word102,word103,word104,0,word21,word14,word21,word105,word106,word107,word108,word12,word21,word109,word58]
+def FilteredOr2Wires : List W := [⟨word16,word5,0,word5,3⟩,⟨word21,word59,0,word59,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
 abbrev FilteredOr2Init := avl (PZ (boosted projectionSeed cutsStrongOr2)) (mz 4) projectionSeed.sources
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma FilteredOr2Only : orderedInitials projectionSeed.sources (projectionSeed.word &&& mz 4) (boosted projectionSeed cutsStrongOr2) 4 13 1 = [FilteredOr2Init] := rfl
-def FilteredOr2Test (h ph : Nat) : Prop := ((word29 &&& word0) == word0 && filteredTop FilteredOr0Ban FilteredOr2Allowed word1 word2 word0 13 h ph 13 1 word29 FilteredOr2Wires) = false
+def FilteredOr2Test (h ph : Nat) : Prop := ((word31 &&& word0) == word0 && filteredTop FilteredOr0Ban FilteredOr2Allowed word1 word2 word0 13 h ph 13 1 word31 FilteredOr2Wires) = false
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma FilteredOr2Bridge (h ph : Nat) (p : FilteredOr2Test h ph) : ∀ v ∈ orderedInitials projectionSeed.sources (projectionSeed.word &&& mz 4) (boosted projectionSeed cutsStrongOr2) 4 13 1, filteredBucket originalInputs (seedPairs projectionSeed 2) projectionSeed.sources (projectionSeed.word &&& mz 4) (boosted projectionSeed cutsStrongOr2) 4 13 1 h ph v = false := by
@@ -8767,12 +8599,12 @@ lemma FilteredOr2Bridge (h ph : Nat) (p : FilteredOr2Test h ph) : ∀ v ∈ orde
   intro v hv
   obtain rfl := List.mem_singleton.mp hv
   rw [show originalInputs = FilteredOr0Ban from rfl]
-  exact frozenFilteredBucket (aa := FilteredOr2Allowed) (ws := FilteredOr2Wires) (l := word1) (m := word2) (g := word0) (z := word29) rfl rfl rfl rfl rfl rfl p
+  exact frozenFilteredBucket (aa := FilteredOr2Allowed) (ws := FilteredOr2Wires) (l := word1) (m := word2) (g := word0) (z := word31) rfl rfl rfl rfl rfl rfl p
 
-def childrenFilteredOr2B8 := filteredCandidates word1 word2 word0 13 1 word29 (2^37) FilteredOr2Wires
+def childrenFilteredOr2B8 := filteredCandidates word1 word2 word0 13 1 word31 (2^37) FilteredOr2Wires
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverFilteredOr2B8 : ∀ f, firstProbe word1 word2 word0 13 (2^37) 1 word29 FilteredOr2Wires (SignFront.skipDone f childrenFilteredOr2B8) = false := by intro f; rfl
+lemma coverFilteredOr2B8 : ∀ f, firstProbe word1 word2 word0 13 (2^37) 1 word31 FilteredOr2Wires (SignFront.skipDone f childrenFilteredOr2B8) = false := by intro f; rfl
 
 open BinarySearch
 set_option maxRecDepth 100000 in
@@ -8788,12 +8620,12 @@ lemma fixedFilteredOr2B8 : FilteredOr2Test (2^37) 0 := by
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
-  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr2Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^37)) (t := 1) (z := word29) (v := FilteredOr2Wires) childrenFilteredOr2B8 coverFilteredOr2B8 joined)
+  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr2Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^37)) (t := 1) (z := word31) (v := FilteredOr2Wires) childrenFilteredOr2B8 coverFilteredOr2B8 joined)
 
-def childrenFilteredOr2B9 := filteredCandidates word1 word2 word0 13 1 word29 (2^39) FilteredOr2Wires
+def childrenFilteredOr2B9 := filteredCandidates word1 word2 word0 13 1 word31 (2^39) FilteredOr2Wires
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverFilteredOr2B9 : ∀ f, firstProbe word1 word2 word0 13 (2^39) 1 word29 FilteredOr2Wires (SignFront.skipDone f childrenFilteredOr2B9) = false := by intro f; rfl
+lemma coverFilteredOr2B9 : ∀ f, firstProbe word1 word2 word0 13 (2^39) 1 word31 FilteredOr2Wires (SignFront.skipDone f childrenFilteredOr2B9) = false := by intro f; rfl
 
 open BinarySearch
 set_option maxRecDepth 100000 in
@@ -8806,12 +8638,12 @@ lemma fixedFilteredOr2B9 : FilteredOr2Test (2^39) 0 := by
     interval_cases i
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
-  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr2Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^39)) (t := 1) (z := word29) (v := FilteredOr2Wires) childrenFilteredOr2B9 coverFilteredOr2B9 joined)
+  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr2Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^39)) (t := 1) (z := word31) (v := FilteredOr2Wires) childrenFilteredOr2B9 coverFilteredOr2B9 joined)
 
-def childrenFilteredOr2B16 := filteredCandidates word1 word2 word0 13 1 word29 (2^86) FilteredOr2Wires
+def childrenFilteredOr2B16 := filteredCandidates word1 word2 word0 13 1 word31 (2^86) FilteredOr2Wires
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverFilteredOr2B16 : ∀ f, firstProbe word1 word2 word0 13 (2^86) 1 word29 FilteredOr2Wires (SignFront.skipDone f childrenFilteredOr2B16) = false := by intro f; rfl
+lemma coverFilteredOr2B16 : ∀ f, firstProbe word1 word2 word0 13 (2^86) 1 word31 FilteredOr2Wires (SignFront.skipDone f childrenFilteredOr2B16) = false := by intro f; rfl
 
 open BinarySearch
 set_option maxRecDepth 100000 in
@@ -8824,9 +8656,9 @@ lemma fixedFilteredOr2B16 : FilteredOr2Test (2^86) 0 := by
     interval_cases i
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
-  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr2Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^86)) (t := 1) (z := word29) (v := FilteredOr2Wires) childrenFilteredOr2B16 coverFilteredOr2B16 joined)
+  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr2Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := (2^86)) (t := 1) (z := word31) (v := FilteredOr2Wires) childrenFilteredOr2B16 coverFilteredOr2B16 joined)
 
-def FilteredOr2Bands : List (Nat × Nat) := [(word103,1),(16,0),(64,0),(524288,0),((2^21),0),((2^22),0),((2^24),0),((2^35),0),((2^37),0),((2^39),0),(word13,0),((2^52),0),(word19,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^90),0),((2^92),0)]
+def FilteredOr2Bands : List (Nat × Nat) := [(word86,1),(16,0),(64,0),(524288,0),((2^21),0),((2^22),0),((2^24),0),((2^35),0),((2^37),0),((2^39),0),(word19,0),((2^52),0),(word30,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^86),0),((2^88),0),((2^90),0),((2^92),0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma allFilteredOr2 : ∀ p ∈ FilteredOr2Bands, FilteredOr2Test p.1 p.2 := by
@@ -8878,13 +8710,13 @@ lemma certFilteredOr2 : ¬ Steps mask target 13 1 (insert (op true (input 2) (in
     exact FilteredOr2Bridge p.1 p.2 (allFilteredOr2 p hp)
 
 open BinarySearch BinarySearch.Seeded
-def FilteredOr3Allowed : List Nat := [word26,word26,word26,(((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 0)),(((projectedInput 4 0) ||| (projectedInput 4 6)) ||| (projectedInput 4 7)),(((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 1)),(((projectedInput 4 1) ||| (projectedInput 4 6)) ||| (projectedInput 4 7)),0,word26,(((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 3)),word102,(((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 4)),(((projectedInput 4 4) ||| (projectedInput 4 6)) ||| (projectedInput 4 7)),(((projectedInput 4 6) ||| (projectedInput 4 7)) &&& (projectedInput 4 5)),(((projectedInput 4 5) ||| (projectedInput 4 6)) ||| (projectedInput 4 7)),word12,word26,word17,word26]
-def FilteredOr3Wires : List W := [⟨word26,word61,0,word61,3⟩,⟨word17,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word16,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word14,word4,0,word4,3⟩,⟨word15,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
+def FilteredOr3Allowed : List Nat := [word17,word17,word17,word128,word129,word130,word131,0,word17,word132,word58,word133,word134,word135,word136,word12,word17,word16,word17]
+def FilteredOr3Wires : List W := [⟨word17,word63,0,word63,3⟩,⟨word16,word5,0,word5,3⟩,⟨word12,word3,0,word3,3⟩,⟨word15,word6,0,word6,3⟩,⟨word18,word7,0,word7,3⟩,⟨word13,word4,0,word4,3⟩,⟨word14,word8,0,word8,3⟩,⟨word11,word9,0,word9,3⟩]
 abbrev FilteredOr3Init := avl (PZ (Seed.binary true 5 6).table) (mz 4) (Seed.binary true 5 6).sources
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma FilteredOr3Only : orderedInitials (Seed.binary true 5 6).sources ((Seed.binary true 5 6).word &&& mz 4) (Seed.binary true 5 6).table 4 13 1 = [FilteredOr3Init] := rfl
-def FilteredOr3Test (h ph : Nat) : Prop := ((word33 &&& word0) == word0 && filteredTop FilteredOr0Ban FilteredOr3Allowed word1 word2 word0 13 h ph 13 1 word33 FilteredOr3Wires) = false
+def FilteredOr3Test (h ph : Nat) : Prop := ((word34 &&& word0) == word0 && filteredTop FilteredOr0Ban FilteredOr3Allowed word1 word2 word0 13 h ph 13 1 word34 FilteredOr3Wires) = false
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma FilteredOr3Bridge (h ph : Nat) (p : FilteredOr3Test h ph) : ∀ v ∈ orderedInitials (Seed.binary true 5 6).sources ((Seed.binary true 5 6).word &&& mz 4) (Seed.binary true 5 6).table 4 13 1, filteredBucket originalInputs (seedPairs (Seed.binary true 5 6) 3) (Seed.binary true 5 6).sources ((Seed.binary true 5 6).word &&& mz 4) (Seed.binary true 5 6).table 4 13 1 h ph v = false := by
@@ -8892,12 +8724,12 @@ lemma FilteredOr3Bridge (h ph : Nat) (p : FilteredOr3Test h ph) : ∀ v ∈ orde
   intro v hv
   obtain rfl := List.mem_singleton.mp hv
   rw [show originalInputs = FilteredOr0Ban from rfl]
-  exact frozenFilteredBucket (aa := FilteredOr3Allowed) (ws := FilteredOr3Wires) (l := word1) (m := word2) (g := word0) (z := word33) rfl rfl rfl rfl rfl rfl p
+  exact frozenFilteredBucket (aa := FilteredOr3Allowed) (ws := FilteredOr3Wires) (l := word1) (m := word2) (g := word0) (z := word34) rfl rfl rfl rfl rfl rfl p
 
-def childrenFilteredOr3Part14 := filteredCandidates word1 word2 word0 13 1 word33 0x200000000000000000 FilteredOr3Wires
+def childrenFilteredOr3Part14 := filteredCandidates word1 word2 word0 13 1 word34 0x200000000000000000 FilteredOr3Wires
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-lemma coverFilteredOr3Part14 : ∀ f, firstProbe word1 word2 word0 13 0x200000000000000000 1 word33 FilteredOr3Wires (SignFront.skipDone f childrenFilteredOr3Part14) = false := by intro f; rfl
+lemma coverFilteredOr3Part14 : ∀ f, firstProbe word1 word2 word0 13 0x200000000000000000 1 word34 FilteredOr3Wires (SignFront.skipDone f childrenFilteredOr3Part14) = false := by intro f; rfl
 
 open BinarySearch
 set_option maxRecDepth 100000 in
@@ -8916,9 +8748,9 @@ lemma fixedFilteredOr3Part14 : FilteredOr3Test 0x200000000000000000 0 := by
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
     · as_aux_lemma => decide +kernel
-  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr3Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := 0x200000000000000000) (t := 1) (z := word33) (v := FilteredOr3Wires) childrenFilteredOr3Part14 coverFilteredOr3Part14 joined)
+  exact filteredGuardFalse _ _ (finishFiltered (ban := FilteredOr0Ban) (allowed := FilteredOr3Allowed) (l := word1) (m := word2) (g := word0) (K := 13) (H := 0x200000000000000000) (t := 1) (z := word34) (v := FilteredOr3Wires) childrenFilteredOr3Part14 coverFilteredOr3Part14 joined)
 
-def FilteredOr3Bands : List (Nat × Nat) := [(word104,1),(16,0),(64,0),((2^21),0),((2^22),0),((2^24),0),((2^25),0),((2^36),0),((2^37),0),((2^39),0),(word13,0),((2^51),0),(word19,0),((2^67),0),(0x200000000000000000,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^84),0),((2^86),0),((2^88),0),((2^92),0)]
+def FilteredOr3Bands : List (Nat × Nat) := [(word89,1),(16,0),(64,0),((2^21),0),((2^22),0),((2^24),0),((2^25),0),((2^36),0),((2^37),0),((2^39),0),(word19,0),(word42,0),(word30,0),((2^67),0),(0x200000000000000000,0),(0x400000000000000000,0),((2^75),0),((2^77),0),((2^84),0),((2^86),0),((2^88),0),((2^92),0)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 lemma allFilteredOr3 : ∀ p ∈ FilteredOr3Bands, FilteredOr3Test p.1 p.2 := by
